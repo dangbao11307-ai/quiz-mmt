@@ -1,0 +1,396 @@
+# Mạng máy tính - Chương 5: Routing và DNS
+$ Chủ đề: Mạng máy tính
+> Ngân hàng câu hỏi trắc nghiệm môn Mạng máy tính (Chương 5: Routing và DNS) — Gồm 63 câu hỏi có đáp án chuẩn.
+@ Thời gian: 45
+
+Câu 1: Trong mạng máy tính, thiết bị có chức năng kết nối và chuyển tiếp gói tin giữa hai hay nhiều mạng LAN khác nhau được gọi là gì?
+A. Switch
+*B. Router
+C. Hub
+D. Repeater
+
+Câu 2: Đối với một máy trạm (host) trong mạng LAN, địa chỉ IP của cổng Router mà máy trạm dùng để gửi gói tin ra khỏi mạng LAN của mình được gọi là gì?
+A. Broadcast address
+*B. Gateway
+C. Loopback address
+D. Subnet ID
+
+Câu 3: Hành động “chỉ đường” cho gói tin để nó đi đến được mạng đích được gọi là gì?
+*A. Routing
+B. Switching
+C. Bridging
+D. Bridging table lookup
+
+Câu 4: Một thiết bị định tuyến mạng (Router) tối thiểu phải có bao nhiêu cổng giao tiếp mạng (interface) để có thể thực hiện chức năng định tuyến?
+A. 1
+*B. 2
+C. 3
+D. 4
+
+Câu 5: Bảng dữ liệu trong Router dùng để ghi lại các tuyến đường tốt nhất đến các mạng đích được gọi là gì?
+A. ARP table
+B. MAC address table
+*C. Routing table
+D. NAT table
+
+Câu 6: Lệnh nào sau đây được sử dụng trên Windows để xem chi tiết đường đi (path) qua nhiều Router mà gói tin đi qua để đến đích?
+A. IPCONFIG
+*B. PATHPING
+C. NETSTAT
+D. NSLOOKUP
+
+Câu 7: Trường thông tin trong tiêu đề (header) của gói tin dùng để giới hạn số lượng Router tối đa mà gói tin có thể đi qua trước khi bị hủy được gọi là gì?
+A. Checksum
+*B. TTL (Time to Live)
+C. Flags (các cờ nhớ)
+D. Sequence Number
+
+Câu 8: Thuật ngữ dùng diễn đạt những chặng đường mà gói tin đã đi qua nhiều Router để đến được mạng đích được gọi là gì?
+*A. Path
+B. Session
+C. Socket
+D. Frame
+
+Câu 9: Trong một dòng thông tin định tuyến (routing entry) của bảng định tuyến, trường nào dùng để biểu diễn địa chỉ IP của Router kế cận có khả năng dẫn gói tin đến mạng đích?
+A. Destination network address
+B. Subnet mask
+*C. Next hop IP address
+D. Metric
+
+Câu 10: Dòng routing entry được nhập thủ công vào bảng định tuyến bởi người quản trị Router được gọi là loại định tuyến gì?
+A. Dynamic Routing
+*B. Static Routing
+C. Directly Connected
+D. Định tuyến tự động hoàn toàn
+
+Câu 11: Thành phần nào trong một routing entry cho biết địa chỉ mạng mà gói tin cần được định tuyến đến?
+A. Outgoing interface
+*B. Destination network address
+C. Administrative distance
+D. Metric
+
+Câu 12: Khi khai báo một tuyến định tuyến tĩnh (Static Route) trên Router bằng tham số Next-hop Router, địa chỉ IP khai báo làm Next-hop Router phải thỏa điều kiện nào?
+A. Phải trùng với địa chỉ mạng đích mà tuyến đường cần trỏ tới
+*B. Phải cùng mạng (network) với Router đang khai báo Static Route
+C. Phải là địa chỉ Broadcast của mạng đích cần định tuyến đến
+D. Phải là địa chỉ Loopback được cấu hình trên Router kế cận
+
+Câu 13: Địa chỉ mạng nào được dùng để biểu diễn “tất cả các mạng” khi cấu hình Default Route?
+A. 127.0.0.1
+B. 255.255.255.255
+*C. 0.0.0.0
+D. 192.168.0.0
+
+Câu 14: Trong hệ điều hành Windows, thông số nào cần khai báo tại mỗi máy trạm để máy có thể gửi gói tin đến các mạng không kết nối trực tiếp (bao gồm cả Internet)?
+A. Subnet Mask
+*B. Default Gateway
+C. DHCP Server
+D. Hostname
+
+Câu 15: Lệnh nào sau đây được dùng trong Command Prompt của Windows để thêm một tuyến định tuyến tĩnh vào bảng định tuyến của máy trạm?
+*A. ROUTE ADD
+B. IPCONFIG /ADD
+C. NETSTAT ADD
+D. PING ADD
+
+Câu 16: Cú pháp lệnh thêm định tuyến tĩnh trên Windows có dạng “ROUTE ADD <Network> MASK <Subnet Mask> <Gateway>”. Tham số cuối cùng trong cú pháp này thể hiện điều gì?
+A. Địa chỉ mạng đích cần được định tuyến đến từ máy trạm
+B. Subnet Mask hiện tại đang được cấu hình trên máy trạm
+*C. Địa chỉ IP của Router dùng để chuyển gói tin đến mạng đích
+D. Địa chỉ MAC vật lý của cổng giao tiếp trên Router
+
+Câu 17: Dịch vụ cho phép người dùng sử dụng tên miền (Domain Name) thay vì phải nhớ địa chỉ IP để truy cập một dịch vụ mạng được gọi là gì?
+A. DHCP (Dynamic Host Configuration Protocol)
+*B. DNS (Domain Name Service)
+C. FTP (File Transfer Protocol)
+D. NAT (Network Address Translation)
+
+Câu 18: Thiết bị/máy tính cung cấp dịch vụ phân giải tên miền sang địa chỉ IP được gọi là gì?
+A. DNS Client
+*B. DNS Server
+C. Proxy Server
+D. Gateway Server
+
+Câu 19: Tên miền đầy đủ, bao gồm cả tên máy chủ (Host) và toàn bộ các cấp tên miền phía trên, được gọi là gì?
+A. URL (Uniform Resource Locator)
+*B. FQDN (Fully Qualified Domain Name)
+C. Zone file (tệp cấu hình vùng của DNS Server)
+D. Root Zone (vùng gốc của hệ thống DNS)
+
+Câu 20: Lệnh nào sau đây được dùng trên Windows để truy vấn và kiểm tra thông tin phân giải của một tên miền thông qua DNS Server?
+*A. NSLOOKUP
+B. TRACERT
+C. IPCONFIG
+D. NETSTAT
+
+Câu 21: Một mạng LAN-X có địa chỉ mạng 20.0 kết nối vào cổng 20.1 của Router R5. Router R5 còn có cổng 30.1 kết nối vào mạng LAN-Y (30.0). Địa chỉ Gateway mà các máy trong LAN-X sử dụng để gửi gói tin sang LAN-Y là gì?
+*A. 20.1
+B. 30.1
+C. 20.0
+D. 30.0
+
+Câu 22: Xét nhận định: “Router chỉ cần khai báo Gateway khi nó muốn gửi gói tin đến các mạng không kết nối trực tiếp với nó.” Nhận định nào sau đây đúng nhất về vai trò của Gateway trên Router?
+A. Router không bao giờ cần khai báo Gateway vì nó luôn tự động biết được mọi mạng đích có thể có
+*B. Router cũng cần khai báo Gateway để định tuyến gói tin đến các mạng không kết nối trực tiếp
+C. Gateway là khái niệm chỉ áp dụng cho máy trạm (host), hoàn toàn không áp dụng cho Router
+D. Gateway chỉ thật sự cần thiết khi Router có duy nhất một cổng giao tiếp mạng mà thôi
+
+Câu 23: Giá trị TTL khởi tạo của một gói tin ICMP là 128. Sau khi thực hiện lệnh PING đến một máy chủ ở xa, kết quả trả về cho thấy TTL nhận được là 122. Số lượng Router mà gói tin phản hồi đã đi qua là bao nhiêu?
+A. 122
+*B. 6
+C. 128
+D. 250
+
+Câu 24: Một máy tính trong mạng LAN cần gửi dữ liệu đến một máy chủ nằm ở mạng khác không kết nối trực tiếp. Phát biểu nào sau đây mô tả đúng vai trò của máy tính và Router trong quá trình định tuyến gói tin này?
+A. Máy tính tự định tuyến toàn bộ đường đi đến đích; Router chỉ đơn thuần chuyển tiếp mà không xử lý gì thêm cả
+*B. Máy tính định tuyến khởi đầu gói tin đến Router gần nhất, Router tiếp tục định tuyến đến mạng đích
+C. Gói tin tự tìm đường đi đến đích mà không cần bất kỳ thiết bị định tuyến nào hỗ trợ
+D. Chỉ có Router mới có khả năng gửi gói tin, còn máy tính hoàn toàn không tham gia định tuyến
+
+Câu 25: Trong sơ đồ mạng dưới đây, gói tin xuất phát từ Source đi qua 3 Router trung gian trước khi đến một Destination phía trên. Nếu Source gửi gói tin với TTL khởi tạo là 64, giá trị TTL còn lại khi gói tin vừa đến Destination là bao nhiêu?
+Hình: images/mmt-c5-q25.png
+A. 64
+B. 63
+*C. 61
+D. 67
+
+Câu 26: Phát biểu nào sau đây mô tả chính xác nhất vai trò của Bảng định tuyến (Routing table) trong Router?
+A. Lưu trữ toàn bộ nội dung dữ liệu của các gói tin trước khi chúng được chuyển tiếp qua mạng.
+*B. Giúp Router tra cứu và chọn Next-hop để chuyển tiếp gói tin đến đúng mạng đích.
+C. Tự động mã hóa dữ liệu đầu vào để bảo vệ an toàn thông tin cho toàn bộ hệ thống mạng nội bộ.
+D. Cấp phát địa chỉ IP động (DHCP) cho tất cả các thiết bị đầu cuối đang kết nối vào Router.
+
+Câu 27: Phát biểu nào sau về bảng định tuyến (Routing table) là sai?
+A. Routing table là một bảng dữ liệu lưu trữ trong bộ nhớ của Router.
+B. Routing table dùng lưu trữ các tuyến đường đi tốt nhất để tới được mạng đích.
+C. Router dùng thông tin trong Routing table để chọn đường chuyển tiếp gói tin ra khỏi nó.
+*D. Router dùng thông tin trong Routing table để hủy hay cho phép gói tin đi vào nó.
+
+Câu 28: Một Router mới đưa vào hoạt động (chưa cấu hình). Trong Routing table có sẵn một số dòng thông tin định tuyến. Những dòng định tuyến này gọi là gì?
+*A. Directly Connected (on-link)
+B. Default Route
+C. Static Routing
+D. Dynamic Routing
+
+Câu 29: Người quản trị thêm vào Routing table dòng thông tin định tuyến. Dòng thông tin đó gọi là gì?
+A. Directly Connected (on-link)
+B. Default Route
+*C. Static Routing
+D. Dynamic Routing
+
+Câu 30: Router nhận được thông tin định tuyến từ Router khác gửi đến. Router thêm thông tin đó vào Routing table. Dòng thông tin loại này gọi là gì?
+A. Directly Connected (on-link)
+B. Default Route
+C. Static Routing
+*D. Dynamic Routing
+
+Câu 31: Với những mạng đích không công bố trong Routing table, Router sẽ chuyển tiếp gói tin theo chỉ thị của loại định tuyến nào?
+A. Directly Connected (on-link)
+*B. Default Route
+C. Static Routing
+D. Dynamic Routing
+
+Câu 32: Router có cấu hình Default Route. Khi có gói tin đi đến, Router tra bảng định tuyến mà không tìm được đường đi đến mạng dích của gói tin, Router sẽ hành động gì?
+A. Hủy bỏ gói tin.
+B. Trả gói về nơi xuất phát.
+*C. Chuyển tiếp gói theo chỉ dẫn của Default Route.
+D. Chuyển tiếp gói đến Router gần nhất.
+
+Câu 33: Router KHÔNG cấu hình Default Route. Khi có gói tin đi đến, Router tra bảng định tuyến mà không tìm được đường đi đến mạng dích của gói tin, Router sẽ hành động gì?
+*A. Hủy bỏ gói tin.
+B. Trả gói về nơi xuất phát.
+C. Chuyển tiếp gói theo chỉ dẫn của Default Route.
+D. Chuyển tiếp gói đến Router gần nhất.
+
+Câu 34: Quan sát mô hình mạng. Cho biết máy Laptop đặt IP address nào là phù hợp?
+Hình: images/mmt-c5-q34.png
+A. IP address: 192.168.1.x (với x từ 1 đến 255)
+*B. IP address: 192.168.1.x (với x từ 2 đến 253)
+C. IP address: 192.168.2.x (với x từ 2 đến 254)
+D. IP address: 192.168.2.x (với x từ 1 đến 253)
+
+Câu 35: Quan sát mô hình mạng. Cho biết máy Server đặt IP address nào là phù hợp?
+Hình: images/mmt-c5-q35.png
+A. IP address: 192.168.1.x (với x từ 1 đến 255)
+B. IP address: 192.168.1.x (với x từ 2 đến 253)
+*C. IP address: 192.168.2.x (với x từ 2 đến 254)
+D. IP address: 192.168.2.x (với x từ 1 đến 253)
+
+Câu 36: Quan sát mô hình mạng. Cho biết máy Laptop khai báo Default Gateway là IP address nào để máy này giao tiếp được mạng internet?
+Hình: images/mmt-c5-q36.png
+*A. Default Gateway: 192.168.1.1
+B. Default Gateway: 203.15.16.7
+C. Default Gateway: 192.168.1.254
+D. Default Gateway: 192.168.2.1
+
+Câu 37: Quan sát mô hình mạng. Cho biết máy Server khai báo Default Gateway là IP address nào để máy này giao tiếp được mạng internet?
+Hình: images/mmt-c5-q37.png
+A. Default Gateway: 192.168.1.1
+B. Default Gateway: 203.15.16.7
+C. Default Gateway: 192.168.1.254
+*D. Default Gateway: 192.168.2.1
+
+Câu 38: Quan sát mô hình mạng. Cho biết máy Server khai báo Default Gateway là IP address nào để máy này giao tiếp được mạng các máy PC?
+Hình: images/mmt-c5-q38.png
+A. Default Gateway: 192.168.1.1
+B. Default Gateway: 203.15.16.7
+C. Default Gateway: 192.168.1.254
+*D. Default Gateway: 192.168.2.1
+
+Câu 39: Quan sát mô hình mạng. Cho biết Router R1 khai báo Gateway là IP address nào để R1 giao tiếp được mạng các máy Server?
+Hình: images/mmt-c5-q39.png
+A. Default Gateway: 192.168.1.1
+B. Default Gateway: 203.15.16.7
+*C. Default Gateway: 192.168.1.254
+D. Default Gateway: 192.168.2.1
+
+Câu 40: Quan sát mô hình mạng. Cho biết Router R2 khai báo Default Gateway là IP address nào để R2 giao tiếp được mạng internet?
+Hình: images/mmt-c5-q40.png
+*A. Default Gateway: 192.168.1.1
+B. Default Gateway: 203.15.16.7
+C. Default Gateway: 192.168.1.254
+D. Default Gateway: 192.168.2.1
+
+Câu 41: Quan sát mô hình mạng. Máy Laptop sẽ khai báo Default Gateway và Gateway như thế nào để máy PC1 vừa giao tiếp được internet vừa giao tiếp được Servers?
+Hình: images/mmt-c5-q41.png
+A. Default Gateway: 192.168.1.254 và Gateway: 192.168.1.1
+*B. Default Gateway: 192.168.1.1 và Gateway: 192.168.1.254
+C. Default Gateway: 192.168.1.1 và Gateway: 192.168.2.1
+D. Default Gateway: 192.168.2.1 và Gateway: 192.168.1.1
+
+Câu 42: Quan sát mô hình mạng. Muốn thêm vào bảng định tuyến (Routing table) của router R1 dòng thông tin định tuyến cho R1 chuyển tiếp gói tin về mạng Server. Dòng lệnh nào đúng?
+Hình: images/mmt-c5-q42.png
+A. ip route 192.168.1.0 255.255.255.0 192.168.1.254
+*B. ip route 192.168.2.0 255.255.255.0 192.168.1.1
+C. ip route 192.168.2.0 255.255.255.0 192.168.2.1
+D. ip route 192.168.2.0 255.255.255.0 192.168.1.254
+
+Câu 43: Quan sát mô hình mạng. Muốn thêm vào bảng định tuyến (Routing table) của router R2 dòng thông tin định tuyến cho R2 chuyển tiếp gói tin ra mạng internet. Dòng lệnh nào đúng?
+Hình: images/mmt-c5-q43.png
+*A. ip route 0.0.0.0 0.0.0.0 192.168.1.1
+B. ip route 0.0.0.0 0.0.0.0 192.168.1.254
+C. ip route 0.0.0.0 0.0.0.0 192.168.2.1
+D. ip route 0.0.0.0 0.0.0.0 203.15.16.7
+
+Câu 44: Dựa theo mô hình mạng dưới dây, muốn cấu hình định tuyến từ mạng 10.0.0.0/24 sang mạng 172.16.1.0/24, Dùng lệnh nào trên Router A?
+Hình: images/mmt-c5-q44.png
+*A. ip route 172.16.1.0 255.255.255.0 172.16.2.1
+B. ip route 172.16.1.0 255.255.0.0 172.16.2.1
+C. ip route 172.16.1.0 255.255.255.0 172.16.2.2
+D. ip route 10.0.0.0 255.255.255.0 172.16.2.1
+
+Câu 45: Dựa theo mô hình mạng dưới dây, muốn cấu hình định tuyến từ mạng 172.16.1.0/24 sang mạng 10.0.0.0/24, Dùng lệnh nào trên Router B?
+Hình: images/mmt-c5-q45.png
+A. ip route 172.16.1.0 255.255.255.0 172.16.2.1
+B. ip route 10.0.0.0 255.0.0.0 172.16.2.1
+C. ip route 10.0.0.0 255.255.255.0 172.16.2.1
+*D. ip route 10.0.0.0 255.255.255.0 172.16.2.2
+
+Câu 46: Máy Windows có kết nối internet qua Router. Nếu chỉ khai báo IP address (cùng mạng với Router) mà không khai báo Default Gateway. Kết quả sẽ ra sao?
+A. Máy Windows giao tiếp được internet do IP address cùng mạng Router
+*B. Máy Windows chỉ giao tiếp được Router mà không giao tiếp được internet.
+C. Máy Windows không giao tiếp được Router và không giao tiếp được internet.
+D. Máy Windows giao tiếp được internet nhưng không truy vấn được tên miền.
+
+Câu 47: Máy Windows có kết nối internet qua Router. Nếu khai báo IP address (cùng mạng với Router), khai báo Default Gateway (là IP address của router) mà không khai báo “Preferred DNS Server”. Kết quả sẽ ra sao?
+A. PING 8.8.8.8 sẽ thất bại do không khai báo “Preferred DNS Server: 8.8.8.8”
+B. Máy Windows giao tiếp được internet và truy vấn được tên miền.
+C. Máy Windows không giao tiếp được internet và không truy vấn được tên miền.
+*D. Máy Windows giao tiếp được internet nhưng không truy vấn được tên miền.
+
+Câu 48: Người dùng khai báo IP address 192.168.1.1 vào “Preferred DNS Server” có mục đích gì?
+*A. Chỉ cho máy tính biết IP address 192.168.1.1 là DNS Server.
+B. Chỉ cho máy tính biết IP address 192.168.1.1 là Router.
+C. Chỉ cho máy tính biết định tuyến về DNS Server phải qua 192.168.1.1.
+D. Chỉ cho máy tính biết IP address 192.168.1.1 là nơi đăng ký tên miền.
+
+Câu 49: Phát biểu nào bên dưới là không đúng về dịch vụ DNS (Domain Name Service)?
+A. Dịch vụ DNS giải đáp tên miền thành địa chỉ IP.
+B. Dịch vụ DNS giải đáp địa chỉ IP thành tên miền.
+C. Dịch vụ DNS giúp người dùng dễ nhớ so với IP address.
+*D. Dịch vụ DNS đặt tên cho trang web khi người lập trình thiết kế / lập trình web.
+
+Câu 50: Lệnh nào trong Windows dùng truy vấn tên miền?
+A. IPCONFIG
+B. ARP -a
+*C. NSLOOKUP
+D. PING
+
+Câu 51: Để biết IP address của tên miền www.google.com, ta dùng lệnh nào?
+A. IPCONFIG www.google.com
+B. NSLOOKUP www.google.com
+C. PING www.google.com
+*D. NSLOOKUP www.google.com hoặc PING www.google.com
+
+Câu 52: Cho tên miền có FQDN (Full Query Domain Name - tên miền đầy đủ) là www.ntt.edu.vn giải đáp IP address 203.205.35.218. Hãy cho biết tên miền này có “Top level” là gì?
+*A. Top level của tên miền là: vn
+B. Top level của tên miền là: edu
+C. Top level của tên miền là: edu.vn
+D. Top level của tên miền là: ntt.edu,vn
+
+Câu 53: Cho tên miền có FQDN (Full Query Domain Name - tên miền đầy đủ) là www.ntt.edu.vn giải đáp IP address 203.205.35.218. Hãy cho biết tên miền này có “Top-Domain” là gì?
+A. Top-Domain của tên miền là: www.ntt
+B. Top-Domain của tên miền là: ntt.edu
+*C. Top-Domain của tên miền là: ntt
+D. Top-Domain của tên miền là: ntt.edu.vn
+
+Câu 54: Cho tên miền có FQDN (Full Query Domain Name - tên miền đầy đủ) là www.ntt.edu.vn giải đáp IP address 203.205.35.218. Hãy cho biết tên miền này có “Sub-Domain” là gì?
+A. Sub-Domain của tên miền là: www
+B. Sub-Domain của tên miền là: ntt
+C. Sub-Domain của tên miền là: www.ntt
+*D. Không có Sub-Domain
+
+Câu 55: Cho tên miền có FQDN (Full Query Domain Name - tên miền đầy đủ) là www.ntt.edu.vn giải đáp IP address 203.205.35.218. Hãy cho biết tên miền này có “Host-name” là gì?
+*A. Host-name của tên miền là: www
+B. Host-name của tên miền là: ntt
+C. Host-name của tên miền là: www.ntt
+D. Không có Host-name
+
+Câu 56: Cho tên miền có FQDN (Full Query Domain Name - tên miền đầy đủ) là www.ntt.edu.vn. Hãy cho biết chủ sở hữu mua tên miền nào?
+A. Chủ sở hữu mua tên miền là: edu.vn
+*B. Chủ sở hữu mua tên miền là: ntt.edu.vn
+C. Chủ sở hữu mua tên miền là: www.ntt.edu
+D. Chủ sở hữu mua tên miền là: www.ntt.edu,vn
+
+Câu 57: Vì sao trong một mạng có nhiều Router giao tiếp với các mạng đích khác nhau, máy trạm (Host) thường cần kết hợp cả khai báo Default Gateway lẫn cấu hình định tuyến tĩnh bổ sung, thay vì chỉ khai báo một Default Gateway duy nhất?
+A. Vì mỗi máy trạm trong Windows chỉ được phép có duy nhất một tuyến đường trong bảng định tuyến của nó
+*B. Vì Default Gateway chỉ trỏ đến một Router, cần bổ sung tuyến tĩnh cho các mạng đích không qua Router đó
+C. Vì việc cấu hình định tuyến tĩnh trên máy trạm giúp mã hóa dữ liệu trong suốt quá trình truyền
+D. Vì tính năng Default Gateway hoàn toàn không tồn tại trên các phiên bản hệ điều hành Windows
+
+Câu 58: Quan sát hộp thoại thuộc tính TCP/IPv4 trên Windows với IP address 192.168.1.23, Subnet mask 255.255.255.0. Trường “Default gateway” trong hộp thoại này dùng để khai báo thông tin gì cho máy trạm?
+Hình: images/mmt-c5-q58.png
+A. Địa chỉ của DNS Server dùng để phân giải tên miền thành địa chỉ IP
+*B. Địa chỉ IP của Router mà máy trạm gửi gói tin ra ngoài mạng cục bộ
+C. Địa chỉ MAC vật lý được gán cho card mạng của máy trạm
+D. Địa chỉ Broadcast dùng chung cho toàn bộ mạng cục bộ hiện tại
+
+Câu 59: Vì sao dịch vụ DNS được xem là cần thiết trong hoạt động của mạng Internet, dù các thiết bị trên mạng vẫn giao tiếp với nhau dựa trên địa chỉ IP?
+A. Vì DNS có chức năng mã hóa toàn bộ dữ liệu được truyền trên mạng Internet
+*B. Vì DNS cho phép dùng tên miền dễ nhớ thay vì phải nhớ địa chỉ IP của server
+C. Vì DNS hoàn toàn thay thế cho địa chỉ IP trong việc định tuyến gói tin
+D. Vì DNS giúp làm tăng đáng kể tốc độ truyền dữ liệu trên mạng
+
+Câu 60: Tên miền cấp cao nhất (Top-level domain) sử dụng 2 ký tự đại diện cho từng quốc gia (ví dụ .vn, .jp, .uk) được phân loại thuộc nhóm nào?
+A. Generic Top-level domain (gTLD)
+*B. Country Code Top-level domain (ccTLD)
+C. Sponsored Top-level domain
+D. Second-level domain
+
+Câu 61: Tên miền “.gov” thường được cấp phát và sử dụng cho đối tượng nào?
+A. Các tổ chức thương mại
+*B. Các cơ quan thuộc chính phủ
+C. Các tổ chức phi lợi nhuận bất kỳ
+D. Các nhà cung cấp dịch vụ mạng
+
+Câu 62: Một quản trị viên mạng muốn tra cứu địa chỉ IP tương ứng với tên miền “example.com” bằng cách sử dụng cụ thể DNS Server có địa chỉ 8.8.8.8 (thay vì DNS Server mặc định đã cấu hình trên máy). Câu lệnh nào trên Windows Command Prompt thực hiện đúng yêu cầu này?
+A. NSLOOKUP example.com
+*B. NSLOOKUP example.com 8.8.8.8
+C. PING example.com 8.8.8.8
+D. TRACERT 8.8.8.8 example.com
+
+Câu 63: Một máy trạm được cấu hình Preferred DNS Server là 10.0.0.5 và Alternate DNS Server là 8.8.8.8. Trong quá trình sử dụng, Preferred DNS Server (10.0.0.5) bị sự cố ngừng hoạt động. Theo cơ chế hoạt động thông thường của cấu hình DNS trên Windows, máy trạm sẽ xử lý các truy vấn tên miền tiếp theo như thế nào?
+A. Máy trạm sẽ ngừng hoàn toàn khả năng phân giải tên miền cho đến khi Preferred DNS Server hoạt động trở lại
+*B. Máy trạm sẽ tự động chuyển sang sử dụng Alternate DNS Server (8.8.8.8) để tiếp tục truy vấn tên miền
+C. Máy trạm sẽ tự tạo ra một DNS Server tạm thời để thay thế
+D. Máy trạm sẽ chuyển sang dùng địa chỉ IP tĩnh thay cho tên miền

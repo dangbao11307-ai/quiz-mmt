@@ -1,0 +1,403 @@
+# Mạng máy tính - Chương 7: Tầng vận chuyển (Transport)
+$ Chủ đề: Mạng máy tính
+> Ngân hàng câu hỏi trắc nghiệm môn Mạng máy tính (Chương 7: Tầng vận chuyển (Transport)) — Gồm 65 câu hỏi có đáp án chuẩn.
+@ Thời gian: 50
+
+Câu 1: Khi lập trình một ứng dụng truyền dữ liệu ngắn, lập trình viên được yêu cầu dùng giao thức UDP. Tên đầy đủ của UDP là gì?
+A. Universal Data Port
+*B. User Datagram Protocol
+C. Unified Delivery Process
+D. User Data Path
+
+Câu 2: Khi lập trình một ứng dụng truyền dữ liệu đảm bảo và tin cậy, lập trình viên được yêu cầu dùng giao thức TCPP. Tên đầy đủ của UDP là gì? . Tên đầy đủ nào tương ứng với TCP?
+A. Transfer Connection Process
+B. Transport Channel Protocol
+C. Transmission Connection Port
+*D. Transmission Control Protocol
+
+Câu 3: Vận chuyển dữ liệu từ ứng dụng trên máy A sang ứng dụng trên máy B, có 2 giao thức cho người lập trình ứng dụng lựa chọn. Đó là 2 giao thức nào?
+A. UDP và IP.
+B. TCP và IP.
+*C. TCP và UDP.
+D. TCP và ICMP.
+
+Câu 4: Giao thức nào vận chuyển dữ liệu từ ứng dụng ra đường mạng mà không cần quan tâm bên nhận có sẵn sàng hay chưa?
+*A. UDP.
+B. TCP.
+C. IP.
+D. ARP.
+
+Câu 5: Giao thức nào chỉ vận chuyển dữ liệu từ ứng dụng ra đường mạng khi nó xác định bên nhận đã ở trạng thái sẵn sàng nhận dữ liệu?
+A. UDP.
+*B. TCP.
+C. IP.
+D. ARP.
+
+Câu 6: Ý nào đúng cho thuật ngữ “Connectionless”?
+A. Vận chuyển dữ liệu ra ngoài khi mạng không kết nối.
+B. Vận chuyển dữ liệu ra ngoài không dùng giao thức kết nối.
+*C. Vận chuyển dữ liệu ra ngoài mà không cần quan tâm tính sẵn sàng của bên nhận.
+D. Vận chuyển dữ liệu ra ngoài khi đảm bảo bên nhận đã sẵn sàng.
+
+Câu 7: Ý nào đúng cho thuật ngữ “Connection-oriental”?
+A. Vận chuyển dữ liệu ra ngoài khi mạng không kết nối.
+B. Vận chuyển dữ liệu ra ngoài không dùng giao thức kết nối.
+C. Vận chuyển dữ liệu ra ngoài mà không cần quan tâm tính sẵn sàng của bên nhận.
+*D. Vận chuyển dữ liệu ra ngoài khi đảm bảo bên nhận đã sẵn sàng.
+
+Câu 8: Connectionless là thuật ngữ dành cho giao thức nào?
+*A. UDP.
+B. TCP.
+C. IP.
+D. ARP.
+
+Câu 9: Connection-oriental là thuật ngữ dành cho giao thức nào?
+A. UDP.
+*B. TCP.
+C. IP.
+D. ARP.
+
+Câu 10: Khi truyền dữ liệu có kích thước nhỏ. Giao thức vận chuyển nào là phù hợp?
+A. IP.
+B. ICMP.
+*C. UDP.
+D. TCP.
+
+Câu 11: Khi truyền dữ liệu có kích thước lớn. Giao thức vận chuyển nào là phù hợp?
+A. IP.
+B. ICMP.
+C. UDP.
+*D. TCP.
+
+Câu 12: Khi truyền dữ liệu cần đảm bảo nơi nhận sẽ nhận dữ liệu đầy đủ, không thiếu sót. Giao thức vận chuyển nào là phù hợp?
+A. IP.
+B. ICMP.
+C. UDP.
+*D. TCP.
+
+Câu 13: Khi truyền dữ liệu mà chỉ cần tốc độ đáp ứng nhanh mà không quan tâm tính tin cậy. Giao thức vận chuyển nào là phù hợp?
+A. IP.
+B. ICMP.
+*C. UDP.
+D. TCP.
+
+Câu 14: Dịch vụ nào sau đây sử dụng giao thức UDP?
+A. SMTP (Simple Mail Transfer Protocol)
+B. HTTP (Hyper Text Transfer Protocol)
+C. FTP (File Transfer Protocol)
+*D. DHCP (Dynamic Host Configuration Protocol)
+
+Câu 15: Ý nào đúng khi so sánh hiệu suất truyền của 2 giao thức TCP và UDP?
+A. TCP có hiệu suất truyền dữ liệu ngang bằng hơn UDP.
+B. TCP có hiệu suất truyền dữ liệu nhanh hơn UDP.
+*C. TCP có hiệu suất truyền dữ liệu chậm hơn UDP.
+D. Phụ thuộc tốc độ thuê bao internet mà TCP nhanh hay chậm hơn UDP.
+
+Câu 16: Ý nào đúng khi so sánh độ tin cậy của 2 giao thức TCP và UDP?
+A. TCP có độ tin cậy ngang bằng hơn UDP.
+*B. TCP có độ tin cậy tốt hơn UDP.
+C. TCP có độ tin cậy kém hơn UDP.
+D. Phụ thuộc nhà mạng internet mà độ tin cậy giữa TCP và UDP thay đổi.
+
+Câu 17: Vai trò của “Port address” trong truyền thông mạng là gì?
+A. Dùng định danh cho mỗi port kết nối mạng trên switch.
+B. Dùng định danh cho mỗi sóng Wi-Fi.
+*C. Dùng định danh cho ứng dụng / dịch vụ chạy trong máy tính.
+D. Dùng định danh cho máy tính trong mạng.
+
+Câu 18: Vai trò của “IP address” trong truyền thông mạng là gì?
+A. Dùng định danh cho mỗi port kết nối mạng trên switch.
+B. Dùng định danh cho mỗi sóng Wi-Fi.
+C. Dùng định danh cho ứng dụng / dịch vụ chạy trong máy tính.
+*D. Dùng định danh cho máy tính / thiết bị trong mạng.
+
+Câu 19: “Port address” dùng bao nhiêu bits?
+A. 8 bits.
+*B. 16 bits.
+C. 24 bits.
+D. 32 bits.
+
+Câu 20: Theo quy chuẩn, dãy port address từ 1 đến 1023 được dành cho loại dịch vụ / ứng dụng nào?
+*A. Dành cho các dịch vụ mạng tiêu chuẩn trên internet.
+B. Dành cho các dịch vụ mạng của các nhà sản xuất phần mềm.
+C. Dành cho các ứng dụng chạy trên máy tính có tính chất tạm thời.
+D. Dành cho Source port và Destination port.
+
+Câu 21: Theo quy chuẩn, dãy port address từ 1024 đến 49.151 được dành cho loại dịch vụ / ứng dụng nào?
+A. Dành cho các dịch vụ mạng tiêu chuẩn trên internet.
+*B. Dành cho các dịch vụ mạng của các nhà sản xuất phần mềm.
+C. Dành cho các ứng dụng chạy trên máy tính có tính chất tạm thời.
+D. Dành cho Source port và Destination port.
+
+Câu 22: Theo quy chuẩn, dãy port address từ 49.152 đến 65.535 được dành cho loại dịch vụ / ứng dụng nào?
+A. Dành cho các dịch vụ mạng tiêu chuẩn trên internet.
+B. Dành cho các dịch vụ mạng của các nhà sản xuất phần mềm.
+*C. Dành cho các ứng dụng chạy trên máy tính có tính chất tạm thời.
+D. Dành cho Source port và Destination port.
+
+Câu 23: Người dùng nhập http://ntt.edu.vn trên thanh địa chỉ của trình duyệt web, Gói tin yêu cầu truy cập web sẽ có thông tin nào?
+A. Source port = 80.
+B. Source port = 443.
+*C. Destination port = 80.
+D. Destination port = 443.
+
+Câu 24: Người dùng nhập https://ntt.edu.vn trên thanh địa chỉ của trình duyệt web, Gói tin yêu cầu truy cập web sẽ có thông tin nào?
+A. Source port = 80.
+B. Source port = 443.
+C. Destination port = 80.
+*D. Destination port = 443.
+
+Câu 25: Người dùng nhập http://ntt.edu.vn:3000 trên thanh địa chỉ của trình duyệt web, Số :3000 là gì?
+*A. Số 3000 là Port address của một dịch vụ chạy trên ntt.edu.vn.
+B. Số 3000 là Port address của trình duyệt web người dùng đang chạy.
+C. Số 3000 là giá trị cần gán vào Source Port của gói tin.
+D. Số 3000 là tài nguyên trên website ntt.edu.vn mà người dùng muốn truy cập.
+
+Câu 26: Định nghĩa nào đúng cho Private IP address?
+*A. Private IP address là những địa chỉ IP gán cho các thiết bị giao tiếp mạng nội bộ.
+B. Private IP address là những địa chỉ IP gán cho các thiết bị giao tiếp internet trực tiếp.
+C. Private IP address là những địa chỉ IP không thuộc các lớp mạng chuẩn A. B. C.
+D. Private IP address là những địa chỉ IP không thuộc quy ước.
+
+Câu 27: Định nghĩa nào đúng cho Public IP address?
+A. Public IP address là những địa chỉ IP gán cho các thiết bị giao tiếp mạng nội bộ.
+*B. Public IP address là những địa chỉ IP gán cho các thiết bị giao tiếp internet trực tiếp.
+C. Public IP address là những địa chỉ IP không thuộc các lớp mạng chuẩn A. B. C.
+D. Public IP address là những địa chỉ IP không thuộc quy ước.
+
+Câu 28: Máy Server A kết nối internet qua thiết bị Router. Tất cả sử dụng IPv4. Khả năng truy cập của máy B từ internet sẽ như thế nào?
+A. Máy B truy cập được IP address của Server A.
+B. Máy B truy cập được IP address của Server A và của Router.
+C. Máy B chỉ truy cập được Private IP address của Router.
+*D. Máy B chỉ truy cập được Public IP address của Router.
+
+Câu 29: Router kết nối mạng internet và các nhánh mạng nội bộ. Kỹ thuật NAT (Network Address Translation) trên Router có chức năng gì?
+*A. Hỗ trợ các máy tính trong mạng nội bộ truy cập mạng internet bằng 1 Public IP address duy nhất.
+B. Hỗ trợ các máy tính trong mạng nội bộ truy cập mạng internet bằng 1 Private IP address duy nhất.
+C. Hỗ trợ các máy tính mạng internet truy cập vào Server trong vào mạng nội bộ bằng 1 Public IP address duy nhất.
+D. Định tuyến cho các máy tính trong mạng giao tiếp internet
+
+Câu 30: Router kết nối mạng internet và các nhánh mạng nội bộ. Kỹ thuật NAT Port (hay Open port / Port forwarding) trên Router có chức năng gì?
+A. Hỗ trợ các máy tính nội bộ truy cập mạng internet bằng 1 Public IP address duy nhất.
+B. Hỗ trợ các máy tính nội bộ truy cập mạng internet bằng 1 Private IP address duy nhất.
+*C. Hỗ trợ các máy tính mạng internet truy cập vào Server trong vào mạng nội bộ bằng 1 Public IP address duy nhất.
+D. Định tuyến cho các máy tính trong mạng giao tiếp internet
+
+Câu 31: Dịch vụ DHCP (Dynamic Host Configuration Protocol) có chức năng gì?
+A. Cấp phát tên miền tự động cho các máy clients.
+*B. Cấp phát địa chỉ IP tự động cho các máy clients.
+C. Phân phối email linh động cho các máy clients.
+D. Cấu hình Windows tự động cho các máy clients.
+
+Câu 32: Để cấp phát động địa chỉ IP cho các máy clients, sử dụng giao thức nào?
+*A. Dùng giao thức DHCP
+B. Dùng giao thức FTP
+C. Dùng giao thức DNS
+D. Dùng giao thức HTTP
+
+Câu 33: Trong mô hình mạng bên dưới. Giả định máy A có IP address: 192.168.1.10 và đã kích hoạt Remote Desktop. Cần cấu hình gì trên AP-Router để máy B điều khiển máy A từ xa?
+Hình: images/mmt-c7-q33.png
+A. Cấu hình DHCP cấp phát IP động.
+B. Cấu hình bảo mật sóng Wi-Fi cho phép máy B điều khiển từ xa.
+C. Cấu hình NAT (Network Address Translation).
+*D. Cấu hình NAT port (hay Open Port / Port Forwarding)
+
+Câu 34: Trong mô hình mạng bên dưới. Giả định máy A đã kích hoạt Remote Desktop (RDP). Cần cấu hình gì trên AP-Router để máy B điều khiển máy A từ xa?
+Hình: images/mmt-c7-q34.png
+A. Nếu AP-Router nhận yêu cầu RDP trên 192.168.1.1 thì chuyển vào may A.
+*B. Nếu AP-Router nhận trên 14.15.16.17 thì chuyển vào may A.
+C. Nếu may A gửi yêu cầu RDP tới 192.168.1.1 thì AP-Router chuyển tới máy B.
+D. Nếu may A gửi yêu cầu RDP tới 14.15.16.17 thì AP-Router chuyển tới máy B.
+
+Câu 35: Trong mô hình mạng bên dưới. Giả định máy A có IP address: 192.168.1.10 và đã kích hoạt Remote Desktop. Để điều khiển máy A từ xa, máy B cần làm gì?
+Hình: images/mmt-c7-q35.png
+A. Chạy “Remote Desktop Connection” nhập IP address: 192.168.1.10
+B. Chạy “Remote Desktop Connection” nhập IP address: 192.168.1.1
+*C. Chạy “Remote Desktop Connection” nhập IP address: 14.15.16.17
+D. Mở trình duyệt web, nhập IP address: 192.168.1.10
+
+Câu 36: Một ứng dụng gửi bản tin UDP ngay khi có dữ liệu. Đặc điểm kết nối nào mô tả đúng cách hoạt động này?
+*A. Không thiết lập kết nối trước khi gửi.
+B. Phải xác nhận phiên trước khi gửi.
+C. Phải mở đường truyền dành riêng trước.
+D. Luôn kiểm tra trạng thái bên nhận trước.
+
+Câu 37: Trong nhật ký của một dịch vụ dùng UDP, đơn vị dữ liệu được ghi nhận bằng tên gọi nào?
+A. Frame
+B. Cell
+*C. Datagram
+D. Bit stream
+
+Câu 38: Khi phân tích trường Source Port và Destination Port, kỹ thuật viên cần biết độ dài của địa chỉ port. Giá trị này dùng bao nhiêu bit?
+A. 8 bit
+B. 32 bit
+C. 64 bit
+*D. 16 bit
+
+Câu 39: Khi cần tra cứu Port của những dịch vụ mạng cốt lõi, quản trị viên tra cứu theo dãy port chuẩn hóa nào?
+*A. 1 đến 1023
+B. 1024 đến 49151
+C. 49152 đến 65535
+D. Trên 65535
+
+Câu 40: Một nhà phát triển đăng ký port cho dịch vụ mạng của doanh nghiệp. Dảy port chuẩn hóa nào được dùng cho dịch vụ này?
+A. 0 đến 255
+B. 256 đến 1023
+*C. 1024 đến 49151
+D. 49152 đến 65535
+
+Câu 41: Ứng dụng Zalo khi chạy trên máy người dùng sẽ mở Port tạm thời cho phiên giao tiếp ra ngoài. Dảy port chuẩn hóa nào được dùng chọn cho trường hợp này?
+A. 1 đến 1023
+*B. 49152 đến 65535
+C. 1024 đến 49151
+D. 0 đến 1023
+
+Câu 42: Một máy khách gửi truy vấn phân giải tên miền đến DNS Server. Port tiêu chuẩn nào được dùng cho dịch vụ DNS?
+A. 21
+B. 25
+C. 67
+*D. 53
+
+Câu 43: Quản trị viên thu thập được nhiều gói tin truyền trên mạng, anh ta dùng Port number để lọc ra những gói tin SMTP mang nội dung email gửi đi. Port number nào dùng cho việc này? điện tử,
+A. 21
+*B. 25
+C. 53
+D. 110
+
+Câu 44: Quản trị viên thu thập được nhiều gói tin truyền trên mạng, anh ta dùng Port number để lọc ra những gói tin FTP mang nội dung tập tin truyền trên mạng. Port number nào dùng cho việc này?
+A. 20
+B. 80
+*C. 21
+D. 110
+
+Câu 45: Kỹ thuật viên muốn xem các địa chỉ và port đang được mở trên máy tính. Lệnh nào được nêu cho nhiệm vụ này?
+*A. netstat -n
+B. ipconfig /renew
+C. nslookup -type=mx
+D. route print
+
+Câu 46: Một gói tin đi đến Server đang chạy nhiều dịch vụ. Trường thông tin nào chỉ ra ứng dụng trên server sẽ nhận gói tin đó?
+*A. Destination Port
+B. Source IP
+C. Default Gateway
+D. Subnet Mask
+
+Câu 47: Một Router kết nối internet qua một Public IP address duy nhất. Cơ chế nào được sử dụng để router cho phép nhiều máy trong LAN truy cập Internet?
+A. Static NAT
+*B. NAT Overload
+C. VLAN Trunking
+D. DHCP Relay
+
+Câu 48: Một Router kết nối internet qua một Public IP address duy nhất. Cơ chế nào trên router cho phép người dùng internet truy cập các dịch vụ như Web, FTP… cung cấp bởi các Server trong mạng nội bộ?
+A. Dynamic DNS
+B. Static Routing
+*C. PAT
+D. ARP
+
+Câu 49: Một ứng dụng ưu tiên giảm độ trễ hơn việc truyền lại dữ liệu mất. Vì sao UDP được chọn trong tình huống này?
+A. UDP luôn chọn tuyến ngắn nhất trên mạng.
+B. UDP dùng địa chỉ IP có độ dài nhỏ hơn.
+*C. UDP không thiết lập phiên và không báo nhận.
+D. UDP tự tăng băng thông của đường truyền.
+
+Câu 50: Một hệ thống sao lưu cần chuyển tệp lớn và không chấp nhận thiếu dữ liệu. Vì sao TCP phù hợp hơn UDP?
+A. TCP luôn dùng ít trường header hơn UDP.
+B. TCP không cần thiết lập kết nối trước.
+C. TCP chỉ gửi mỗi phần dữ liệu đúng một lần.
+*D. TCP theo dõi thứ tự và truyền lại phần mất.
+
+Câu 51: Một luồng thoại dùng UDP nhận các datagram không đúng thứ tự. Tầng vận chuyển UDP sẽ xử lý theo cách nào?
+A. Yêu cầu bên gửi truyền lại toàn bộ luồng đó.
+*B. Chuyển dữ liệu lên trên mà không tự sắp xếp.
+C. Giữ datagram cho đến khi đủ đúng thứ tự.
+D. Đóng phiên và thiết lập kết nối UDP mới.
+
+Câu 52: Một Server đồng thời chạy Web, DNS và FTP trên cùng địa chỉ IP. Vì sao Destination Port cần có trong gói tin?
+A. Để xác định tuyến vật lý tới Server.
+B. Để cấp địa chỉ IP mới cho Server.
+C. Để mã hóa dữ liệu của từng dịch vụ.
+*D. Để giao gói tin cho đúng dịch vụ đích.
+
+Câu 53: Các trường thông tin trong UDP header và TCP header có khác nhau. Tuy nhiên, có 2 trường bắt buộc phải có ở cả 2 loại header. Đó là 2 trường nào?
+A. Sequence number và TCP Window
+B. Length và Urgent pointer
+C. Flags và UDP Checksum
+*D. Source Port và Destination Port
+
+Câu 54: Một ứng dụng máy khách được cấp port tạm thời 52000 khi kết nối ra ngoài. Vì sao port này được thu hồi khi ứng dụng đóng?
+A. Vì Server đã đổi địa chỉ IP của máy khách.
+*B. Vì đây là port động gắn với phiên ứng dụng.
+C. Vì Router đã xóa mọi port dịch vụ chuẩn.
+D. Vì port trên 49151 không truyền được dữ liệu.
+
+Câu 55: Trong cùng điều kiện mạng, truyền TCP thường chậm hơn UDP. Nguyên nhân nào giải thích hợp lý nhất?
+A. TCP chỉ hoạt động với địa chỉ IP công cộng.
+B. TCP phải đổi port sau từng gói dữ liệu.
+*C. TCP quản lý kết nối, thứ tự và báo nhận.
+D. TCP luôn gửi dữ liệu qua nhiều Router hơn.
+
+Câu 56: Một quản trị viên định cấu hình PAT trên Router chưa bật NAT Overload. Theo quan hệ giữa hai cơ chế, nhận định nào đúng?
+A. PAT vẫn hoạt động vì không liên quan đến NAT.
+*B. Cần có NAT Overload để PAT hoạt động.
+C. Chỉ cần tắt Outside interface của Router.
+D. Phải thay PAT bằng một DHCP Pool mới.
+
+Câu 57: DHCP Server có interface 192.168.10.1/24. Vì sao DHCP Pool dùng cấp phát trực tiếp nên chứa địa chỉ thuộc mạng 192.168.10.0/24?
+*A. Để địa chỉ cấp phát cùng mạng với interface phục vụ.
+B. Để mọi máy khách nhận cùng một địa chỉ IP duy nhất.
+C. Để DHCP thay thế hoàn toàn Default Gateway.
+D. Để Pool chỉ sử dụng được các port chuẩn hóa.
+
+Câu 58: Một máy mới nhận cấu hình tự động từ DHCP Server. Bộ thông số nào thường được cấp để máy tham gia mạng?
+A. MAC address, VLAN ID và cổng vật lý
+B. SSID, khóa Wi-Fi và kênh phát sóng
+C. Port nguồn, port đích và số thứ tự
+*D. IP address, Default Gateway và DNS Server
+
+Câu 59: Người dùng nhập địa chỉ truy cập Web: http://www.mang.net:3000. Destination Port mà trình duyệt gửi đến Web Server là bao nhiêu?
+A. 21
+B. 80
+*C. 3000
+D. 49152
+
+Câu 60: Router kết nối internet, có LAN IP address: 192.168.11.1 và Public IP address: 123.4.5.6. Cấu hình các trường trong Port forwarding như thế nào để người dùng internet truy cập được các Website trên máy Server 192.168.11.11?
+Hình: images/mmt-c7-q60.png
+*A. Cấu hình: 0.0.0.0 - 80 - 192.168.11.11 - 80
+B. Cấu hình: 123.4.5.6- 80 - 192.168.11.11 - 80
+C. Cấu hình: 0.0.0.0 - 80 - 192.168.11.1 - 80
+D. Cấu hình: 192.168.11.1 - 80 - 192.168.11.11 - 80
+
+Câu 61: Router được cấu hình Port Forwarding như hình. Giải thích cấu hình này?
+Hình: images/mmt-c7-q61.png
+A. Cho phép máy 192.168.1.2 truy cập Remote Desktop máy tính bên ngoài.
+*B. Cho phép máy tính bên ngoài truy cập Remote Desktop máy 192.168.1.2.
+C. Cho phép 3389 máy tính bên ngoài truy cập Remote Desktop máy 192.168.1.2.
+D. Cho phép máy 192.168.1.2 truy cập Remote Desktop 3389 máy tính bên ngoài.
+
+Câu 62: Router được cấu hình Port Forwarding như hình. Giải thích cấu hình này?
+Hình: images/mmt-c7-q62.png
+A. Cho phép máy 192.168.1.2 truy cập Web port 8080 bên ngoài.
+B. Cho phép máy 192.168.1.2 truy cập Web port 80 bên ngoài.
+*C. Cho phép máy tính bên ngoài truy cập Web port 8080 trên máy 192.168.1.2.
+D. Cho phép máy tính bên ngoài truy cập Web port 80 trên máy 192.168.1.2.
+
+Câu 63: Thông tin chi tiết kết nối mạng của một máy tính như hình. Máy tính này đang sử dụng chế độ IP addressing nào?
+Hình: images/mmt-c7-q63.png
+*A. Máy tính này đang dùng chế độ IP động.
+B. Máy tính này đang dùng chế độ IP tĩnh.
+C. Máy tính này đang dùng chế độ APIPA.
+D. Máy tính này đang dùng chế độ IP không xác định.
+
+Câu 64: Thông tin chi tiết kết nối mạng của một máy tính như hình. Cho biết IP address của máy tính này đang dùng?
+Hình: images/mmt-c7-q64.png
+*A. 192.168.8.107.
+B. 192.168.8.1.
+C. 8.8.8.8.
+D. Chưa nhận được IP address.
+
+Câu 65: Thông tin chi tiết kết nối mạng của một máy tính như hình. Cho biết IP address của máy DHCP Server?
+Hình: images/mmt-c7-q65.png
+A. 192.168.8.107.
+*B. 192.168.8.1.
+C. 8.8.8.8.
+D. Không dùng DHCP server.

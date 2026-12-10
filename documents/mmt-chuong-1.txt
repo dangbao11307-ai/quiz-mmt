@@ -1,0 +1,369 @@
+# Mạng máy tính - Chương 1: Tổng quan Mạng máy tính
+$ Chủ đề: Mạng máy tính
+> Ngân hàng câu hỏi trắc nghiệm môn Mạng máy tính (Chương 1: Tổng quan Mạng máy tính) — Gồm 60 câu hỏi có đáp án chuẩn.
+@ Thời gian: 45
+
+Câu 1: Doanh nghiệp có nhiều máy tính đơn lẻ chạy Windows, có các thiết bị di động dùng IOS, Android… Các máy tính có dữ liệu riêng và cùng kết nối Wi-Fi. Hệ thống này được gọi là gì?
+*A. Mạng máy tính.
+B. Cơ sở dữ liệu.
+C. Hệ điều hành.
+D. Máy tính đơn lẻ.
+
+Câu 2: Các nhân viên nhắn tin cho nhau trên ứng dụng Zalo. Đây là ứng dụng nào của mạng máy tính?
+A. Chia sẻ thiết bị dùng chung.
+*B. Trao đổi thông tin.
+C. Quản lý tài khoản tập trung.
+D. Cung cấp giải trí trực tuyến.
+
+Câu 3: Nhiều nhân viên cùng gửi tài liệu đến một máy in của phòng. Đây là ứng dụng nào của mạng máy tính?
+A. Trao đổi thông tin.
+B. Quản lý hệ thống tập trung.
+*C. Chia sẻ tài nguyên.
+D. Truy cập dữ liệu từ xa.
+
+Câu 4: Một nhóm dự án gửi thư điện tử và trao đổi tệp qua mạng. Hoạt động này thuộc nhóm ứng dụng nào?
+A. Chia sẻ thiết bị dùng chung.
+B. Quản lý hệ thống tập trung.
+C. Giải trí đa phương tiện.
+*D. Trao đổi thông tin.
+
+Câu 5: Bộ phận CNTT theo dõi máy tính và tài khoản người dùng từ một hệ thống chung. Đây là ứng dụng nào của mạng?
+*A. Quản lý hệ thống.
+B. Trao đổi thông tin.
+C. Chia sẻ tài nguyên.
+D. Giải trí trực tuyến.
+
+Câu 6: Trong phòng thực hành, máy tính để bàn và điện thoại thông minh đang kết nối mạng. Chúng được gọi chung là gì?
+A. Thiết bị liên kết mạng.
+*B. Thiết bị đầu cuối.
+C. Môi trường truyền dẫn.
+D. Dịch vụ mạng.
+
+Câu 7: Bạn cần mua một thiết bị gắn vào máy tính nhằm giúp máy tính kết nối vào mạng có dây. Thiết bị đó có tên gọi là gì?
+A. Bộ chuyển mạch mạng.
+B. Bộ định tuyến mạng.
+*C. Card giao tiếp mạng.
+D. Điểm truy cập không dây.
+
+Câu 8: Trong phòng làm việc có một máy in đặt riêng lẻ cho phép người dùng trong phòng in ấn. Máy in này được gọi là gì?
+A. Thiết bị định tuyến liên mạng.
+B. Thiết bị tường lửa bảo vệ.
+C. Thiết bị truy cập mạng không dây.
+*D. Thiết bị ngoại vi dùng chung.
+
+Câu 9: Một phòng máy dùng cáp đồng để nối các thiết bị. Cáp đồng thuộc thành phần nào của mạng?
+*A. Môi trường truyền dẫn.
+B. Thiết bị liên kết mạng.
+C. Giao thức trao đổi dữ liệu.
+D. Dịch vụ mạng ứng dụng.
+
+Câu 10: Một điểm truy cập phát sóng để laptop kết nối Wi-Fi. Sóng vô tuyến thuộc loại môi trường nào?
+A. Môi trường hữu tuyến.
+*B. Môi trường không dây.
+C. Môi trường lưu trữ.
+D. Môi trường xử lý.
+
+Câu 11: Các máy tính trong cùng phòng được nối vào một thiết bị trung tâm để hình thành LAN. Thiết bị phù hợp là gì?
+A. Router.
+B. Firewall.
+*C. Switch.
+D. Modem quay số.
+
+Câu 12: Hai mạng LAN khác nhau cần trao đổi dữ liệu. Thiết bị đảm nhiệm việc nối các mạng là gì?
+A. Hub.
+B. Repeater.
+C. Access Point.
+*D. Router.
+
+Câu 13: Doanh nghiệp cần kiểm soát lưu lượng giữa mạng nội bộ và mạng bên ngoài. Thiết bị chuyên trách là gì?
+*A. Firewall.
+B. Switch.
+C. Hub.
+D. Card mạng.
+
+Câu 14: Hai thiết bị chỉ trao đổi thành công khi cùng tuân thủ một tập quy tắc truyền nhận. Tập quy tắc đó gọi là gì?
+A. Mô hình quản trị.
+*B. Giao thức mạng.
+C. Kiến trúc phần cứng.
+D. Hệ thống tập tin.
+
+Câu 15: Một máy cung cấp dịch vụ lưu tệp, máy khác gửi yêu cầu sử dụng dịch vụ. Máy cung cấp được gọi là gì?
+A. Client.
+B. Gateway.
+*C. Server.
+D. Workstation.
+
+Câu 16: Một hệ thống mạng có phạm vi toàn cầu được phân loại là gì?
+A. LAN.
+B. MAN.
+C. CAN.
+*D. GAN.
+
+Câu 17: Một nhà mạng kết nối hạ tầng trên phạm vi quốc gia và châu lục. Tên của loại mạng này?
+*A. WAN.
+B. LAN.
+C. MAN.
+D. PAN.
+
+Câu 18: Một thành phố triển khai mạng kết nối nhiều cơ quan trong nội đô. Tên của loại mạng này?
+A. LAN.
+*B. MAN.
+C. WAN.
+D. PAN.
+
+Câu 19: Quan sát hình: các máy cùng nối vào một đường truyền chính. Cho biết tên gọi của topology mạng này?
+Hình: images/mmt-c1-q19.png
+A. Star.
+B. Ring.
+*C. Bus.
+D. Mesh.
+
+Câu 20: Quan sát hình: các máy nối độc lập đến một thiết bị trung tâm. Cho biết tên gọi của topology mạng này?
+Hình: images/mmt-c1-q20.png
+A. Bus.
+B. Ring.
+C. Mesh.
+*D. Star.
+
+Câu 21: Quan sát hình: mỗi máy nối với hai máy lân cận tạo thành đường khép kín. Cho biết tên gọi của topology mạng này?
+Hình: images/mmt-c1-q21.png
+*A. Ring.
+B. Bus.
+C. Star.
+D. Mesh.
+
+Câu 22: Quan sát hình: mỗi máy có liên kết điểm - điểm với các máy còn lại. Cho biết tên gọi của topology mạng này?
+Hình: images/mmt-c1-q22.png
+A. Bus.
+*B. Mesh.
+C. Star.
+D. Ring.
+
+Câu 23: Một kết nối mạng máy tính được thiết lập và giữ nguyên một kênh trong suốt phiên liên lạc. Kỹ thuật này là gì?
+A. Chuyển mạch gói.
+B. Chuyển mạch thông báo.
+*C. Chuyển mạch kênh.
+D. Chuyển mạch quảng bá.
+
+Câu 24: Một kết nối mạng máy tính mà thông tin truyền được giữ toàn bộ tại trạm trung gian trước khi chuyển tiếp. Kỹ thuật này là gì?
+A. Chuyển mạch kênh cố định.
+B. Chuyển mạch gói độc lập.
+C. Chuyển mạch tế bào.
+*D. Chuyển mạch thông báo.
+
+Câu 25: Một kết nối mạng máy tính mà dữ liệu được chia thành nhiều đơn vị nhỏ có thể đi theo các tuyến đường khác nhau để đến đích. Kỹ thuật này là gì?
+*A. Chuyển mạch gói.
+B. Chuyển mạch kênh.
+C. Chuyển mạch thông báo.
+D. Chuyển mạch tần số.
+
+Câu 26: Mạng máy tính của doanh nghiệp dùng mô hình quản trị kiểu: mỗi máy vừa yêu cầu tài nguyên vừa cung cấp tài nguyên mạng. Mô hình quản trị này có tên gọi là gì?
+A. Client-Server.
+*B. Peer-to-Peer.
+C. Domain tập trung.
+D. Cloud chuyên dụng.
+
+Câu 27: Mạng máy tính của doanh nghiệp dùng mô hình quản trị kiểu: dùng một (hay nhiều) máy chuyên cung cấp dịch vụ, các máy còn lại truy cập dịch vụ của những máy đó. Mô hình quản trị này có tên gọi là gì?
+A. Peer-to-Peer.
+B. Workgroup ngang hàng.
+*C. Client-Server.
+D. Domain phân tán.
+
+Câu 28: Mạng máy tính của doanh nghiệp dùng mô hình quản trị kiểu: tất cả các tài khoản và tài nguyên mạng được đưa vào một không gian quản lý tập trung. Mô hình quản trị này có tên gọi là gì?
+A. Peer-to-Peer.
+B. Workgroup ngang hàng.
+C. Client-Server phi tập trung.
+*D. Domain network.
+
+Câu 29: Mô hình nào được dùng để tham chiếu các hoạt động truyền thông mạng máy tính?
+*A. OSI (Open Systems Interconnection).
+B. ISO (International Organization for Standardization).
+C. Client-Server.
+D. Peer-to-Peer.
+
+Câu 30: Mô hình OSI được phân thành bao nhiêu tầng?
+A. 4 tầng.
+*B. 7 tầng.
+C. 5 tầng.
+D. 8 tầng.
+
+Câu 31: Một công ty chỉ kết nối các máy trong một tòa nhà để chia sẻ tệp và máy in. Vì sao hệ thống này được xem là LAN?
+A. Có nhiều tài khoản.
+B. Dùng địa chỉ IP.
+*C. Phạm vi địa lý nhỏ.
+D. Có kết nối Internet.
+
+Câu 32: Hai văn phòng cách xa nhau ở hai tỉnh được kết nối thường xuyên. Đặc điểm nào khiến hệ thống gần với WAN hơn LAN?
+A. Số máy tính ít.
+B. Cùng hãng thiết bị.
+C. Dùng chung phần mềm.
+*D. Phạm vi địa lý rộng.
+
+Câu 33: Một máy Windows và một máy Linux cần trao đổi dữ liệu. Điều kiện quan trọng nhất để chúng giao tiếp là gì?
+*A. Dùng giao thức tương thích.
+B. Có dung lượng RAM bằng nhau.
+C. Cài cùng hệ điều hành giống nhau.
+D. Dùng bộ xử lý cùng kiến trúc.
+
+Câu 34: Lưu lượng từ Internet cần được kiểm tra trước khi vào mạng nội bộ. Vì sao firewall phù hợp hơn switch?
+A. Firewall chỉ chuyển frame nội bộ.
+*B. Firewall lọc theo quy tắc.
+C. Firewall tự cấp địa chỉ IP.
+D. Firewall cung cấp truy cập Wi-Fi.
+
+Câu 35: Một mạng Bus đang hoạt động thì đường truyền chính bị đứt. Hậu quả có khả năng xảy ra là gì?
+A. Chỉ router bị lỗi.
+B. Mỗi nút tự đổi tuyến.
+*C. Nhiều nút mất liên lạc.
+D. Mạng chuyển thành Star.
+
+Câu 36: Trong mạng Star, cáp nối một máy trạm đến switch bị hỏng. Vì sao các máy khác vẫn hoạt động?
+A. Mọi máy dùng chung một cáp trục chính.
+B. Các máy nối tiếp thành vòng kín.
+C. Mỗi máy có nhiều đường dự phòng.
+*D. Các nhánh kết nối độc lập.
+
+Câu 37: Trong mạng Star, thiết bị trung tâm ngừng hoạt động. Vì sao toàn mạng có thể gián đoạn?
+*A. Trung tâm là điểm kết nối chung.
+B. Các máy nối tiếp thành một vòng khép kín.
+C. Mỗi máy dùng một tuyến Internet riêng.
+D. Các máy đều hoạt động như router.
+
+Câu 38: Trong mạng Ring đơn, một đoạn cáp bị đứt. Nguyên nhân nào làm nhiều trạm mất liên lạc?
+A. Switch trung tâm mất toàn bộ nguồn điện.
+*B. Đường truyền khép kín bị phá vỡ.
+C. Mọi máy tự đổi địa chỉ MAC.
+D. Router xóa toàn bộ bảng định tuyến.
+
+Câu 39: Một hệ thống cần duy trì liên lạc dù một liên kết bị hỏng. Vì sao Mesh có ưu thế?
+A. Chỉ dùng một cáp trục.
+B. Không cần thiết bị mạng.
+*C. Có nhiều đường thay thế.
+D. Mọi nút dùng chung cổng.
+
+Câu 40: Một kênh đã được dành riêng nhưng hai bên tạm ngừng truyền dữ liệu. Nhược điểm của chuyển mạch kênh là gì?
+A. Gói tin mất địa chỉ.
+B. Thông báo bị chia nhỏ.
+C. Trạm trung gian phải lưu.
+*D. Tài nguyên vẫn bị chiếm.
+
+Câu 41: Một trạm chỉ chuyển thông báo sau khi đã nhận và lưu toàn bộ nội dung. Cơ chế này được hiểu là gì?
+*A. Lưu và chuyển tiếp.
+B. Thiết lập kênh riêng.
+C. Truyền đồng thời.
+D. Phát quảng bá liên tục.
+
+Câu 42: Các gói của cùng một tệp đến đích qua những tuyến khác nhau. Điều này phản ánh đặc điểm nào?
+A. Kênh cố định.
+*B. Định tuyến độc lập.
+C. Đường truyền khép kín.
+D. Tài nguyên dành riêng.
+
+Câu 43: Một văn phòng 8 máy không có quản trị viên chuyên trách, mỗi người tự chia sẻ thư mục của mình. Vì sao Peer-to-Peer phù hợp?
+A. Cần Domain Controller.
+B. Mọi dịch vụ phải tập trung.
+*C. Quản trị phân tán đơn giản.
+D. Chỉ dùng cho mạng toàn cầu.
+
+Câu 44: Một trường cần máy chủ web và máy chủ tệp phục vụ nhiều máy trạm. Vì sao Client-Server phù hợp?
+A. Mọi máy có vai trò hoàn toàn như nhau.
+B. Không cần tài khoản để truy cập.
+C. Mỗi máy tự quản lý tài nguyên của riêng mình.
+*D. Dịch vụ được tổ chức tập trung.
+
+Câu 45: Nhân viên đăng nhập một tài khoản để sử dụng tài nguyên tại nhiều máy trong doanh nghiệp. Lợi ích nổi bật của Domain là gì?
+*A. Quản lý tài khoản tập trung.
+B. Giảm tổng số cáp kết nối mạng.
+C. Tăng hiệu năng xử lý của máy trạm.
+D. Thay thế toàn bộ giao thức xác thực.
+
+Câu 46: Một phòng họp cần kết nối laptop linh hoạt mà không kéo thêm cáp đến từng vị trí. Môi trường nào phù hợp nhất?
+A. Cáp đồng trục.
+*B. Sóng Wi-Fi.
+C. Cáp xoắn đôi.
+D. Cáp quang.
+
+Câu 47: Một switch nối các máy trong LAN, còn router nối LAN với mạng khác. Điểm khác nhau cốt lõi là gì?
+A. Switch nối các mạng, router nối thiết bị trong LAN.
+B. Cả hai chỉ cung cấp kết nối không dây.
+*C. Switch nối thiết bị trong LAN, router nối các mạng.
+D. Cả hai chỉ kiểm soát tài khoản người dùng.
+
+Câu 48: Một máy gửi yêu cầu tải tệp, máy khác trả dữ liệu. Cặp vai trò nào mô tả đúng tình huống?
+A. Router và Switch.
+B. Hub và Firewall.
+C. LAN và WAN.
+*D. Client và Server.
+
+Câu 49: Một bệnh viện kết nối các cơ sở trong cùng đô thị. Vì sao MAN hợp lý hơn WAN?
+*A. Phạm vi chủ yếu trong thành phố.
+B. Phạm vi trải rộng giữa nhiều tỉnh thành.
+C. Phạm vi giới hạn trong một phòng máy.
+D. Phạm vi bao phủ trên toàn thế giới.
+
+Câu 50: Nhân viên làm việc từ xa truy cập tài nguyên của cơ quan qua mạng. Xu hướng nào được thể hiện?
+A. Loại bỏ dịch vụ mạng.
+*B. Truy cập dữ liệu từ xa.
+C. Giảm tương tác người dùng.
+D. Thay mạng bằng máy đơn.
+
+Câu 51: Một nền tảng cung cấp đồng thời thoại, video và dữ liệu. Điều này thể hiện xu hướng nào của mạng?
+A. Chỉ truyền văn bản.
+B. Tách rời mọi dịch vụ.
+*C. Dịch vụ đa phương tiện.
+D. Giảm khả năng tương tác.
+
+Câu 52: Một doanh nghiệp mua một máy in mạng thay vì trang bị máy in riêng cho từng nhân viên. Lợi ích trực tiếp là gì?
+A. Tăng số cổng router.
+B. Đổi topology vật lý.
+C. Loại bỏ tài khoản.
+*D. Dùng chung thiết bị.
+
+Câu 53: Một sơ đồ có máy tính và cáp nhưng không quy định cách các thiết bị trao đổi dữ liệu. Thành phần nào còn thiếu?
+*A. Giao thức mạng.
+B. Thiết bị đầu cuối.
+C. Môi trường truyền.
+D. Nguồn điện thiết bị.
+
+Câu 54: Một phòng máy thường xuyên thêm hoặc bớt máy trạm. Vì sao Star dễ mở rộng hơn Bus?
+A. Mọi máy nối thành vòng.
+*B. Mỗi máy có nhánh riêng.
+C. Chỉ dùng một cáp trục.
+D. Không có thiết bị trung tâm.
+
+Câu 55: Một phòng thực hành 30 máy cần dễ cô lập lỗi cáp tại từng máy và thuận tiện mở rộng. Nên chọn topology nào?
+A. Bus.
+B. Ring.
+*C. Star.
+D. Mesh toàn phần.
+
+Câu 56: Quan sát hình mạng Bus. Khi terminator ở một đầu cáp bị lỗi, biện pháp phù hợp nhất là gì?
+Hình: images/mmt-c1-q56.png
+A. Kiểm tra toàn bộ dây nhánh của từng máy.
+B. Thay thiết bị switch trung tâm.
+C. Cấu hình lại router biên.
+*D. Kiểm tra và thay terminator.
+
+Câu 57: Một nhóm khởi nghiệp có 6 máy, ngân sách thấp và chỉ cần chia sẻ tệp nội bộ, không có máy chủ chuyên dụng. Nên chọn mô hình nào?
+*A. Peer-to-Peer.
+B. Client-Server.
+C. Domain tập trung.
+D. WAN phân cấp.
+
+Câu 58: Một trường có 200 máy và cần áp dụng thống nhất tài khoản, quyền truy cập và chính sách. Nên chọn mô hình nào?
+A. Peer-to-Peer.
+*B. Domain network.
+C. Bus topology.
+D. Workgroup phân tán.
+
+Câu 59: Một ứng dụng truyền dữ liệu theo từng đợt, không cần giữ riêng kênh khi không có dữ liệu. Kỹ thuật nào phù hợp?
+A. Chuyển mạch kênh.
+B. Chuyển mạch thông báo toàn khối.
+*C. Chuyển mạch gói.
+D. Kênh thuê riêng cố định.
+
+Câu 60: Một thành phố cần kết nối các trường đại học nằm ở nhiều quận nhưng vẫn trong cùng đô thị. Loại mạng nào phù hợp?
+A. LAN.
+B. WAN.
+C. GAN.
+*D. MAN.

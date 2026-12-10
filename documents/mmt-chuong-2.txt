@@ -1,0 +1,549 @@
+# Mạng máy tính - Chương 2: Công nghệ mạng cục bộ (LAN)
+$ Chủ đề: Mạng máy tính
+> Ngân hàng câu hỏi trắc nghiệm môn Mạng máy tính (Chương 2: Công nghệ mạng cục bộ (LAN)) — Gồm 89 câu hỏi có đáp án chuẩn.
+@ Thời gian: 65
+
+Câu 1: Trong buổi khảo sát, kỹ thuật viên nhận thấy mạng chỉ kết nối các thiết bị trong nội bộ tòa nhà. Hệ thống mạng này được gọi là gì?
+*A. Mạng cục bộ (LAN).
+B. Mạng đô thị (MAN).
+C. Mạng diện rộng (WAN).
+D. Mạng toàn cầu (GAN).
+
+Câu 2: Mạng máy tính sử dụng một đường cáp chính chạy lần lượt qua nhiều máy trạm và có điểm kết thúc (terminator) ở hai đầu. Đây là topology nào?
+A. Star.
+*B. Bus.
+C. Ring.
+D. Point-to-Point.
+
+Câu 3: Các máy trạm nối tiếp nhau, trong đó máy cuối nối trở lại máy đầu để tạo vòng kín. Đây là topology nào?
+A. Bus.
+B. Star.
+*C. Ring.
+D. Point-to-Point.
+
+Câu 4: Mỗi máy trạm kéo một đường cáp riêng về Hub hoặc Switch. Đây là topology nào?
+A. Bus.
+B. Ring.
+C. Point-to-Point.
+*D. Star.
+
+Câu 5: Hai thiết bị mạng được nối trực tiếp với nhau bằng một liên kết riêng. Đây là topology nào?
+*A. Điểm - điểm.
+B. Bus nối tiếp.
+C. Ring khép kín.
+D. Star tập trung.
+
+Câu 6: Một phòng thực hành dùng dây cáp để mang tín hiệu giữa các máy. Đây là môi trường truyền dẫn nào?
+A. Không dây (Wireless).
+*B. Có dây (Wired).
+C. Truyền qua vệ tinh.
+D. Truyền qua mạng di động.
+
+Câu 7: Laptop trao đổi dữ liệu trong mạng nội bộ bằng sóng cao tần. Đây là môi trường truyền dẫn nào?
+A. Có dây (Wired).
+B. Cáp đồng trục.
+*C. Không dây.
+D. Cáp xoắn đôi.
+
+Câu 8: Cáp quang truyền tín hiệu số chủ yếu dưới dạng nào?
+A. Dòng điện.
+B. Sóng vô tuyến.
+C. Xung từ trường.
+*D. Ánh sáng.
+
+Câu 9: Một mạng Bus cũ cần thay đường cáp trục. Loại cáp nào thường gắn với topology này?
+*A. Cáp đồng trục.
+B. Cáp xoắn đôi.
+C. Cáp quang đa mode.
+D. Cáp điện thoại.
+
+Câu 10: Một mạng Star dùng Switch làm thiết bị trung tâm. Loại cáp đồng nào thường được dùng tới máy trạm?
+A. Cáp đồng trục.
+*B. Cáp xoắn đôi.
+C. Cáp điện thoại.
+D. Cáp nguồn hạ thế.
+
+Câu 11: Nhân viên nhìn thấy tên SSID khi tìm mạng không dây nội bộ. Mạng Wi-Fi này còn được gọi là gì?
+A. VLAN.
+B. WAN.
+*C. WLAN.
+D. MAN.
+
+Câu 12: Nhiều thiết bị có thể cùng yêu cầu sử dụng một đường truyền chung. Môi trường này được gọi là gì?
+A. Môi trường điểm - điểm.
+B. Môi trường lưu trữ.
+C. Môi trường định tuyến.
+*D. Môi trường đa truy cập.
+
+Câu 13: Mỗi card mạng có một địa chỉ dùng để nhận dạng khi truy cập môi trường truyền. Địa chỉ đó là gì?
+*A. Địa chỉ MAC.
+B. Địa chỉ IP.
+C. Số hiệu cổng.
+D. Tên miền DNS.
+
+Câu 14: Một mạng Ethernet có dây dùng cơ chế vừa cảm nhận sóng mang vừa phát hiện va chạm. Cơ chế đó là gì?
+A. CSMA/CA.
+*B. CSMA/CD.
+C. Token Passing.
+D. Circuit Switching.
+
+Câu 15: Một mạng Wi-Fi cần tránh xung đột trước khi phát dữ liệu. Cơ chế truy cập phù hợp là gì?
+A. CSMA/CD.
+B. Token Passing.
+*C. CSMA/CA.
+D. Circuit Switching.
+
+Câu 16: Theo CSMA/CD, trước khi phát frame dữ liệu, máy tính phát phải thực hiện thao tác nào?
+A. Yêu cầu Router cấp tuyến.
+B. Đổi địa chỉ MAC nguồn.
+C. Chờ nhận thẻ bài Token.
+*D. Lắng nghe đường truyền.
+
+Câu 17: Trong CSMA/CD, khi phát hiện xung đột, trạm phải xử lý thế nào trước khi gửi lại?
+*A. Dừng phát và chờ ngẫu nhiên.
+B. Tiếp tục phát đến hết frame dữ liệu.
+C. Đổi cổng trên Switch trung tâm.
+D. Yêu cầu đích gửi gói CTS.
+
+Câu 18: Trong thủ tục CSMA/CA có RTS/CTS, gói nào được bên gửi phát trước?
+A. CTS.
+*B. RTS.
+C. ACK.
+D. DATA.
+
+Câu 19: Trong mạng Token Ring, thẻ bài Token chủ yếu cấp quyền gì cho một trạm?
+A. Quyền thay đổi địa chỉ IP.
+B. Quyền cấu hình Router biên.
+*C. Truy cập đường truyền.
+D. Quyền cấp tài khoản mạng.
+
+Câu 20: Khi lắp mạng Bus bằng cáp đồng trục, Terminator được đặt ở đâu?
+A. Mỗi cổng của Hub.
+B. Giữa Router và Switch.
+C. Sau từng card mạng.
+*D. Hai đầu đoạn Bus.
+
+Câu 21: Kỹ thuật viên cần bấm đầu nối cho cáp đồng trục của mạng Bus. Đầu nối phù hợp là gì?
+*A. BNC.
+B. RJ-45.
+C. RJ-11.
+D. SC.
+
+Câu 22: Một máy tính tham gia mạng Star bằng cáp xoắn đôi. Cổng phổ biến trên card mạng là gì?
+A. BNC.
+*B. RJ-45.
+C. RJ-11.
+D. Console.
+
+Câu 23: Một nhánh cáp xoắn đôi nối máy tính với Switch được thiết kế theo giới hạn thông dụng nào?
+A. Tối đa 185 m.
+B. Tối đa 500 m.
+*C. Tối đa 100 m.
+D. Tối đa 2 km.
+
+Câu 24: Kỹ thuật viên chọn loại cáp xoắn đôi không có lớp vỏ kim loại chống nhiễu. Đó là cáp gì?
+A. STP.
+B. Coaxial.
+C. Fiber.
+*D. UTP.
+
+Câu 25: Một dây cáp xoắn đôi có thêm lớp kim loại chống nhiễu cho dây cáp. Đó là cáp gì?
+*A. STP.
+B. UTP.
+C. Coaxial.
+D. Fiber.
+
+Câu 26: Trong mô hình OSI, Hub hoạt động chủ yếu ở tầng nào?
+A. Tầng Liên kết dữ liệu (Layer 2).
+*B. Tầng Vật lý (Layer 1).
+C. Tầng Mạng (Layer 3).
+D. Tầng Giao vận (Layer 4).
+
+Câu 27: Một frame dữ liệu đi vào một cổng của Hub. Hub thường chuyển tín hiệu đó theo cách nào?
+A. Chỉ phát tới cổng có MAC đích.
+B. Chỉ phát tới cổng Gateway.
+*C. Phát ra tất cả các cổng.
+D. Giữ lại trong bảng định tuyến.
+
+Câu 28: Trong mô hình OSI, Switch Ethernet thông thường hoạt động chủ yếu ở tầng nào?
+A. Layer 1.
+B. Layer 3.
+C. Layer 4.
+*D. Layer 2.
+
+Câu 29: Bộ nhớ của Switch lưu quan hệ nào để hỗ trợ chuyển tiếp frame dữ liệu trong LAN?
+*A. Địa chỉ MAC và cổng.
+B. Địa chỉ IP và tên miền.
+C. Số hiệu cổng và ứng dụng.
+D. Tài khoản và mật khẩu.
+
+Câu 30: Khi Switch chọn cổng ra cho một frame dữ liệu, Switch tham chiếu trường nào của frame?
+A. Source MAC address.
+*B. Destination MAC address.
+C. Source IP address.
+D. Destination port number.
+
+Câu 31: Một máy biết địa chỉ IP của máy đích nhưng chưa biết địa chỉ phần cứng. Giao thức nào hỗ trợ tìm MAC tương ứng?
+A. DHCP.
+B. DNS.
+*C. ARP.
+D. HTTP.
+
+Câu 32: Một tín hiệu trên cáp bị suy hao sau khi truyền xa. Thiết bị nào tiếp nhận và phát lại tín hiệu mạnh hơn?
+A. Router.
+B. Firewall.
+C. Gateway.
+*D. Repeater.
+
+Câu 33: Vì sao hệ thống mạng LAN phù hợp để triển khai mạng doanh nghiệp kết nối các máy tính và thiết bị trong một tòa nhà?
+*A. Phạm vi hẹp và tốc độ cao.
+B. Phạm vi toàn cầu và độ trễ lớn.
+C. Phụ thuộc hoàn toàn vào vệ tinh.
+D. Chỉ hoạt động qua mạng di động.
+
+Câu 34: Trong mạng Bus, cáp trục chính bị đứt giữa tuyến. Vì sao nhiều máy có thể mất liên lạc?
+A. Mỗi máy có một đường riêng tới Switch.
+*B. Các máy dùng chung đường truyền chính.
+C. Dữ liệu luôn đi qua Router dự phòng.
+D. Mỗi máy có nhiều liên kết điểm - điểm.
+
+Câu 35: Trong mạng Star, cáp nối riêng một máy trạm tới Switch bị hỏng. Vì sao các máy khác thường vẫn hoạt động?
+A. Mọi máy cùng dùng một cáp trục.
+B. Các máy nối tiếp thành vòng kín.
+*C. Các nhánh kết nối độc lập.
+D. Switch chuyển thành Repeater.
+
+Câu 36: Trong mạng Star, khi Switch trung tâm mất nguồn, toàn bộ các máy bị gián đoạn kết nối mạng. Vì sao?
+A. Mỗi máy chỉ dùng cáp đồng trục.
+B. Các máy tự tạo thành vòng dự phòng.
+C. Địa chỉ MAC của máy bị đổi.
+*D. Switch là điểm kết nối chung.
+
+Câu 37: Một đoạn cáp của mạng Ring đơn bị đứt. Vì sao lưu lượng trên vòng có thể dừng?
+*A. Vòng truyền bị hở.
+B. Hub trung tâm xóa bảng MAC.
+C. Router thay đổi Network ID.
+D. Mỗi máy chuyển sang Wi-Fi.
+
+Câu 38: Hai thiết bị cần một liên kết riêng, không chia sẻ thiết bị trung tâm với máy khác. Vì sao Point-to-Point phù hợp?
+A. Mọi nút dùng chung cáp trục.
+*B. Liên kết trực tiếp hai đầu.
+C. Tất cả máy phụ thuộc một Hub.
+D. Dữ liệu phải đi hết một vòng.
+
+Câu 39: Một tuyến cáp chạy gần động cơ công suất lớn, nơi có nhiễu điện từ mạnh. Vì sao cáp quang có lợi hơn cáp đồng?
+A. Cáp quang dùng đầu nối RJ-11.
+B. Cáp quang luôn cần Hub Layer 1.
+*C. Không chịu nhiễu điện từ.
+D. Tín hiệu quang truyền bằng điện áp.
+
+Câu 40: Một văn phòng thông thường, ít nhiễu và cần tiết kiệm chi phí, chọn UTP thay cho STP. Lý do hợp lý là gì?
+A. UTP có nhiều lớp kim loại hơn STP.
+B. UTP truyền dữ liệu bằng ánh sáng.
+C. UTP chỉ dùng cho mạng Ring.
+*D. UTP đủ dùng và dễ triển khai.
+
+Câu 41: Quan sát lưu đồ CSMA/CD. Nếu trạm phát hiện đường truyền đang bận, hành động tiếp theo là gì?
+Hình: images/mmt-c2-q41.png
+*A. Chờ đến khi đường truyền rỗi.
+B. Phát ngay để giành quyền truy cập.
+C. Gửi CTS cho trạm đang truyền.
+D. Đổi sang địa chỉ MAC khác.
+
+Câu 42: Trong cơ chế CSMA/CA. Ý nghĩa chính của gói CTS do bên nhận gửi là gì?
+A. Xác nhận đã nhận đủ dữ liệu.
+*B. Cho phép bên gửi truyền dữ liệu.
+C. Thông báo đã phát hiện xung đột.
+D. Cấp địa chỉ IP cho bên gửi.
+
+Câu 43: Sau khi nhận đủ dữ liệu trong thủ tục CSMA/CA, bên nhận gửi ACK. Gói này thể hiện điều gì?
+A. Đường truyền đang xảy ra va chạm.
+B. Bên gửi phải đổi địa chỉ MAC.
+*C. Dữ liệu đã được nhận thành công.
+D. Router đã chọn xong tuyến đi.
+
+Câu 44: Trong Token Ring, vì sao việc chỉ một Token hợp lệ lưu chuyển có thể hạn chế xung đột?
+A. Mọi trạm cùng phát khi thấy đường rỗi.
+B. Hub phát dữ liệu ra toàn bộ cổng.
+C. Router cấp quyền theo địa chỉ IP.
+*D. Chỉ trạm giữ Token mới được phát.
+
+Câu 45: Một Hub nối nhiều máy trạm nhưng tại một thời điểm chỉ có một luồng dữ liệu hiệu quả. Nguyên nhân chính là gì?
+*A. Các cổng chia sẻ môi trường.
+B. Mỗi cổng có bảng MAC độc lập.
+C. Hub định tuyến giữa nhiều Network ID.
+D. Hub dùng cáp quang cho từng máy.
+
+Câu 46: Một Switch có thể phục vụ nhiều cặp máy trao đổi đồng thời tốt hơn Hub. Đặc điểm nào tạo ra khác biệt này?
+A. Switch phát mọi frame ra mọi cổng.
+*B. Switch chuyển frame tới cổng đích.
+C. Switch chỉ làm nhiệm vụ khuếch đại.
+D. Switch không sử dụng địa chỉ MAC.
+
+Câu 47: Quan sát bảng MAC của Switch. Nếu một frame có Source Address: 00001234BBBB và Destination address: 00001234EEEE, switch sẽ chuyển frame tới cổng nào?
+Hình: images/mmt-c2-q47.png
+A. Cổng 1.
+B. Cổng 3.
+*C. Cổng 8.
+D. Cổng 6.
+
+Câu 48: Switch đã biết cổng tương ứng với MAC đích. Vì sao card mạng ở các máy không phải đích thường không nhận gói unicast đó?
+A. Switch đổi frame thành tín hiệu Wi-Fi.
+B. Switch gửi frame qua mọi cổng như Hub.
+C. Switch yêu cầu Router phát lại frame.
+*D. Chỉ chuyển tới cổng đích.
+
+Câu 49: Máy A có IP address: 192.168.1.10 gửi gói ARP Request có chứa nội dung “192.168.1.20”. Máy A cần tìm thông tin nào khi gửi gói này?
+*A. Địa chỉ MAC tương ứng.
+B. Tên miền DNS tương ứng.
+C. Số hiệu cổng ứng dụng.
+D. Mật khẩu tài khoản mạng.
+
+Câu 50: Thiết bị Fiber Converter dùng nối cáp quang với cáp mạng Ethernet. Chức năng cốt lõi của thiết bị là gì?
+A. Cấp địa chỉ IP tự động.
+*B. Chuyển đổi quang - điện.
+C. Lọc truy cập từ Internet.
+D. Chọn tuyến giữa các mạng.
+
+Câu 51: Một Access Point nối thiết bị Wi-Fi vào LAN có dây. Sự chuyển đổi môi trường nào diễn ra?
+A. Ánh sáng và tín hiệu vệ tinh.
+B. Cáp đồng trục và đường điện thoại.
+*C. Sóng không dây và tín hiệu điện.
+D. Địa chỉ IP và tên miền DNS.
+
+Câu 52: Một Repeater được đặt giữa hai đoạn cáp dài. Vì sao thiết bị này không thay thế được Router?
+A. Vì Repeater có bảng định tuyến IP.
+B. Vì Repeater chia mạng theo Network ID.
+C. Vì Repeater lọc lưu lượng theo luật.
+*D. Vì Repeater chỉ tái tạo tín hiệu.
+
+Câu 53: Hai mạng LAN dùng hai Network ID khác nhau cần trao đổi dữ liệu. Vì sao phải dùng Router?
+*A. Router định tuyến giữa các mạng.
+B. Router chỉ khuếch đại tín hiệu yếu.
+C. Router chỉ bấm lại đầu cáp RJ-45.
+D. Router phát mọi frame ra mọi cổng.
+
+Câu 54: Máy trạm gửi dữ liệu tới một IP nằm ngoài LAN và chuyển gói cho Gateway. Trong tình huống này, Gateway thường là gì?
+A. Một Terminator của Bus.
+*B. Cổng LAN của Router.
+C. Một cổng bất kỳ của Hub.
+D. Đầu nối BNC trên card mạng.
+
+Câu 55: Một tổ chức đặt Firewall giữa LAN và Internet. Vì sao Firewall phù hợp cho vị trí này?
+A. Chỉ dùng để khuếch đại tín hiệu.
+B. Chỉ dùng để nối cáp quang.
+*C. Có thể lọc lưu lượng theo luật.
+D. Chỉ cấp thẻ bài Token.
+
+Câu 56: Trong kết nối Ethernet 10/100 Mbps, card mạng dùng chân 1 và 2 cho chức năng nào?
+A. Nhận dữ liệu vào.
+B. Cấp nguồn cho Router.
+C. Kết nối dây chống nhiễu.
+*D. Truyền dữ liệu ra.
+
+Câu 57: Trong kết nối Ethernet 10/100 Mbps, card mạng dùng chân 3 và 6 cho chức năng nào?
+*A. Nhận dữ liệu vào.
+B. Truyền dữ liệu ra.
+C. Cấp địa chỉ MAC.
+D. Kết nối dây tiếp địa.
+
+Câu 58: Một liên kết 1000BASE-T đạt tốc độ Gigabit qua cáp xoắn đôi. Vì sao cáp cần đủ bốn cặp dây?
+A. Chỉ một cặp mang toàn bộ dữ liệu.
+*B. Gigabit Ethernet sử dụng cả bốn cặp.
+C. Hai cặp còn lại làm dây nguồn bắt buộc.
+D. Bốn cặp chỉ dùng để chống nhiễu.
+
+Câu 59: Theo quy tắc bấm cáp truyền thống, vì sao dây thẳng phù hợp để nối PC với Switch?
+A. Hai thiết bị đều là cổng cùng loại.
+B. Hai đầu cáp phải dùng hai chuẩn khác nhau.
+*C. Hai thiết bị có vai trò cổng khác loại.
+D. PC và Switch chỉ dùng cáp đồng trục.
+
+Câu 60: Theo quy tắc bấm cáp truyền thống, vì sao dây chéo được dùng để nối trực tiếp hai PC không hỗ trợ Auto MDI-X?
+A. Hai thiết bị dùng hai Network ID khác nhau.
+B. Hai PC chỉ có đầu nối BNC.
+C. Dây chéo làm nhiệm vụ định tuyến.
+*D. Hai thiết bị có vai trò cổng cùng loại.
+
+Câu 61: Một kỹ thuật viên so sánh T568A và T568B. Khác biệt chính giữa hai chuẩn nằm ở đâu?
+*A. Vị trí hai cặp xanh lá và cam.
+B. Số lượng chân của đầu RJ-45.
+C. Chiều dài tối đa của sợi cáp.
+D. Số lớp chống nhiễu của vỏ cáp.
+
+Câu 62: Dựa vào cấu tạo các loại cáp xoắn đôi. Vì sao STP hoặc S/FTP phù hợp hơn UTP ở nơi có nhiễu mạnh?
+A. Có lõi truyền tín hiệu bằng ánh sáng.
+*B. Có lớp kim loại chống nhiễu.
+C. Chỉ sử dụng hai dây dẫn.
+D. Không cần đầu nối RJ-45.
+
+Câu 63: Cáp mạng ghi 100BASE-TX. Tên gọi tốc độ tương ứng của công nghệ Ethernet là gì?
+A. Ethernet 10 Mbps.
+B. Gigabit Ethernet.
+*C. Fast Ethernet.
+D. 10 Gigabit Ethernet.
+
+Câu 64: Hai máy trao đổi dữ liệu theo chế độ Full duplex. Điều này có nghĩa là gì?
+A. Chỉ một chiều tại một thời điểm.
+B. Dữ liệu chỉ truyền theo vòng.
+C. Mỗi lần chỉ một máy được nối mạng.
+*D. Hai chiều truyền đồng thời.
+
+Câu 65: Một phòng thực hành có 30 máy, cần dễ mở rộng và khi hỏng cáp ở một máy không làm gián đoạn các máy khác. Nên chọn topology nào?
+*A. Star.
+B. Bus.
+C. Ring.
+D. Bus kết hợp Ring.
+
+Câu 66: Trong mạng Star topology. Nếu tất cả máy mất kết nối trong khi các dây mạng không bị đứ hoặc tách rời. Thiết bị nào cần kiểm tra trước?
+A. Terminator ở đầu cáp trục.
+B. Bộ chuyển đổi quang - điện.
+*C. Hub hoặc Switch trung tâm.
+D. Đầu nối BNC trên từng máy.
+
+Câu 67: Một văn phòng cần liên kết Gigabit Ethernet dài 80 m bằng cáp đồng và đầu RJ-45. Lựa chọn nào phù hợp?
+A. Cáp Cat3 hoặc Cat4.
+B. Cáp đồng trục ThinNet.
+C. Cáp điện thoại hai đôi.
+*D. Cáp Cat5e hoặc Cat6.
+
+Câu 68: Một khu đất (campus) cần kéo cáp nối mạng giữa các tòa nhà (đường cáp backbone). Nên ưu tiên loại cáp nào?
+*A. Cáp quang.
+B. Cáp đồng trục.
+C. Cáp xoắn đôi UTP.
+D. Cáp điện thoại RJ-11.
+
+Câu 69: Hai PC cũ cần nối trực tiếp bằng cáp xoắn đôi và đều không hỗ trợ Auto MDI-X. Nên bấm loại cáp nào?
+A. Cáp thẳng.
+B. Cáp Console.
+*C. Cáp chéo.
+D. Cáp đồng trục.
+
+Câu 70: Một PC cần nối với Switch bằng cáp xoắn đôi theo cách bấm truyền thống. Nên dùng loại cáp nào?
+A. Cáp chéo.
+B. Cáp Console.
+C. Cáp đồng trục.
+*D. Cáp thẳng.
+
+Câu 71: Đường quang từ nhà cung cấp cần nối vào cổng Ethernet của Switch. Thiết bị nào giải quyết đúng yêu cầu?
+*A. Fiber Converter.
+B. Repeater khuếch đại tín hiệu.
+C. Firewall lọc truy cập mạng.
+D. Access Point kết nối không dây.
+
+Câu 72: Phòng họp cần cho laptop dùng Wi-Fi truy cập cùng LAN có dây của công ty. Thiết bị nào nên được triển khai?
+A. Terminator.
+*B. Access Point.
+C. BNC Connector.
+D. Token Ring MAU.
+
+Câu 73: Một đoạn cáp dài làm tín hiệu suy yếu nhưng các thiết bị vẫn thuộc cùng một LAN. Thiết bị nào nên đặt giữa tuyến?
+A. Router.
+B. Firewall.
+*C. Repeater.
+D. Gateway.
+
+Câu 74: Phòng kế toán và phòng kỹ thuật dùng hai LAN có Network ID khác nhau nhưng phải trao đổi dữ liệu. Thiết bị nào cần bổ sung?
+A. Hub.
+B. Repeater.
+C. Media Converter.
+*D. Router.
+
+Câu 75: Doanh nghiệp cần giám sát và chặn các kết nối trái phép từ Internet vào LAN. Thiết bị nào phù hợp nhất?
+*A. Firewall.
+B. Hub.
+C. Repeater.
+D. Access Point.
+
+Câu 76: Một sợi cáp có một đầu bấm T568A và đầu kia bấm T568B được xếp vào loại nào?
+A. Cáp thẳng.
+*B. Cáp chéo.
+C. Cáp đồng trục.
+D. Cáp quang.
+
+Câu 77: Để nối PC với Switch, kỹ thuật viên bấm cả hai đầu theo T568B. Sợi cáp là loại nào?
+A. Cáp chéo.
+B. Cáp Console.
+*C. Cáp thẳng.
+D. Cáp đồng trục.
+
+Câu 78: Một liên kết cần tốc độ 10 Gbps trên cáp xoắn đôi dài tối đa 100 m. Phương án nào phù hợp?
+A. 1000BASE-T với Cat5e/Cat6.
+B. 100BASE-TX với Cat5.
+C. 10BASE-T với Cat3.
+*D. 10GBASE-T với Cat6A/Cat7.
+
+Câu 79: Quan sát hình mẫu dây cáp mạng. Cho biết tên gọi của loại cáp mạng này:
+Hình: images/mmt-c2-q79.png
+*A. Cáp U/UTP
+B. Cáp F/UTP
+C. Cáp F/FTP
+D. Cáp S/FTP
+
+Câu 80: Quan sát hình mẫu dây cáp mạng. Cho biết tên gọi của loại cáp mạng này:
+Hình: images/mmt-c2-q80.png
+A. Cáp U/UTP
+*B. Cáp F/UTP
+C. Cáp F/FTP
+D. Cáp S/FTP
+
+Câu 81: Quan sát hình mẫu dây cáp mạng. Cho biết tên gọi của loại cáp mạng này:
+Hình: images/mmt-c2-q81.png
+A. Cáp U/UTP
+B. Cáp F/FTP
+*C. Cáp S/UTP
+D. Cáp S/FTP
+
+Câu 82: Quan sát hình mẫu dây cáp mạng. Cho biết tên gọi của loại cáp mạng này:
+Hình: images/mmt-c2-q82.png
+A. Cáp U/UTP
+B. Cáp U/FTP
+C. Cáp S/FTP
+*D. Cáp SF/UTP
+
+Câu 83: Quan sát hình mẫu dây cáp mạng. Cho biết tên gọi của loại cáp mạng này:
+Hình: images/mmt-c2-q83.png
+*A. Cáp U/FTP
+B. Cáp F/FTP
+C. Cáp D/UTP
+D. Cáp F/UTP
+
+Câu 84: Quan sát hình mẫu dây cáp mạng. Cho biết tên gọi của loại cáp mạng này:
+Hình: images/mmt-c2-q84.png
+A. Cáp U/FTP
+*B. Cáp F/FTP
+C. Cáp D/UTP
+D. Cáp F/UTP
+
+Câu 85: Quan sát hình mẫu dây cáp mạng. Cho biết tên gọi của loại cáp mạng này:
+Hình: images/mmt-c2-q85.png
+*A. Cáp S/FTP
+B. Cáp U/FTP
+C. Cáp S/UTP
+D. Cáp F/UTP
+
+Câu 86: Khi bấm cable xoắn đôi theo chuẩn T568A, thứ tự 1 đến 8 nào sau đây là đúng?
+A. Trắng/cam - Cam - X.Lá - X.Dương - Trắng/X.Dương - Trắng/X.Lá - Trắng/nâu - Nâu
+B. Trắng/cam - Cam - Trắng/X.Lá - X.Dương - Trắng/X.Dương - X.Lá - Trắng/nâu - Nâu
+*C. Trắng/X.Lá - X.Lá - Trắng/cam - X.Dương - Trắng/X.Dương - Cam - Trắng/nâu - Nâu
+D. Trắng/X.Lá - X.Lá - Trắng/cam - Cam - X.Dương - Trắng/X.Dương - Trắng/nâu – Nâu
+
+Câu 87: Khi bấm cable xoắn đôi theo chuẩn T568B, thứ tự 1 đến 8 nào sau đây là đúng?
+A. Trắng/cam - Cam - X.Lá - X.Dương - Trắng/X.Dương - Trắng/X.Lá - Trắng/nâu - Nâu
+*B. Trắng/cam - Cam - Trắng/X.Lá - X.Dương - Trắng/X.Dương - X.Lá - Trắng/nâu - Nâu
+C. Trắng/X.Lá - X.Lá - Trắng/cam - X.Dương - Trắng/X.Dương - Cam - Trắng/nâu - Nâu
+D. Trắng/X.Lá - X.Lá - Trắng/cam - Cam - X.Dương - Trắng/X.Dương - Trắng/nâu - Nâu
+
+Câu 88: Hình ảnh của thiết bị Switch. Cho biết mỗi cổng trên switch này có tốc độ truyền tối đa là bao nhiêu?
+Hình: images/mmt-c2-q88.png
+A. 10 Mbps (10 Megabit per second)
+B. 100 Mbps (100 Megabit per second)
+*C. 1000 Mbps (1000 Megabit per second)
+D. 10 Gbps (10 Gigabit per second)
+
+Câu 89: Hình ảnh của đầu mạng RJ-45. Cho biết thứ tự chân từ 1 đến 8 đếm như thế nào?
+Hình: images/mmt-c2-q89.png
+*A. Giữ nguyên, đếm từ trái qua phải.
+B. Giữ nguyên, đếm từ phải qua trái.
+C. Đếm kiểu nào cũng được. Máy sẽ tự nhận.
+D. Không cần đếm. Chỉ cần xếp thứ tự dây cho đúng.

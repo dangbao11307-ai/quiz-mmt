@@ -1,0 +1,417 @@
+# Mạng máy tính - Chương 6: Mạng không dây (Wireless)
+$ Chủ đề: Mạng máy tính
+> Ngân hàng câu hỏi trắc nghiệm môn Mạng máy tính (Chương 6: Mạng không dây (Wireless)) — Gồm 68 câu hỏi có đáp án chuẩn.
+@ Thời gian: 50
+
+Câu 1: Trong mạng không dây, thuật ngữ "Carrier wave" có ý nghĩa gì?
+*A. Là sóng cao tần dùng truyền các bit dữ liệu.
+B. Là độ rộng vùng phủ sóng Wireless.
+C. Là độ mạnh yếu của sóng Wireless.
+D. Là tiêu chuẩn của sóng Wireless.
+
+Câu 2: Công nghệ truyền dẫn không dây (wireless) nào dưới đây không phải là mạng không dây (wireless network)?
+A. Công nghệ Bluetooth.
+B. Công nghệ Wi-Fi.
+C. Công nghệ LTE 4G.
+*D. Công nghệ IR (sóng hồng ngoại).
+
+Câu 3: Wi-Fi là tên gọi tắt của mạng không dây nào?
+A. Mạng cá nhân không dây.
+*B. Mạng nội bộ không dây.
+C. Mạng đo thị không dây.
+D. Mạng internet không dây.
+
+Câu 4: Trong mạng không dây, kỹ thuật nào dùng giải quyết vấn đề xung đột trong môi trường đa truy cập?
+A. CSMA/CD
+*B. CSMA/CA
+C. RTS/CTS
+D. CDMA/CA
+
+Câu 5: Trong môi trường mạng không dây đa truy cập, tại thời điểm thiết bị AP đang giao tiếp với thiết bị A thì thiết bị C muốn giao tiếp với AP. Cơ chế CSMA/CA sẽ hoạt dộng như thế nào để giải quyết xung đột này?
+A. C gửi gói RTS cho AP => AP hủy kết nối với A rồi phản hồi gói CTS cho C => C truyền dữ liệu cho AP.
+B. C gửi gói RTS cho AP => AP phản hồi gói CTS cho C => C hiểu AP không chấp nhận => C chờ lát sau gởi lại RTS
+*C. C gửi gói RTS cho AP => AP không phản hồi CTS cho C => C hiểu AP không chấp nhận => C chờ lát sau gởi lại RTS.
+D. C gửi gói RTS cho AP => AP gửi RTS cho C => hiểu AP không chấp nhận => C chờ lát sau gởi lại RTS.
+
+Câu 6: Mạng nội bộ không dây có duy nhất 01 Access Point (AP), khi có nhiều thiết bị muốn giao tiếp với AP cùng lúc điều gì xảy ra?
+*A. Tại 1 thời điểm, AP chỉ trao đổi dữ liệu với 1 thiết bị.
+B. Tại 1 thời điểm, AP sẽ trao đổi dữ liệu với tất cả thiết bị.
+C. Tại 1 thời điểm, AP nhận dữ liệu từ 1 thiết bị, nhưng xuất dữ liệu tới nhiều thiết bị .
+D. Tại 1 thời điểm, AP nhận dữ liệu từ nhiều thiết bị, nhưng xuất dữ liệu tới 1 thiết bị.
+
+Câu 7: Tiêu chuẩn Wireless LAN có nhiều phiên bản. Cho biết phiên bản của Wireless LAN dùng sóng mang tần số 5.0 GHz, tốc độ tối đa 54 Mbps, không xuyên được vật cản?
+*A. 802.11a
+B. 802.11b
+C. 802.11g
+D. 802.11n
+
+Câu 8: Tiêu chuẩn Wireless LAN có nhiều phiên bản. Cho biết phiên bản của Wireless LAN dùng sóng mang tần số 2.4 GHz, tốc độ tối đa 11 Mbps, xuyên được vật cản?
+A. 802.11a
+*B. 802.11b
+C. 802.11g
+D. 802.11n
+
+Câu 9: Công nghệ Wireless LAN sử dụng cùng lúc 2 băng tần: 2.4 GHz và 5.0GHz có mặt từ tiêu chuẩn nào?
+A. 802.11g
+*B. 802.11n
+C. 802.11ac
+D. 802.11ax
+
+Câu 10: Công nghệ Wireless LAN dùng 2 băng tần: 2.4 GHz và 5.0GHz. Tốc độ truyền dẫn dữ liệu ở 2 băng tần sẽ như thế nào?
+A. Tốc độ truyền dẫn 2 băng tần bằng nhau.
+B. Tốc độ truyền dẫn ở băng tần 2.4GHz nhanh hơn 5.0GHz.
+*C. Tốc độ truyền dẫn ở băng tần 2.4GHz chậm hơn 5.0GHz.
+D. Tốc độ truyền dẫn tùy vào cách cấu hình thiết bị Wi-Fi.
+
+Câu 11: Công nghệ Wireless LAN dùng 2 băng tần: 2.4 GHz và 5.0GHz. Khả năng xuyên vật cản ở 2 băng tần sẽ như thế nào?
+A. Khả năng xuyên vật cản tùy vào cách cấu hình thiết bị Wi-Fi.
+B. Khả năng xuyên vật cản 2 băng tần tương đương nhau.
+C. Khả năng xuyên vật cản ở băng tần 2.4GHz kém hơn 5.0GHz.
+*D. Khả năng xuyên vật cản ở băng tần 2.4GHz tốt hơn 5.0GHz.
+
+Câu 12: Laptop sử dụng card Wi-Fi chuẩn 802.11N có thể tương thích với AP chuẩn nào sau đây?
+A. AP phát sóng chuẩn 802.11A
+B. AP phát sóng chuẩn 802.11B
+C. AP phát sóng chuẩn 802.11G
+*D. Cả 3 chuẩn A, B, G đều tương thích
+
+Câu 13: Trong tiêu chuẩn Ethernet của Wireless LAN, chuẩn nào KHÔNG sử dụng tần số sóng mang (Carrier wave) là 5.0GHz?
+*A. 802.11g
+B. 802.11n
+C. 802.11ac
+D. 802.11ax
+
+Câu 14: Trong tiêu chuẩn Ethernet của Wireless LAN, chuẩn nào KHÔNG sử dụng tần số sóng mang (Carrier wave) là 2.4GHz?
+*A. 802.11a
+B. 802.11b
+C. 802.11g
+D. 802.11ac
+
+Câu 15: Tai nghe không dây Bluetooth 5.0 sử dụng lâu hết pin hơn so với tai nghe Bluetooth 2.0. Nguyên nhân chính là gì?
+A. Tai nghe Bluetooth 2.0 có dung lượng pin quá thấp.
+B. Tai nghe Bluetooth 2.0 phát âm thanh quá to.
+*C. Tai nghe Bluetooth 5.0 có công nghệ tiết kiệm pin.
+D. Tai nghe Bluetooth 5.0 phát âm thanh quá nhỏ.
+
+Câu 16: Chức năng nào không đúng trong Wireless Access Point
+A. Định tuyến dữ liệu giữa LAN (gồm Switch và WLAN) và cổng WAN.
+*B. Chuyển dữ liệu từ IP này qua IP khác
+C. DHCP server: cấp phát thông số IP cho các Client.
+D. DNS server: giải đáp tên miền cho các máy tính trong LAN
+
+Câu 17: Thiết bị Wi-Fi Access Point đóng vai trò gì trong mạng không dây?
+*A. Là điểm truy cập không dây của mạng nội bộ.
+B. Là điểm truy cập không dây của mạng đô thị.
+C. Là điểm truy cập không dây của internet.
+D. Là điểm truy cập không dây của mạng WAN.
+
+Câu 18: Thiết bị Wi-Fi Access Point có duy nhất 01 cổng RJ45 giao tiếp mạng có dây. Tính năng nào không có trên thiết bị này?
+A. Điểm truy cập không dây.
+B. Chuyển đổi môi trường truyền dẫn có dây <=> không dây.
+*C. Định tuyến mạng có dây <=> không dây.
+D. Tạo giao tiếp mạng có dây <=> không dây WAN.
+
+Câu 19: Thiết bị Wi-Fi Access Point có duy nhất 01 cổng RJ45. Tính năng nào có trên thiết bị này?
+A. Switch.
+*B. Converter
+C. Router.
+D. NAT.
+
+Câu 20: Thiết bị Wi-Fi Access Point có 05 cổng RJ45 gồm: 01 cổng WAN và 04 cổng LAN. Tính năng nào không có trên thiết bị này?
+A. Switch.
+B. Router.
+C. DHCP server.
+*D. File Server.
+
+Câu 21: Thiết bị Wi-Fi Access Point có 05 cổng RJ45 gồm: 01 cổng WAN và 04 cổng LAN. Thiết bị này có bao nhiêu card mạng (network interface)?
+A. 01 network interface.
+*B. 02 network interfaces.
+C. 04 network interfaces.
+D. 05 network interfaces.
+
+Câu 22: Thiết bị Wi-Fi Access Point có 05 cổng RJ45 gồm: 01 cổng WAN và 04 cổng LAN. Địa chỉ IP mặc định là 192.168.1.1. Địa chỉ IP này là của card mạng (network interface) nào?
+*A. LAN interface.
+B. WAN interface.
+C. Wi-Fi interface.
+D. Router address.
+
+Câu 23: Thiết bị Wi-Fi Access Point có 05 cổng RJ45 gồm: 01 cổng WAN và 04 cổng LAN. Dây cáp mạng nối vào cổng WAN. Thiết bị này có bao nhiêu địa chỉ IP?
+A. 01 IP address.
+*B. 02 IP address.
+C. 04 IP address.
+D. 05 IP address.
+
+Câu 24: Thiết bị Wi-Fi Access Point có 05 cổng RJ45 gồm: 01 cổng WAN và 04 cổng LAN. Dây cáp mạng (có kết nối internet) được nối vào cổng WAN. Lúc này, thiết bị AP hoạt động ở chế độ nào?
+A. Access Point mode.
+*B. Router mode.
+C. Dual mode.
+D. Single mode.
+
+Câu 25: Thiết bị Wi-Fi Access Point có 05 cổng RJ45 gồm: 01 cổng WAN và 04 cổng LAN. Dây cáp mạng (có kết nối internet) được nối vào cổng LAN. Lúc này, thiết bị AP hoạt động ở chế độ nào?
+*A. Access Point mode.
+B. Router mode.
+C. Dual mode.
+D. Single mode.
+
+Câu 26: Thuật ngữ SSID (Service Set Identification) có ý nghĩa gì?
+A. Tên của thiết bị kết nối Internet (Router ADSL)
+B. Tên của thiết bị phần cứng kết nối mạng
+*C. Tên của sóng không dây.
+D. Tên định danh hãng sản xuất thiết bị AP.
+
+Câu 27: Trong môi trường có nhiều thiết bị phát sóng Wi-Fi, cần phải đặt SSID cho thiết bị AP khác với những SSID đã có. Đâu là lý do của việc này?
+A. Để sóng Wi-Fi của mình không bì sóng khác lấn át.
+B. Để sóng Wi-Fi của mình mạnh hơn sóng của thiết bị khác.
+*C. Để dễ nhận biết sóng Wi-Fi của mình.
+D. Để thiết bị bắt được sóng Wi-Fi của mình.
+
+Câu 28: Đâu là lý do phải cấu hình bảo mật (security) cho sóng Wi-Fi?
+A. Do sóng Wi-Fi truyền ở tần số cao nên hacker ở xa dễ xâm nhập vào mạng.
+*B. Do bất kỳ thiết bị nào trong vùng phủ sóng đều có thể kết nối vào mạng.
+C. Do sóng Wi-Fi khá yếu, cần cấu hình bảo mật để mạnh hơn.
+D. Do hacker từ internet xâm nhập vào sóng Wi-Fi qua đường mạng cáp quang.
+
+Câu 29: Đâu là kỹ thuật bảo mật Wi-Fi tốt nhất hiện nay?
+A. WEP
+B. WPA
+*C. WPA2
+D. WPS
+
+Câu 30: Đâu là kỹ thuật bảo mật Wi-Fi mà ngày nay, hacker dễ dàng crack được?
+*A. WEP
+B. WPA
+C. WPA2
+D. WPS
+
+Câu 31: Kỹ thuật bảo mật Wi-Fi nào dưới đây chỉ cho phép đặt khóa (Key hay Password) bằng số mà không cho đặt bằng ký tự (A – Z)?
+*A. WEP
+B. WPA
+C. WPA2
+D. WPS
+
+Câu 32: Chọn nhận xét đúng nhất khi sử dụng giải pháp Hidden SSID (ẩn sóng Wi-Fi) trong bảo mật mạng không dây?
+A. Hacker không kết nối vào mạng được do không nhìn thấy sóng Wi-Fi.
+B. Hidden SSID không cho AP phát sóng ra ngoài nên hacker không kết nối vào được.
+*C. Dùng giải pháp Hidden SSID nên kèm theo đặt khóa bảo mật cho SSID.
+D. Dùng giải pháp Hidden SSID sẽ không cần cung cấp khóa bảo mật cho người dùng.
+
+Câu 33: Giải pháp bảo mật nào dưới dây sẽ ngăn chặn người lạ truy cập vào mạng không dây cho dù người đó biết Khóa bảo mật?
+A. WEP
+B. WPA
+C. WPA2
+*D. MAC address access
+
+Câu 34: Tại cửa sổ "Network Connections" của Windows, biểu tượng card mạng Wi-Fi bị đen mờ. Điều này nghĩa là gì?
+Hình: images/mmt-c6-q34.png
+A. Card Wi-Fi này đã bị hư hỏng.
+B. Do đặt IP address cho card Wi-Fi bị trùng với máy khác.
+C. Card Wi-Fi này đã bị ai đó khống chế, không cho kết nối internet
+*D. Người dùng tạm ngưng hoạt động của card Wi-Fi này.
+
+Câu 35: Để cấu hình thiết bị Access Point, ta cần biết IP address của nó. Cách làm nào giúp nhận biết IP address của thiết bị AP đang hoạt động?
+A. Máy tính kết nối AP dùng IP động => thông số IP address nhận được là IP của AP.
+*B. Máy tính kết nối AP dùng IP động => thông số DHCP server nhận được là IP của AP.
+C. Máy tính kết nối AP dùng IP động => thông số DNS server nhận được là IP của AP.
+D. Xem hướng dẫn cấu hình Wi-Fi.
+
+Câu 36: Cách làm nào dưới đây giúp truy cập vào trang cấu hình Access Point?
+A. Mở Command Prompt, lệnh: PING <IP address của AP>
+B. Mở Command Prompt, lệnh: NSLOOKUP <IP address của AP>
+C. Mở Google Chrome, nhập: <tên SSID của AP>
+*D. Mở Google Chrome, nhập: <IP address của AP>
+
+Câu 37: Thiết bị Router Access Point có cổng WAN kết nối mạng trực tiếp với nhà cung cấp dịch vụ mạng (ISP). Khi cấu hình cho cổng WAN của Router Access Point, lựa chọn nào phù hợp?
+*A. Chọn “PPPoE”.
+B. Chọn “Use Dynamic IP address (DHCP)”.
+C. Chọn “Use Static IP address”.
+D. Chọn “None”.
+
+Câu 38: Thiết bị Router Access Point có cổng WAN kết nối mạng tới một Router R1. Router R1 kết nối tới nhà cung cấp dịch vụ mạng (ISP). Khi cấu hình cho cổng WAN của Router Access Point, lựa chọn nào phù hợp?
+A. Chọn “PPPoE”.
+*B. Chọn “Use Dynamic IP address (DHCP)”.
+C. Chọn “Use Static IP address”.
+D. Chọn “None”.
+
+Câu 39: Thiết bị Router Access Point có cổng WAN bỏ trống; cổng LAN kết nối mạng tới Router R1. Router R1 kết nối tới nhà cung cấp dịch vụ mạng (ISP). Khi cấu hình cho cổng WAN của Router Access Point, lựa chọn nào phù hợp?
+A. Chọn “PPPoE”.
+B. Chọn “Use Dynamic IP address (DHCP)”.
+C. Chọn “Use Static IP address”.
+*D. Chọn “None”.
+
+Câu 40: Thiết bị Router Access Point AP-1 tạo mạng Không Dây. Kết nối cổng LAN của AP- 1 vào mạng Có Dây. Chọn phát biểu đúng cho trường hợp này.
+*A. Mạng Không Dây và mạng Có Dây là chung kết nối mạng vật lý.
+B. Mạng Không Dây và mạng Có Dây là khác kết nối mạng vật lý.
+C. Mạng Không Dây và mạng Có Dây sẽ bị xung đột.
+D. Mạng Không Dây và mạng Có Dây là chung hay khác mạng tùy thuộc cấu hình AP-1.
+
+Câu 41: Thiết bị Router Access Point AP-1 tạo mạng Không Dây. Kết nối cổng WAN của AP-1 vào mạng Có Dây. Chọn phát biểu đúng cho trường hợp này.
+A. Mạng Không Dây và mạng Có Dây là chung kết nối mạng vật lý.
+*B. Mạng Không Dây và mạng Có Dây là khác kết nối mạng vật lý.
+C. Mạng Không Dây và mạng Có Dây sẽ bị xung đột.
+D. Mạng Không Dây và mạng Có Dây là chung hay khác mạng tùy thuộc cấu hình AP-1.
+
+Câu 42: Kết nối cổng WAN của Router Access Point AP-1 vào Router như mô hình. Cho biết các máy tính không dây khai báo Default Gateway là IP address nào?
+Hình: images/mmt-c6-q42.png
+A. 14.15.16.17
+B. 192.168.1.1
+C. 192.168.1.2
+*D. 192.168.2.1
+
+Câu 43: Kết nối cổng LAN của Router Access Point AP-1 vào Router như mô hình. Cho biết các máy tính không dây khai báo Default Gateway là IP address nào?
+Hình: images/mmt-c6-q43.png
+A. 14.15.16.17
+*B. 192.168.1.1
+C. 192.168.1.2
+D. 192.168.2.1
+
+Câu 44: Nhà bạn đã thuê bao internet kết nối bằng Router AP-1. Bạn mua thêm Router AP-2 lắp trên lầu. Cáp mạng từ AP-1 được cắm vào cổng WAN của AP-2. Cấu hình trên AP-2 thế nào để thiết bị kết nối Wi-Fi giao tiếp được internet?
+A. Sửa LAN IP address cùng mạng với AP-1 ; Enable cho “DHCP Server”.
+B. Sửa LAN IP address cùng mạng với AP-1 ; Disable cho “DHCP Server”.
+*C. Sửa LAN IP address khác mạng với AP-1 ; Enable cho “DHCP Server”.
+D. Sửa LAN IP address khác mạng với AP-1 ; Disable cho “DHCP Server”.
+
+Câu 45: Nhà bạn đã thuê bao internet kết nối bằng Router AP-1. Bạn mua thêm Router AP-2 lắp trên lầu. Cáp mạng từ AP-1 được cắm vào cổng LAN của AP-2. Cấu hình trên AP-2 thế nào để thiết bị kết nối Wi-Fi giao tiếp được internet?
+A. Sửa LAN IP address cùng mạng với AP-1 ; Enable cho “DHCP Server”.
+*B. Sửa LAN IP address cùng mạng với AP-1 ; Disable cho “DHCP Server”.
+C. Sửa LAN IP address khác mạng với AP-1 ; Enable cho “DHCP Server”.
+D. Không cần cấu hình, thiết bị kết nối Wi-Fi của AP-2 tự giao tiếp được internet.
+
+Câu 46: Một máy tính để bàn chưa có khả năng bắt Wi-Fi. Thành phần nào cần được bổ sung để máy giao tiếp với WLAN?
+A. Cáp console
+B. Bộ chia tín hiệu
+*C. Wireless NIC
+D. Ổ đĩa mạng
+
+Câu 47: Một Router Wi-Fi gia đình có cổng WAN và nhóm cổng LAN. Cấu trúc này cho phép thiết bị thực hiện chức năng nào?
+A. Chỉ khuếch đại tín hiệu vô tuyến.
+B. Chỉ chuyển đổi đầu nối mạng.
+C. Chỉ lưu tên các máy khách.
+*D. Định tuyến giữa LAN và WAN.
+
+Câu 48: Trên mặt sau một Router Wi-Fi, cổng được ghi nhãn Internet thường thuộc interface nào?
+A. Console
+*B. WAN
+C. LAN
+D. USB
+
+Câu 49: Một máy trạm muốn giành quyền truyền dữ liệu theo cơ chế CSMA/CA. Frame ngắn nào được bên gửi phát trước?
+A. ACK
+*B. RTS
+C. CTS
+D. DATA
+
+Câu 50: Thiết bị Access point sau khi nhận được yêu cầu truyền dữ liệu từ máy tính, nếu chấp nhận yêu cầu truyền này, Access point sẽ phản hồi bằng frame nào?
+A. DATA
+B. ACK
+*C. CTS
+D. DNS
+
+Câu 51: Trong cơ chế CSMA/CA, sau khi bên nhận đã nhận đủ dữ liệu, frame nào được dùng để phản hồi cho bên gửi?
+*A. ACK
+B. RTS
+C. CTS
+D. ARP
+
+Câu 52: Bên gửi đã phát RTS và nhận được CTS từ bên nhận. Việc nhận CTS có ý nghĩa gì đối với bên gửi?
+*A. Có thể truyền dữ liệu trong khoảng thời gian được dành.
+B. Phải hủy phiên hiện tại và giải phóng ngay toàn bộ địa chỉ IP.
+C. Phải đổi SSID trước khi gửi dữ liệu.
+D. Đã nhận đủ dữ liệu nên chỉ cần gửi ACK.
+
+Câu 53: Một máy trạm gửi RTS nhưng không nhận được CTS trong thời gian chờ. Hành động hợp lý tiếp theo là gì?
+A. Truyền DATA ngay lập tức để giữ quyền sử dụng kênh.
+B. Tắt Wireless NIC vĩnh viễn.
+*C. Hoãn truyền rồi thử gửi lại RTS.
+D. Gửi ACK thay cho bên nhận.
+
+Câu 54: Để ngăn chặn không cho người lạ kết nối vào mạng Wi-Fi, người dùng A cấu hình đặt trước một danh sách các địa chỉ phần cứng được phép kết nối Access Point. Phương pháp này có tên gọi là gì?
+A. Hide channel
+B. Dual base-band
+*C. MAC filter
+D. Static NAT
+
+Câu 55: Nếu lấy cáp mạng từ một Router (đã kết nối internet) nối vào cổng LAN của Access Point. Trường hợp này, Access Point sẽ hoạt động ở chế độ nào?
+*A. Access point mode.
+B. Router mode.
+C. Bridge mode.
+D. Repeater mode.
+
+Câu 56: Nếu lấy cáp mạng từ một Router (đã kết nối internet) nối vào cổng WAN của Access Point. Trường hợp này, Access Point sẽ hoạt động ở chế độ nào?
+A. Access point mode.
+*B. Router mode.
+C. Bridge mode.
+D. Repeater mode.
+
+Câu 57: Một Router Wi-Fi có 1 cổng Internet, 4 cổng Ethernet và 2 Wi-Fi (Antenna thu phát sóng). Phát biểu nào đúng cho kết nối các cổng với interface?
+A. Cổng Ethernet và Wi-Fi thuộc WAN, Internet thuộc LAN interface.
+B. Cổng Ethernet thuộc WAN, Internet và Wi-Fi thuộc LAN interface.
+*C. Cổng Internet thuộc WAN; Ethernet và Wi-Fi thuộc LAN interface.
+D. Mọi cổng đều thuộc một interface duy nhất.
+
+Câu 58: Doanh nghiệp thêm Access Point kết nối vào mạng có dây. Vai trò chính của tình huống này là gì?
+A. Tạo một mạng WAN độc lập.
+*B. Mở rộng mạng và chuyển đổi Wireless - Wired.
+C. Thay thế hoàn toàn đường truyền Internet.
+D. Mã hóa tất cả dữ liệu bằng WEP.
+
+Câu 59: Access point đã được cấu hình Router mode; laptop kết nối được SSID nhưng không nhận địa chỉ IP. Xử lý nào phù hợp?
+A. Ẩn SSID để máy khách tự động nhận cấu hình IP từ AP.
+B. Đổi mọi máy sang chế độ ad-hoc.
+C. Cắm laptop trực tiếp vào cổng WAN.
+*D. Bật DHCP trên AP hoặc đặt IP tĩnh hợp lệ.
+
+Câu 60: Sử dụng cáp mạng để kết nối từ AP-1 vào cổng LAN của AP-2 nhằm mở rộng vùng phát sóng Wi-Fi. Kỹ thuật viên khuyến cáo nên tắt DHCP Server trên AP-2. Vì sao?
+A. Để AP-2 phát sóng mạnh hơn.
+B. Để AP-2 thay đổi địa chỉ MAC của từng máy khách khi kết nối.
+C. Để chuyển cổng LAN thành cổng WAN.
+*D. Để tránh 2 DHCP server cùng cấp thông số IP cho clients.
+
+Câu 61: Một AP được cấu hình Router mode, tạo mạng LAN riêng phía sau cổng WAN. Vì sao DHCP Server trên AP thường cần được bật?
+*A. Để cấp thông số IP cho các máy trong LAN của AP.
+B. Để vô hiệu hóa hoàn toàn chức năng định tuyến giữa LAN và WAN.
+C. Để mọi máy dùng cùng IP với router ngoài.
+D. Để biến tín hiệu Wi-Fi thành Bluetooth.
+
+Câu 62: Một người dùng nhìn thấy SSID của quán cà phê nhưng vẫn phải nhập mật khẩu mới truy cập được. Nhận xét nào phân biệt đúng hai thông tin này?
+A. SSID cấp IP, còn khóa chọn kênh.
+B. SSID thực hiện mã hóa, còn khóa dùng để đặt tên cho Access Point.
+C. SSID và khóa luôn là một chuỗi giống nhau.
+*D. SSID định danh mạng, còn khóa kiểm soát truy cập.
+
+Câu 63: Quản trị viên cấu hình cơ chế MAC filter trên Access Point và cho rằng dữ liệu đã được mã hóa. Đây là sự hiểu lầm. Vì sao?
+A. MAC filter chỉ tăng công suất phát sóng và băng thông của Access Point.
+*B. MAC filter kiểm soát thiết bị, không mã hóa lưu lượng.
+C. MAC filter thay thế địa chỉ IP của router.
+D. MAC filter biến WEP thành WPA2.
+
+Câu 64: Một khóa WEP 64-bit được nhập dưới dạng ký số hệ thập lục phân (Hex). Số lượng ký số Hex cần dùng là bao nhiêu?
+A. 5
+B. 8
+C. 13
+*D. 10
+
+Câu 65: Một văn phòng chỉ ẩn SSID nhưng không dùng mã hóa. Vì sao cách làm này chưa phải biện pháp bảo mật đầy đủ?
+A. Vì ẩn SSID làm hỏng cổng LAN.
+B. Vì ẩn SSID tự động mở DHCP.
+*C. Vì không quảng bá tên không đồng nghĩa mã hóa dữ liệu.
+D. Vì ẩn SSID buộc AP hoạt động ở chế độ ad-hoc.
+
+Câu 66: Mạng có dây đã kết nối internet. Phòng Kế toán muốn tạo mạng Wi-Fi cho các laptop trong phòng. Kết nối dây và cấu hình như thế nào để đảm bảo các laptop trong phòng Kế toán cùng mạng với các máy tính bên ngoái?
+Hình: images/mmt-c6-q66.png
+*A. Nối dây vào cổng LAN, tắt DHCP trên AP.
+B. Nối dây vào cổng LAN, bật DHCP trên AP.
+C. Nối dây vào cổng WAN, tắt DHCP trên AP.
+D. Nối dây vào cổng WAN, bật DHCP trên AP.
+
+Câu 67: Mạng có dây đã kết nối internet. Phòng Kế toán muốn tạo mạng Wi-Fi cho các laptop trong phòng. Kết nối dây và cấu hình như thế nào để đảm bảo các laptop trong phòng Kế toán khác mạng với các máy tính bên ngoái?
+Hình: images/mmt-c6-q67.png
+A. Nối dây vào cổng LAN, tắt DHCP trên AP.
+B. Nối dây vào cổng LAN, bật DHCP trên AP.
+C. Nối dây vào cổng WAN, tắt DHCP trên AP.
+*D. Nối dây vào cổng WAN, bật DHCP trên AP.
+
+Câu 68: Router đang dùng IP: 192.168.1.1/24 và đang hoạt động DHCP server. AP có IP giống với Router. Kết nối mạng từ Router chính cáo AP qua cổng LAN. Cấu hình như thế nào để mạng Wi-Fi hoạt động tốt?
+A. Giữ nguyên vì hai thiết bị trong cùng mạng bắt buộc phải dùng chung IP.
+B. Đổi router chính sang địa chỉ IP quảng bá.
+C. Chuyển tất cả máy khách sang địa chỉ APIPA.
+*D. Đặt IP khác AP thành cùng mạng và tắt DHCP trên AP.

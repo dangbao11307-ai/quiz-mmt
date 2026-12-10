@@ -1,0 +1,638 @@
+# Mạng máy tính - Chương 4: Bộ giao thức TCP/IP
+$ Chủ đề: Mạng máy tính
+> Ngân hàng câu hỏi trắc nghiệm môn Mạng máy tính (Chương 4: Bộ giao thức TCP/IP) — Gồm 105 câu hỏi có đáp án chuẩn.
+@ Thời gian: 80
+
+Câu 1: Bộ giao thức TCP/IP là sự kết hợp giữa giao thức IP và giao thức nào?
+A. HTTP
+*B. TCP hoặc UDP
+C. FTP
+D. DNS
+
+Câu 2: Giao thức nào chịu trách nhiệm định danh và vận chuyển dữ liệu giữa các host dựa trên địa chỉ IP?
+A. TCP
+*B. IP
+C. UDP
+D. DHCP
+
+Câu 3: Giao thức nào đảm bảo tính tin cậy, kiểm soát quá trình truyền dữ liệu của giao thức IP?
+A. UDP
+B. ARP
+*C. TCP
+D. ICMP
+
+Câu 4: Một ứng dụng truyền video trực tuyến cần tốc độ cao và chấp nhận mất một số gói tin nhỏ mà không cần truyền lại. Giao thức tầng vận chuyển nào phù hợp hơn?
+A. TCP
+B. FTP
+C. HTTP
+*D. UDP
+
+Câu 5: IPv4 và IPv6 khác nhau chủ yếu ở điểm nào?
+*A. Số bit của địa chỉ IP
+B. Loại cáp truyền dẫn được sử dụng
+C. Tốc độ ánh sáng truyền tín hiệu
+D. Số lượng cổng mạng vật lý
+
+Câu 6: Địa chỉ IP version 6 (IPv6) sử dụng bao nhiêu bit?
+A. 32 bit
+*B. 128 bit
+C. 64 bit
+D. 256 bit
+
+Câu 7: Một địa chỉ IP version 4 (IPv4) gồm bao nhiêu Octet?
+A. 2
+B. 8
+*C. 4
+D. 6
+
+Câu 8: Giá trị của mỗi Octet trong địa chỉ IPv4 nằm trong khoảng nào?
+A. 0 đến 128
+B. 1 đến 256
+C. 0 đến 999
+*D. 0 đến 255
+
+Câu 9: Địa chỉ IP: 192.168.10.128 được máy tính lưu trữ như thế nào?
+A. Lưu trữ thành 128 bit
+*B. Lưu trữ thành 32 bit
+C. Lưu trữ thành 8 bit
+D. Lưu trữ thành 4 bit
+
+Câu 10: Địa chỉ IP: 192.168.10.128. Dãy bit nào biểu cho số 192?
+*A. 1100 0000
+B. 1110 0000
+C. 1100 1100
+D. 1100 0001
+
+Câu 11: Địa chỉ IP: 192.168.10.128. Số 10 được máy tính ghi nhận như thế nào?
+A. 10
+B. 1010
+C. 0000 0010
+*D. 0000 1010
+
+Câu 12: Subnet Mask: 255.255.255.0 được máy tính ghi nhận như thế nào?
+*A. 24 bit ‘1’ và 8 bit ‘0’
+B. 255 bit ‘1’ và 8 bit ‘0’
+C. 24 bit ‘0’ và 8 bit ‘1’
+D. 24 bit ‘1’ và 3 ‘dấu chấm’ và 8 bit ‘0’
+
+Câu 13: Subnet Mask: 255.255.255.128 được máy tính ghi nhận như thế nào?
+A. 24 bit ‘1’ và 8 bit ‘0’
+*B. 25 bit ‘1’ và 7 bit ‘0’
+C. 26 bit ‘1’ và 6 bit ‘0’
+D. 27 bit ‘1’ và 5 bit ‘0’
+
+Câu 14: Subnet Mask: 255.255.255.192 được máy tính ghi nhận như thế nào?
+A. 24 bit ‘1’ và 8 bit ‘0’
+B. 25 bit ‘1’ và 7 bit ‘0’
+*C. 26 bit ‘1’ và 6 bit ‘0’
+D. 27 bit ‘1’ và 5 bit ‘0’
+
+Câu 15: Subnet Mask: 255.255.255.224 được máy tính ghi nhận như thế nào?
+A. 24 bit ‘1’ và 8 bit ‘0’
+B. 25 bit ‘1’ và 7 bit ‘0’
+C. 26 bit ‘1’ và 6 bit ‘0’
+*D. 27 bit ‘1’ và 5 bit ‘0’
+
+Câu 16: Khi một gói tin được vận chuyển trên mạng, gói tin đó cần được gán những loại địa chỉ IP nào?
+*A. Địa chỉ IP nguồn và địa chỉ IP đích
+B. Chỉ địa chỉ IP nguồn
+C. Chỉ địa chỉ IP đích
+D. Địa chỉ MAC nguồn và địa chỉ MAC đích của thiết bị
+
+Câu 17: Một kỹ thuật viên cấu hình IP tĩnh (Static) cho một máy chủ trong công ty. Với cách đặt IP này, ai là người nhập địa chỉ IP cho host?
+A. DHCP Server tự động cấp
+*B. Người quản trị tự nhập
+C. Router tự sinh ngẫu nhiên
+D. Hệ điều hành tự động dò tìm
+
+Câu 18: Dịch vụ nào cho phép host tự động "xin" địa chỉ IP mà không cần người dùng nhập tay?
+A. DNS
+B. FTP
+*C. DHCP
+D. SMTP
+
+Câu 19: Quan sát sơ đồ minh họa hai cách đặt địa chỉ IP cho host bên dưới. Cách đặt IP mà trong đó người dùng phải tự nhập địa chỉ IP được gọi là gì?
+Hình: images/mmt-c4-q19.png
+A. Dynamic
+B. Multicast
+C. APIPA
+*D. Static
+
+Câu 20: Phương thức giao tiếp nào gửi gói tin từ một host đến TẤT CẢ các host khác trong cùng mạng?
+*A. Broadcast
+B. Unicast
+C. Multicast
+D. Anycast
+
+Câu 21: Quan sát sơ đồ dưới đây: gói tin được gửi từ một host đến TOÀN BỘ các host còn lại trong mạng. Đây là phương thức giao tiếp nào?
+Hình: images/mmt-c4-q21.png
+A. Unicast
+*B. Broadcast
+C. Multicast
+D. Point-to-point
+
+Câu 22: Quan sát sơ đồ dưới đây: gói tin chỉ được gửi đến MỘT nhóm host được chọn trước trong mạng. Đây là phương thức giao tiếp nào?
+Hình: images/mmt-c4-q22.png
+A. Unicast
+B. Broadcast
+*C. Multicast
+D. Loopback
+
+Câu 23: Quan sát sơ đồ dưới đây: gói tin chỉ được gửi từ một host đến DUY NHẤT một host khác trong mạng. Đây là phương thức giao tiếp nào?
+Hình: images/mmt-c4-q23.png
+A. Broadcast
+B. Multicast
+C. Anycast
+*D. Unicast
+
+Câu 24: Phương thức giao tiếp Unicast gửi gói tin theo hình thức nào?
+*A. Từ một host đến một host cụ thể
+B. Từ một host đến toàn bộ mạng
+C. Từ một host đến một nhóm host
+D. Từ nhiều host đến một host
+
+Câu 25: Một máy chủ cần gửi thông báo đến một nhóm gồm 5 máy trạm đã đăng ký nhận tin, không phải toàn bộ máy trong mạng. Phương thức giao tiếp phù hợp nhất là gì?
+A. Unicast
+*B. Multicast
+C. Broadcast
+D. Anycast
+
+Câu 26: Trong phương thức giao tiếp Multicast, địa chỉ IP đích của gói tin được xác định thế nào?
+*A. Là địa chỉ IP của một nhóm host
+B. Là địa chỉ IP của một host cụ thể
+C. Là địa chỉ IP của toàn bộ mạng
+D. Là địa chỉ loopback
+
+Câu 27: Trong một gói tin IP, trường "Destination IP address" dùng để làm gì?
+A. Xác định địa chỉ IP của host gửi
+B. Xác định địa chỉ MAC của thiết bị trung gian
+C. Xác định cổng dịch vụ đang sử dụng
+*D. Xác định địa chỉ IP của host nhận
+
+Câu 28: Trong địa chỉ IPv4, phần bit bên trái (bit cao) được dùng để làm gì?
+A. Định danh host trong mạng
+*B. Định danh mạng (Network)
+C. Định danh cổng dịch vụ của tầng Transport
+D. Định danh loại giao thức vận chuyển
+
+Câu 29: Trong địa chỉ IPv4, phần Host dùng để làm gì?
+A. Định danh mạng chứa host
+B. Định danh nhà cung cấp dịch vụ Internet
+*C. Định danh một máy tính cụ thể trong mạng
+D. Định danh giao thức tầng ứng dụng
+
+Câu 30: Tổng số bit của phần Network và phần Host trong một địa chỉ IPv4 luôn bằng bao nhiêu?
+A. 16
+B. 24
+*C. 32
+D. 64
+
+Câu 31: Một địa chỉ IPv4 có 20-bit dùng cho phần Network. Hỏi phần Host còn lại bao nhiêu bit?
+A. 8 bit
+B. 10 bit
+C. 14 bit
+*D. 12 bit
+
+Câu 32: Hai địa chỉ IP được xem là cùng mạng khi nào?
+*A. Có phần Network giống nhau
+B. Có phần Host giống nhau
+C. Có tổng 32 bit bằng nhau
+D. Có cùng địa chỉ Broadcast của mạng khác
+
+Câu 33: Cho hai máy: Host A có IP 192.168.1.50/24, Host B có IP 192.168.1.100/24. Hai máy này có cùng mạng hay không?
+A. Không cùng mạng vì phần Host khác nhau
+*B. Cùng mạng vì phần Network (24 bit đầu) giống nhau
+C. Không cùng mạng vì Octet cuối khác nhau
+D. Không xác định được vì thiếu thông tin về loại thiết bị đang sử dụng
+
+Câu 34: Cho hai máy: Host A có IP 172.16.1.50/16, Host B có IP 172.16.1.100/24. Hai máy này có cùng mạng hay không?
+A. Cùng mạng vì 3 octet đầu giống nhau
+B. Cùng mạng vì octet cuối của hai địa chỉ IP gần giống nhau
+*C. Không cùng mạng vì prefix của hai máy khác nhau
+D. Không xác định được
+
+Câu 35: Số Prefix của một địa chỉ IP được viết ngăn cách với địa chỉ IP bằng ký hiệu nào?
+A. Dấu chấm (.)
+B. Dấu hai chấm (:)
+C. Dấu gạch ngang (-)
+*D. Dấu gạch chéo (/)
+
+Câu 36: Địa chỉ IP 172.16.0.1/16 cho biết điều gì?
+*A. Địa chỉ IP có 16 bit phần Network
+B. Địa chỉ IP có 16 bit phần Host
+C. Địa chỉ IP thuộc lớp mạng Class C
+D. Địa chỉ IP dùng 16 Octet
+
+Câu 37: Subnet Mask là dãy bao nhiêu bit đi kèm với một địa chỉ IP?
+A. 16 bit
+*B. 32 bit
+C. 24 bit
+D. 8 bit
+
+Câu 38: Trong dãy bit của Subnet Mask, dãy bit "1" liên tiếp bên trái dùng để xác định điều gì?
+A. Số bit phần Host
+B. Địa chỉ Broadcast
+*C. Số bit phần Network
+D. Địa chỉ Loopback
+
+Câu 39: Subnet Mask được xem là tiêu chuẩn trong việc khai báo và cấu hình loại địa chỉ nào?
+A. Địa chỉ MAC
+B. Tên miền (Domain Name)
+C. Cổng dịch vụ (Port)
+*D. Địa chỉ IP
+
+Câu 40: Một máy tính có địa chỉ IP 192.168.10.129, phần Network dùng 24 bit. Subnet Mask viết theo dạng Decimal của địa chỉ này là gì?
+A. 255.255.0.0
+B. 255.0.0.0
+C. 255.255.255.128
+*D. 255.255.255.0
+
+Câu 41: Địa chỉ IP 172.16.0.1 có phần Network dùng 16 bit. Subnet Mask viết theo Decimal tương ứng là gì?
+*A. 255.255.0.0
+B. 255.0.0.0
+C. 255.255.255.0
+D. 255.255.255.192
+
+Câu 42: Những bit đầu tiên của Octet-1 dùng để xác định điều gì trong một địa chỉ IPv4?
+A. Số hiệu cổng dịch vụ đang được sử dụng bởi ứng dụng
+*B. Phân lớp mạng (Network Class)
+C. Địa chỉ MAC của thiết bị
+D. Loại giao thức vận chuyển
+
+Câu 43: Địa chỉ IP thuộc Class A có Octet-1 nằm trong khoảng nào (theo Decimal)?
+A. 128 đến 191
+B. 224 đến 255
+*C. 1 đến 126
+D. 192 đến 223
+
+Câu 44: Địa chỉ IP thuộc Class C có bao nhiêu bit dùng cho phần Network?
+A. 8 bit
+B. 16 bit
+C. 32 bit
+*D. 24 bit
+
+Câu 45: Địa chỉ IP 172.16.0.1 thuộc lớp mạng nào?
+*A. Class B
+B. Class A
+C. Class C
+D. Class D
+
+Câu 46: Địa chỉ IP 10.0.0.1 thuộc lớp mạng nào?
+A. Class C
+*B. Class A
+C. Class B
+D. Class D
+
+Câu 47: Địa chỉ IP 192.168.12.99 thuộc lớp mạng nào và có bao nhiêu bit phần Network?
+A. Class B, 16 bits
+B. Class A, 8 bits
+*C. Class C, 24 bits
+D. Class C, 8 bits
+
+Câu 48: Địa chỉ IP nào tượng trưng cho chính bản thân thiết bị (Localhost)?
+A. 0.0.0.0
+B. 169.254.x.y
+C. 255.255.255.255
+*D. 127.x.y.z
+
+Câu 49: Địa chỉ IP dạng 169.254.y.z được hệ điều hành tự động gán cho thiết bị khi nào?
+*A. Khi thiết bị không xin được IP từ DHCP Server
+B. Khi thiết bị xin được IP từ DHCP Server thành công
+C. Khi thiết bị dùng IP tĩnh
+D. Khi thiết bị kết nối vào mạng Internet công cộng
+
+Câu 50: Một máy tính trong công ty được cấp địa chỉ IP 10.0.5.20 để sử dụng trong mạng nội bộ. Đây thuộc loại địa chỉ IP nào?
+A. Public IP address
+*B. Private IP address
+C. Loopback address
+D. APIPA address
+
+Câu 51: Dãy địa chỉ Private IP nào dưới đây thuộc về Class B?
+A. 10.0.0.0 đến 10.255.255.255
+B. 192.168.0.0 đến 192.168.255.255
+*C. 172.16.0.0 đến 172.31.255.255
+D. 127.0.0.0 đến 127.255.255.255
+
+Câu 52: Một mạng thuộc Class B có bao nhiêu bit dùng để định danh số lượng mạng (không tính các bit cố định quy ước của lớp)?
+*A. 14 bit
+B. 7 bit
+C. 21 bit
+D. 8 bit
+
+Câu 53: Một mạng thuộc Class C có 24-bit phần Network. Số lượng host tối đa có thể gán cho các thiết bị trong mạng này (đã trừ Network address và Broadcast address) là bao nhiêu?
+A. 256
+*B. 254
+C. 255
+D. 128
+
+Câu 54: Vì sao số lượng host có thể gán IP address trong một mạng luôn nhỏ hơn 2 mũ (số bit Host) trừ đi 2 đơn vị?
+A. Vì hệ điều hành giữ lại 2 địa chỉ dự phòng cho việc quản lý mạng
+B. Vì phải trừ đi địa chỉ Loopback và APIPA
+*C. Vì phải trừ đi Network address và Broadcast address
+D. Vì router luôn chiếm 2 địa chỉ đầu tiên
+
+Câu 55: Network address của một mạng được xác định bằng phép toán nào giữa IP address và Subnet Mask?
+A. Phép cộng (+)
+B. Phép OR
+C. Phép XOR
+*D. Phép AND
+
+Câu 56: Một mạng thuộc Class B (16 bit Network, 16 bit Host) có tổng cộng bao nhiêu địa chỉ Host trong một mạng?
+A. 256
+B. 16.777.216
+*C. 65.536
+D. 2.097.152
+
+Câu 57: So với mạng Class B, số lượng mạng và số lượng host của mạng Class C có đặc điểm gì?
+A. Số lượng mạng nhiều hơn, số lượng host mỗi mạng nhiều hơn
+B. Số lượng mạng ít hơn, số lượng host mỗi mạng ít hơn
+C. Số lượng mạng bằng nhau, chỉ khác Subnet Mask
+*D. Số lượng mạng nhiều hơn, số lượng host mỗi mạng ít hơn
+
+Câu 58: Một địa chỉ IP có Subnet Mask 255.255.255.0. Network address của IP 10.20.30.40 là gì?
+*A. 10.20.30.0
+B. 10.20.0.0
+C. 10.0.0.0
+D. 10.20.30.40
+
+Câu 59: Địa chỉ IP 192.168.10.129 có Subnet Mask 255.255.255.0. Network address của địa chỉ này là gì?
+*A. 192.168.10.0
+B. 192.168.10.128
+C. 192.168.10.129
+D. 192.168.0.0
+
+Câu 60: Cho hai máy: Host A có IP 10.1.1.1, Mask 255.255.0.0; Host B có IP 10.2.2.2, Mask 255.255.0.0. Hai máy này có cùng mạng hay không?
+A. Cùng mạng vì Octet đầu tiên giống nhau
+B. Cùng mạng vì cùng thuộc Class A
+C. Không xác định được chính xác vì đề bài thiếu thông tin về Prefix sử dụng
+*D. Không cùng mạng vì phần Network (Octet 2) khác nhau
+
+Câu 61: Cho hai máy: Host A có IP 10.0.0.1, Mask 255.255.255.0; Host B có IP 10.0.0.2, Mask 255.255.0.0. Hai máy này có cùng mạng hay không?
+*A. Không xác định được chính xác vì hai máy dùng Subnet Mask khác nhau
+B. Cùng mạng vì địa chỉ IP gần giống nhau
+C. Cùng mạng vì cùng thuộc Class A
+D. Không cùng mạng vì Octet cuối của hai địa chỉ IP hoàn toàn khác nhau
+
+Câu 62: Cách nào KHÔNG phải là một trong các cách xác định Network và Host của địa chỉ IP?
+A. Dùng số Prefix
+*B. Dùng bảng định tuyến (Routing Table)
+C. Dùng dãy số Subnet Mask
+D. Dựa vào quy ước phân lớp mạng tiêu chuẩn (Network Class)
+
+Câu 63: Địa chỉ IP viết dưới dạng 192.168.10.5/26. Cách viết này mang ý nghĩa gì?
+A. Phần Host có 26 bit
+B. Địa chỉ này thuộc Class A
+*C. Phần Network có 26 bit
+D. Địa chỉ này là địa chỉ Broadcast
+
+Câu 64: Một địa chỉ IP có Subnet Mask là 255.255.255.0. Số bit dùng cho phần Host của địa chỉ này là bao nhiêu?
+*A. 8 bit
+B. 24 bit
+C. 16 bit
+D. 32 bit
+
+Câu 65: Địa chỉ IP thuộc Class B có Octet-1 (Class-bit) nằm trong khoảng nào theo Decimal?
+A. 1 đến 126
+*B. 128 đến 191
+C. 192 đến 223
+D. 224 đến 255
+
+Câu 66: Một địa chỉ IP có Octet-1 mang giá trị 200. Địa chỉ này thuộc lớp mạng nào?
+A. Class A
+B. Class B
+*C. Class C
+D. Class D
+
+Câu 67: Địa chỉ IP nào được quy ước để tượng trưng cho toàn bộ mạng Internet (không phải một mạng cụ thể)?
+A. 127.0.0.1
+B. 255.255.255.255
+C. 169.254.0.1
+*D. 0.0.0.0
+
+Câu 68: Vì sao Octet-1 của mạng Class A trên thực tế chỉ còn sử dụng từ 1 đến 126 thay vì từ 0 đến 127?
+*A. Vì 0 và 127 được dành riêng cho Internet IP address và Localhost IP address
+B. Vì giá trị 0 và 127 đã được ICANN cấm sử dụng vĩnh viễn
+C. Vì hai giá trị này gây xung đột trực tiếp với địa chỉ Broadcast của các mạng khác trong Class A
+D. Vì hai giá trị này chỉ dùng cho địa chỉ IPv6
+
+Câu 69: Public IP address có đặc điểm gì?
+A. Chỉ dùng được trong phạm vi mạng nội bộ, không định tuyến ra Internet
+*B. Có tính duy nhất trên phạm vi toàn cầu (Internet)
+C. Do người dùng tự đặt tùy ý
+D. Luôn bắt đầu bằng số 192
+
+Câu 70: Một mạng có địa chỉ 192.168.1.0/24. Địa chỉ Broadcast của mạng này là gì?
+A. 192.168.1.0
+*B. 192.168.1.255
+C. 192.168.1.1
+D. 192.168.1.254
+
+Câu 71: Trong dãy IP address range của một mạng, địa chỉ nào được dùng làm Network address?
+A. Địa chỉ IP cuối cùng của dãy
+B. Địa chỉ IP ở giữa dãy
+*C. Địa chỉ IP đầu tiên của dãy
+D. Địa chỉ IP bất kỳ do quản trị viên chọn
+
+Câu 72: Một mạng Class C có địa chỉ 192.168.10.20/24. Range of Valid Hosts (dãy IP hợp lệ gán cho host) của mạng này là gì?
+A. 192.168.10.0 đến 192.168.10.255
+B. 192.168.10.1 đến 192.168.10.255
+C. 192.168.10.0 đến 192.168.10.254
+*D. 192.168.10.1 đến 192.168.10.254
+
+Câu 73: Broadcast Address của một mạng dùng để làm gì?
+A. Định danh cho một host cụ thể trong mạng
+*B. Đại diện và gửi gói tin đến toàn bộ host trong mạng đó
+C. Định danh cho mạng bên ngoài (Internet)
+D. Dùng làm địa chỉ dự phòng dành riêng cho những trường hợp mạng đã hết địa chỉ IP khả dụng
+
+Câu 74: Khái niệm Subnetting mô tả hành động nào?
+A. Kết hợp nhiều mạng nhỏ khác nhau lại thành một mạng lớn duy nhất để dễ quản lý
+B. Chuyển đổi địa chỉ IPv4 sang IPv6
+*C. Chia một mạng thuộc class chuẩn thành nhiều mạng con nhỏ hơn
+D. Mã hóa địa chỉ IP để bảo mật
+
+Câu 75: Subnet (mạng con) là gì?
+*A. Một mạng được chia nhỏ từ một mạng thuộc class chuẩn
+B. Một địa chỉ IP đặc biệt được dùng riêng cho việc gửi gói tin Broadcast trong mạng
+C. Một giao thức định tuyến giữa các mạng
+D. Một loại địa chỉ MAC dùng trong LAN
+
+Câu 76: Khi tăng phần Network của một mạng Class C thêm 1 bit (prefix từ 24 lên 25), mạng đó sẽ được chia thành bao nhiêu Subnet?
+A. 1
+*B. 2
+C. 4
+D. 8
+
+Câu 77: Khi số lượng Subnet trong một mạng Class C tăng lên (ví dụ từ 2 lên 8 Subnet), số lượng địa chỉ IP trong mỗi Subnet sẽ thay đổi như thế nào?
+*A. Giảm xuống tương ứng
+B. Tăng lên tương ứng
+C. Không thay đổi
+D. Chỉ thay đổi khi vượt quá 16 subnet
+
+Câu 78: Vì sao đối với mạng Class C, ta không thể tăng thêm 7-bit cho phần Network (prefix = 31) để tạo Subnet có Host address hợp lệ?
+A. Vì Subnet Mask lúc này sẽ có giá trị nhị phân vượt quá 32-bit cho phép
+B. Vì địa chỉ IP sẽ trùng với địa chỉ Broadcast toàn cục
+*C. Vì khi đó phần Host chỉ còn 1 bit, không đủ để có địa chỉ Host hợp lệ
+D. Vì hệ điều hành không hỗ trợ prefix lớn hơn 30
+
+Câu 79: Một mạng có prefix = 27 (tương đương Class C + 3). Số lượng Subnet được tạo ra là bao nhiêu?
+A. 4
+B. 16
+*C. 8
+D. 32
+
+Câu 80: Một mạng sử dụng Subnet Mask 255.255.255.224. Số lượng địa chỉ IP có trong mỗi Subnet là bao nhiêu?
+A. 16
+B. 64
+C. 128
+*D. 32
+
+Câu 81: Một mạng Class C được chia với Subnet Mask 255.255.255.192 (prefix = 26). Số lượng Subnet được tạo ra từ mạng Class C này là bao nhiêu?
+*A. 4
+B. 2
+C. 8
+D. 16
+
+Câu 82: Một mạng được chia thành các Subnet có 32 địa chỉ mỗi Subnet: Subnet 1 (0-31), Subnet 2 (32-63), Subnet 3 (64-95), Subnet 4 (96-127). Địa chỉ IP 192.168.20.80/27 thuộc Subnet nào?
+A. Subnet 1
+*B. Subnet 3
+C. Subnet 2
+D. Subnet 4
+
+Câu 83: Trong bảng chỉ số của một Subnet, địa chỉ nào được dùng làm Broadcast Address?
+A. Địa chỉ IP đầu tiên của dãy
+B. Địa chỉ IP ở giữa dãy
+C. Địa chỉ trùng với Network Address
+*D. Địa chỉ IP cuối cùng của dãy
+
+Câu 84: Địa chỉ IP 192.168.10.116/26 (biết mỗi Subnet có 64 địa chỉ IP) có Network address là gì?
+A. 192.168.10.0
+*B. 192.168.10.64
+C. 192.168.10.128
+D. 192.168.10.192
+
+Câu 85: Một mạng Class C được chia với Subnet Mask 255.255.255.240 (prefix = 28). Mỗi Subnet có bao nhiêu địa chỉ IP?
+A. 8
+B. 32
+C. 4
+*D. 16
+
+Câu 86: Cho mạng IP có địa chỉ: 192.168.1.0/25. Hãy cho biết mạng này có bao nhiêu địa chỉ IP?
+A. Tổng cộng 256 địa chỉ IP.
+*B. Tổng cộng 128 địa chỉ IP.
+C. Tổng cộng 64 địa chỉ IP.
+D. Tổng cộng 32 địa chỉ IP.
+
+Câu 87: Cho mạng IP có địa chỉ: 192.168.1.0/27. Hãy cho biết mạng này có bao nhiêu địa chỉ IP?
+A. Tổng cộng 256 địa chỉ IP.
+B. Tổng cộng 128 địa chỉ IP.
+C. Tổng cộng 64 địa chỉ IP.
+*D. Tổng cộng 32 địa chỉ IP.
+
+Câu 88: Cho mạng IP có địa chỉ: 192.168.1.0/27. Hãy cho biết giá trị Subnet Mask của mạng này?
+*A. 255.255.255.224.
+B. 255.255.255.192.
+C. 255.255.255.128.
+D. 255.255.255.0.
+
+Câu 89: Cho mạng IP có địa chỉ: 192.168.1.0/25. Hãy cho biết giá trị Subnet Mask của mạng này?
+A. 255.255.255.224.
+B. 255.255.255.192.
+*C. 255.255.255.128.
+D. 255.255.255.0.
+
+Câu 90: Network address và prefix nào là đúng đối với IP: 202.101.10.25, subnet mask 255.255.255.240
+A. 202.101.10.0 /26
+B. 202.101.10.32 /27
+C. 202.101.10.16 /25
+*D. 202.101.10.0 /27
+
+Câu 91: Cho mạng IP có địa chỉ: 192.168.1.0 Subnet mask: 255.255.255.192. Hãy cho biết mạng này có bao nhiêu địa chỉ IP?
+A. Tổng cộng 256 địa chỉ IP.
+B. Tổng cộng 128 địa chỉ IP.
+*C. Tổng cộng 64 địa chỉ IP.
+D. Tổng cộng 32 địa chỉ IP.
+
+Câu 92: Cho mạng IP có địa chỉ: 192.168.1.0 Subnet mask: 255.255.255.224. Hãy cho biết mạng này có bao nhiêu địa chỉ IP?
+*A. Tổng cộng 32 địa chỉ IP.
+B. Tổng cộng 64 địa chỉ IP.
+C. Tổng cộng 128 địa chỉ IP.
+D. Tổng cộng 256 địa chỉ IP.
+
+Câu 93: Hãy cho biết Network address của địa chỉ IP: 192.168.30.135/27.?
+A. 192.168.30.0/27
+B. 192.168.30.32/27
+C. 192.168.30.96/27
+*D. 192.168.30.128/27
+
+Câu 94: Máy A có địa chỉ IP: 192.168.0.140 subnet mask: 255.255.255.192. Hãy cho biết máy A thuộc về địa chỉ mạng (Network address) nào?
+A. 192.168.0.192 subnet mask: 255.255.255.192
+*B. 192.168.0.128 subnet mask: 255.255.255.192
+C. 192.168.0.64 subnet mask: 255.255.255.192
+D. 192.168.0.0 subnet mask: 255.255.255.192
+
+Câu 95: Tìm Network address của máy A, biết rằng máy A có địa chỉ IP: 192.168.0.90/26?
+A. 192.168.0.192 subnet mask: 255.255.255.192
+B. 192.168.0.128 subnet mask: 255.255.255.192
+*C. 192.168.0.64 subnet mask: 255.255.255.192
+D. 192.168.0.0 subnet mask: 255.255.255.192
+
+Câu 96: Tìm Broadcast address của máy A, biết rằng máy A có địa chỉ IP: 192.168.0.90/26?
+A. 192.168.0.63
+*B. 192.168.0.127
+C. 192.168.0.64
+D. 192.168.0.128
+
+Câu 97: Tìm Broadcast address của máy A, biết rằng máy A có địa chỉ IP: 192.168.0.30 subnet mask: 255.255.255.224?
+A. 192.168.0.0
+B. 192.168.0.63
+*C. 192.168.0.31
+D. 192.168.0.127
+
+Câu 98: Chi nhánh X của công ty ABC được cấp mạng IP: 192.168.4.0 subnet mask 255.255.255.224. Cho biết số lượng IP address tối đa gán cho máy tính / thiết bị tại chi nhánh này?
+A. 14
+B. 31
+*C. 30
+D. 29
+
+Câu 99: Cho Network IP address: 192.168.1.0/25, cho biết dãy địa chỉ IP dùng gán cho máy tính / thiết bị của mạng này?
+A. Từ 192.168.1.0 đến 192.168.1.128
+*B. Từ 192.168.1.1 đến 192.168.1.127
+C. Từ 192.168.1.128 đến 192.168.1.160
+D. Từ 192.168.1.129 đến 192.168.1.159
+
+Câu 100: Cho Network IP address: 192.168.1.0/26, cho biết dãy địa chỉ IP dùng gán cho máy tính / thiết bị của mạng này?
+*A. Từ 192.168.1.1 đến 192.168.1.62
+B. Từ 192.168.1.0 đến 192.168.1.63
+C. Từ 192.168.1.0 đến 192.168.1.128
+D. Từ 192.168.1.1 đến 192.168.1.126
+
+Câu 101: Cho Network IP address: 192.168.1.128/27, cho biết dãy địa chỉ IP dùng gán cho máy tính / thiết bị của mạng này?
+A. Từ 192.168.1.0 đến 192.168.1.128
+B. Từ 192.168.1.1 đến 192.168.1.127
+C. Từ 192.168.1.128 đến 192.168.1.160
+*D. Từ 192.168.1.129 đến 192.168.1.159
+
+Câu 102: Trong mạng máy tính dùng giao thức TCP/IP và Subnet Mask là 255.255.255.224. Hãy xác định địa chỉ broadcast của mạng nếu biết rằng một máy tính trong mạng có địa chỉ là 192.168.1.1?
+*A. 192.168.1.31
+B. 192.168.1.255
+C. 192.168.1.15
+D. 192.168.1.96
+
+Câu 103: Máy A có địa chỉ IP: 192.168.5.11, subnet mask: 255.255.255.128. IP address nào là cùng mạng với máy A?
+*A. địa chỉ IP: 192.168.5.111, subnet mask: 255.255.255.128
+B. địa chỉ IP: 192.168.5.211, subnet mask: 255.255.255.128
+C. địa chỉ IP: 192.168.5.111, subnet mask: 255.255.255.0
+D. địa chỉ IP: 192.168.5.211, subnet mask: 255.255.255.0
+
+Câu 104: Máy A có địa chỉ IP: 192.168.5.81, subnet mask: 255.255.255.192. IP address nào là cùng mạng với máy A?
+A. địa chỉ IP: 192.168.5.111, subnet mask: 255.255.255.128
+B. địa chỉ IP: 192.168.5.211, subnet mask: 255.255.255.128
+C. địa chỉ IP: 192.168.5.211, subnet mask: 255.255.255.192
+*D. địa chỉ IP: 192.168.5.111, subnet mask: 255.255.255.192
+
+Câu 105: Máy A có địa chỉ IP: 192.168.5.81, subnet mask: 255.255.255.224. IP address nào là cùng mạng với máy A?
+A. địa chỉ IP: 192.168.5.18, subnet mask: 255.255.255.224
+B. địa chỉ IP: 192.168.5.35, subnet mask: 255.255.255.224
+*C. địa chỉ IP: 192.168.5.93, subnet mask: 255.255.255.224
+D. địa chỉ IP: 192.168.5.111, subnet mask: 255.255.255.224

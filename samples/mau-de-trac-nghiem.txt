@@ -1,0 +1,33 @@
+# Đề Mẫu: Ôn Tập Lập Trình Web & Git
+$ Chủ đề: Công nghệ thông tin
+> Tài liệu mẫu minh họa định dạng chuẩn (.txt / .md) để tải lên hệ thống QuizHub.
+@ Thời gian: 10
+
+Câu 1: Ngôn ngữ đánh dấu nào dùng để xây dựng cấu trúc khung của một trang web?
+*A. HTML
+B. CSS
+C. Python
+D. SQL
+Giải thích: HTML (HyperText Markup Language) định nghĩa cấu trúc và nội dung trang web.
+
+Câu 2: Để đẩy mã nguồn từ máy tính cá nhân lên kho lưu trữ GitHub lần đầu, ta thường dùng lệnh nào sau khi đã commit?
+A. git download origin main
+B. git pull
+*C. git push -u origin main
+D. git init --remote
+Giải thích: Lệnh git push -u origin main đẩy nhánh main lên remote origin và thiết lập theo dõi nhánh.
+
+Câu 3: Những định dạng tệp nào dưới đây có thể dùng để nhập đề trực tiếp vào QuizHub? (Chọn nhiều đáp án)
+*A. Tệp văn bản thuần (.txt)
+*B. Tệp Markdown (.md)
+*C. Tệp dữ liệu JSON (.json)
+D. Tệp thực thi (.exe)
+Giải thích: Hệ thống hỗ trợ .txt, .md và .json với bảng mã UTF-8.
+
+Câu 4: Ngoài cách đặt dấu sao (*) trước phương án đúng, bạn có thể khai báo đáp án bằng dòng "Đáp án:" ở cuối câu như câu này không?
+A. Không hỗ trợ
+B. Chỉ hỗ trợ cho file JSON
+C. Hỗ trợ đầy đủ (ví dụ ghi Đáp án: C)
+D. Bắt buộc phải sửa code
+Đáp án: C
+Giải thích: Bộ đọc tài liệu hỗ trợ cả 2 cách: đặt dấu * trước đáp án đúng hoặc ghi dòng "Đáp án: C" (hoặc "Đáp án: A, C").

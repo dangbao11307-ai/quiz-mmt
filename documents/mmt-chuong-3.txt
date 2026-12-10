@@ -1,0 +1,406 @@
+# Mạng máy tính - Chương 3: Mạng Workgroup
+$ Chủ đề: Mạng máy tính
+> Ngân hàng câu hỏi trắc nghiệm môn Mạng máy tính (Chương 3: Mạng Workgroup) — Gồm 66 câu hỏi có đáp án chuẩn.
+@ Thời gian: 50
+
+Câu 1: Hệ thống mạng máy tính Workgroup được phát triển bởi hãng nào?
+A. Google
+*B. Microsoft
+C. Cisco Systems
+D. Apple
+
+Câu 2: Mạng Workgroup được quản lý theo kiến trúc nào?
+A. Hình sao tập trung
+*B. Ngang hàng (Peer-to-peer)
+C. Chủ - tớ (Master - Slave)
+D. Client - Server
+
+Câu 3: Mạng Workgroup thường được triển khai trong hệ thống mạng nào sau đây?
+A. MAN
+B. Internet backbone
+*C. LAN
+D. WAN
+
+Câu 4: Để một máy tính tham gia mạng Workgroup, yếu tố nào sau đây bắt buộc phải có và là duy nhất trên mỗi máy?
+*A. Tên máy (Computer Name) riêng
+B. Địa chỉ email quản trị hệ thống
+C. Mã số định danh nhân viên
+D. Số hiệu serial của ổ cứng
+
+Câu 5: Dịch vụ nào cho phép một máy tính Windows tham gia được vào mạng Workgroup?
+A. Dịch vụ Remote Desktop Services
+B. Dịch vụ DHCP Client
+*C. Client for Microsoft Networks
+D. Dịch vụ DNS Client
+
+Câu 6: Dịch vụ nào cho phép máy tính chia sẻ dữ liệu (file, folder) cho các máy khác truy cập?
+*A. File and Printer Sharing for Microsoft Networks
+B. Dịch vụ hàng đợi in Print Spooler
+C. Dịch vụ Client for Microsoft Networks
+D. Dịch vụ cập nhật Windows Update
+
+Câu 7: Giao thức mạng nào cần được cấu hình địa chỉ IP để các máy trong Workgroup giao tiếp được với nhau?
+*A. TCP/IP
+B. NetBEUI
+C. AppleTalk
+D. IPX/SPX
+
+Câu 8: Dịch vụ (services) nào giúp máy tính trở thành một thành viên chính thức của mạng Workgroup?
+A. Spooler
+*B. Workstation
+C. Computer Browser
+D. Server
+
+Câu 9: Dịch vụ Computer Browser trên Windows có chức năng chính là gì?
+*A. Duyệt nhanh các máy trên mạng nhờ cache thông tin
+B. Mã hóa toàn bộ dữ liệu truyền đi trên mạng
+C. Cấp phát địa chỉ IP động cho các máy trong mạng
+D. Quản lý tài khoản người dùng trong miền Domain
+
+Câu 10: Loại tài khoản nào tồn tại ngay trên máy tính bị truy cập?
+A. Domain Users
+B. Enterprise Users
+C. Global Users
+*D. Local Users
+
+Câu 11: Loại tài khoản nào được tạo ra tại miền quản trị (Domain)?
+A. Anonymous Users
+B. Local Users
+C. Guest Users
+*D. Domain Users
+
+Câu 12: Hình thức người dùng đăng nhập trực tiếp tại chính máy Windows được gọi là gì?
+A. Network Access
+B. Remote Logon
+*C. Logon Locally
+D. Domain Logon
+
+Câu 13: Hình thức người dùng sử dụng một máy tính khác để đăng nhập vào máy Windows thông qua mạng được gọi là gì?
+A. Logon Locally
+*B. Network Access
+C. Console Logon
+D. Batch Logon Session
+
+Câu 14: Câu lệnh nào sau đây được dùng để đăng nhập vào một máy tính khác trong mạng Workgroup từ dòng lệnh (Command Prompt)?
+A. ipconfig
+B. tracert
+*C. net use
+D. ping
+
+Câu 15: Trong cú pháp lệnh "net use \\Thanh-PC /user:Administrator 123", thành phần "123" thể hiện điều gì?
+*A. Mật khẩu tài khoản đăng nhập
+B. Địa chỉ IP của máy Thanh-PC
+C. Số hiệu cổng kết nối mạng
+D. Số thứ tự phiên đăng nhập hệ thống
+
+Câu 16: Tính năng nào của Windows đóng vai trò ngăn chặn các truy cập dữ liệu trái phép từ bên ngoài vào máy tính?
+A. Windows Update Service
+*B. Windows Firewall
+C. Disk Cleanup Utility
+D. Task Scheduler Service
+
+Câu 17: Windows Firewall được Microsoft tích hợp sẵn bắt đầu từ phiên bản hệ điều hành nào?
+A. Windows 10
+B. Windows 7
+*C. Windows XP
+D. Windows 95
+
+Câu 18: Tính năng Network Profile được Microsoft đưa vào sử dụng từ phiên bản Windows nào?
+A. Windows 8
+*B. Windows 7
+C. Windows XP
+D. Windows Vista
+
+Câu 19: Trong các loại Network Profile, loại nào sẽ ngăn chặn toàn bộ các truy cập từ bên ngoài mạng vào máy tính?
+A. Domain profile
+B. Private profile
+C. Home profile
+*D. Public profile
+
+Câu 20: Tài khoản nào là loại tài khoản mà Windows không cần biết tên người dùng cụ thể khi có yêu cầu truy cập?
+A. Standard User
+B. Power User
+*C. Guest
+D. Administrator
+
+Câu 21: Theo mặc định, trạng thái sử dụng của tài khoản Guest trên hệ điều hành Windows là gì?
+A. Locked (bị khóa tạm thời)
+*B. Disabled (không dùng được)
+C. Expired (đã hết hạn sử dụng)
+D. Enabled (sẵn sàng sử dụng)
+
+Câu 22: Sharing Permissions cho phép cấp bao nhiêu mức quyền cơ bản trên tài nguyên chia sẻ?
+A. 5 mức
+B. 2 mức
+*C. 3 mức
+D. 4 mức
+
+Câu 23: NTFS Permissions chỉ có thể được thiết lập trên ổ đĩa có định dạng nào?
+A. FAT16
+*B. NTFS
+C. FAT32
+D. exFAT
+
+Câu 24: Quyền NTFS nào cho phép người dùng giành lại quyền sở hữu (ownership) đối với một tài nguyên?
+*A. Take Ownership
+B. Change Permissions
+C. Full control
+D. Read Permissions
+
+Câu 25: Một phòng thực hành muốn các máy tính chia sẻ tài nguyên trực tiếp với nhau, không cần một máy chủ quản lý tập trung. Mô hình mạng nào phù hợp nhất với yêu cầu này?
+A. Active Directory Forest
+*B. Workgroup
+C. Domain
+D. Cloud-based network
+
+Câu 26: Vì sao khi triển khai mạng Workgroup, mỗi máy tính đều cần được cấu hình địa chỉ IP thay vì chỉ dùng tên máy để giao tiếp?
+A. Vì tên máy không được phép tồn tại trong mạng Workgroup
+B. Vì địa chỉ IP thay thế hoàn toàn cho tài khoản đăng nhập của người dùng
+C. Vì địa chỉ IP giúp mã hóa toàn bộ dữ liệu truyền đi trên mạng
+*D. Vì TCP/IP dùng địa chỉ IP để các máy nhận diện nhau
+
+Câu 27: Nếu một máy tính tắt dịch vụ "File and Printer Sharing for Microsoft Networks", hậu quả trực tiếp là gì?
+A. Máy tính không còn nhận được địa chỉ IP từ router
+*B. Máy tính không thể chia sẻ dữ liệu cho máy khác
+C. Máy tính sẽ mất hoàn toàn kết nối Internet
+D. Tài khoản người dùng cục bộ sẽ bị vô hiệu hóa
+
+Câu 28: Một nhân viên đang đăng nhập tại máy Hoa-PC, sau đó thực hiện truy cập tài nguyên chia sẻ trên máy An-PC qua mạng. Thông tin xác thực nào sẽ được gửi sang máy An- PC để kiểm tra?
+A. Địa chỉ MAC của card mạng máy Hoa-PC
+B. Mật khẩu quản trị mạng chung toàn công ty
+C. Mã số nhân viên trong hệ thống nhân sự công ty
+*D. User/password tài khoản đang đăng nhập trên Hoa-PC
+
+Câu 29: Trong quy trình xác thực khi truy cập qua mạng, nếu máy bị truy cập xác thực sai thông tin đăng nhập được gửi đến, hệ thống thường phản ứng như thế nào?
+A. Tự động cấp quyền Guest cho người truy cập
+B. Ngắt kết nối mạng vĩnh viễn giữa hai máy
+C. Tự động tạo một tài khoản mới cho phiên truy cập đó
+*D. Yêu cầu người dùng nhập lại User/password
+
+Câu 30: Vì sao trong thực tế nhiều người dùng thường tắt Windows Firewall dù đây là cơ chế bảo vệ được bật mặc định?
+A. Vì Firewall yêu cầu máy phải gia nhập tài khoản Domain
+*B. Vì Firewall đôi khi chặn một số ứng dụng gây phiền phức
+C. Vì Firewall chỉ hoạt động khi có kết nối Internet ổn định
+D. Vì Firewall làm giảm nghiêm trọng hiệu năng xử lý của CPU
+
+Câu 31: Một máy tính xách tay kết nối vào mạng Wifi công cộng tại quán cà phê. Để đảm bảo an toàn cho dữ liệu, người dùng nên chọn loại Network Profile nào?
+*A. Public profile
+B. Domain profile
+C. Private profile
+D. Home profile
+
+Câu 32: Một máy tính trong công ty được kết nối vào miền quản trị (Domain) nội bộ. Network Profile nào sẽ được Windows Firewall áp dụng để các giao thức nội bộ của Domain hoạt động thông suốt?
+A. Private profile
+B. Guest profile
+C. Public profile
+*D. Domain profile
+
+Câu 33: Nếu quản trị viên muốn một máy tính hoàn toàn "ẩn mình", không cho các máy khác trong mạng nhìn thấy khi duyệt mạng, cần thiết lập tính năng nào ở trạng thái Off?
+A. Dịch vụ DHCP Client
+B. Giao thức mạng TCP/IP
+C. Tính năng Windows Firewall
+*D. Network Discovery
+
+Câu 34: Vì sao ở chế độ truy cập "Guest Only", Windows không cần hỏi tên tài khoản và mật khẩu khi có máy khác kết nối vào?
+A. Vì hệ thống sẽ tự động tạo một tài khoản mới cho mỗi lượt kết nối
+*B. Vì mọi truy cập mạng đều quy về tài khoản Guest chung
+C. Vì Windows Firewall đã bị tắt hoàn toàn trên máy đó rồi
+D. Vì tài khoản Administrator luôn được dùng mặc định cho mọi kết nối
+
+Câu 35: Vì sao chính sách "Limit local account use of blank password to console logon" lại quan trọng đối với bảo mật hệ thống?
+A. Vì nó tự động mã hóa toàn bộ dữ liệu lưu trên ổ đĩa cứng
+B. Vì nó cấm hoàn toàn việc tạo mới tài khoản cục bộ trên máy
+C. Vì nó buộc mọi người dùng phải đặt mật khẩu có độ dài tối thiểu
+*D. Vì nó ngăn tài khoản mật khẩu rỗng đăng nhập từ xa qua mạng
+
+Câu 36: Một thư mục đã được chia sẻ (Shared) trên máy Windows, nhưng người dùng đăng nhập cục bộ (Logon Locally) ngay tại máy đó vẫn truy cập được toàn bộ dữ liệu mà không bị giới hạn bởi Sharing Permissions. Vì sao lại như vậy?
+*A. Vì Sharing Permissions chỉ có hiệu lực với truy cập qua mạng
+B. Vì Windows tự động cấp quyền Guest cho mọi người dùng cục bộ
+C. Vì NTFS Permissions đã bị vô hiệu hóa hoàn toàn trên máy đó
+D. Vì tài khoản cục bộ mặc định luôn được cấp quyền Full Control
+
+Câu 37: Vì sao Microsoft thiết kế cơ chế quyền truy cập qua mạng được xác định theo nguyên tắc "lấy phần giao" (mức thấp hơn) giữa NTFS Permissions và Share Permissions?
+*A. Để đảm bảo quyền hiệu lực luôn ở mức thấp nhất giữa hai lớp
+B. Để đơn giản hóa toàn bộ thao tác quản trị hệ thống mạng
+C. Để giảm tải băng thông truyền tải dữ liệu trên toàn mạng
+D. Để tự động đồng bộ hai loại quyền truy cập với nhau
+
+Câu 38: Tính thừa kế (Inheritance) trong NTFS Permissions mang lại lợi ích thiết thực gì cho quản trị viên hệ thống?
+A. Giúp hệ thống tự động sao lưu dữ liệu định kỳ hằng ngày
+B. Giúp máy tính tự động cập nhật driver cho các thiết bị
+*C. Giúp file/folder con tự động nhận quyền từ thư mục cha
+D. Giúp mã hóa toàn bộ dữ liệu trên ổ đĩa một cách tự động
+
+Câu 39: Vì sao dữ liệu lưu trên ổ đĩa định dạng NTFS luôn bị kiểm soát bởi NTFS Permissions, bất kể người dùng truy cập cục bộ hay truy cập qua mạng?
+A. Vì NTFS Permissions luôn được đồng bộ với hệ thống Active Directory
+B. Vì NTFS Permissions chỉ áp dụng khi Windows Firewall đang được bật
+C. Vì NTFS Permissions chỉ có hiệu lực khi ổ đĩa đã được chia sẻ
+*D. Vì NTFS Permissions gắn trực tiếp lên file/folder nên luôn có hiệu lực
+
+Câu 40: Vì sao quyền "Full control" trong cả Sharing Permissions lẫn NTFS Permissions được xem là mức quyền nhạy cảm và cần cấp phát thận trọng nhất?
+*A. Vì nó gồm quyền đọc, ghi và quyền thay đổi Permissions của tài nguyên
+B. Vì nó chỉ cho phép người dùng đọc dữ liệu, không hơn không kém
+C. Vì nó chỉ được cấp riêng cho quản trị viên miền Domain Admin
+D. Vì quyền này không thể bị thu hồi một khi đã được cấp phát
+
+Câu 41: Hai dịch vụ "Server" và "Workstation" trên Windows đóng vai trò khác nhau như thế nào trong mạng Workgroup?
+A. Server dùng để cấp phát địa chỉ IP, còn Workstation dùng để mã hóa dữ liệu truyền
+*B. Server cho máy khác truy cập vào máy này; Workstation giúp máy này gia nhập Workgroup
+C. Hai dịch vụ này có chức năng hoàn toàn giống nhau, chỉ khác tên gọi mà thôi
+D. Server chỉ áp dụng cho mạng Domain, còn Workstation chỉ áp dụng cho mạng Workgroup
+
+Câu 42: Chính sách "Deny access to this computer from the network" và "Deny logon locally" khác nhau ở điểm căn bản nào?
+A. Cả hai đều cấm truy cập hoàn toàn vào máy tính bất kể hình thức đăng nhập nào
+B. Chính sách đầu chỉ áp dụng tài khoản Domain, sau chỉ áp dụng tài khoản Local
+C. Không có sự khác biệt, đây là hai tên gọi khác nhau của cùng một chính sách
+*D. Chính sách đầu cấm truy cập qua mạng, chính sách sau cấm đăng nhập trực tiếp
+
+Câu 43: Vì sao theo mặc định Windows đưa tài khoản Guest vào cả hai danh sách "Deny access to this computer from the network" và "Deny logon locally"?
+A. Vì tài khoản Guest chỉ dành riêng cho quản trị viên hệ thống
+B. Vì đây là yêu cầu bắt buộc của giao thức TCP/IP khi cấu hình
+C. Vì tài khoản Guest thực chất không hề tồn tại trên hệ thống
+*D. Vì Guest xác thực yếu nên bị hạn chế cả hai hình thức truy cập
+
+Câu 44: Các quyền chi tiết (Special NTFS Permissions) như Traverse Folder, Read Attributes, Take Ownership... được thiết kế nhằm mục đích gì so với các quyền cơ bản (Read, Write, Modify)?
+A. Thay thế hoàn toàn các quyền cơ bản đã có từ trước
+B. Chỉ áp dụng được cho tài khoản Domain, không áp dụng cho Local Users
+*C. Cho phép phân quyền chi tiết, linh hoạt hơn ở từng thao tác cụ thể
+D. Chỉ dùng để hiển thị thông tin, không có tác dụng thực tế
+
+Câu 45: Việc lựa chọn phạm vi áp đặt (Apply onto) hợp lý khi phân quyền NTFS trên một thư mục cha có ý nghĩa như thế nào đối với quản trị hệ thống?
+*A. Giúp xác định đúng phạm vi bị ảnh hưởng khi phân quyền
+B. Giúp tăng thêm dung lượng trống có sẵn trên ổ đĩa
+C. Không có ý nghĩa thực tế nào, chỉ là tùy chọn giao diện
+D. Giúp mã hóa toàn bộ dữ liệu một cách hoàn toàn tự động
+
+Câu 46: Nếu một tài nguyên trên máy Windows chưa từng được thiết lập chia sẻ (chưa Sharing), người dùng truy cập từ máy khác qua mạng có thể truy xuất được tài nguyên này hay không?
+A. Không, trừ khi tắt hẳn Windows Firewall trên máy đó
+*B. Không, vì tài nguyên phải được Sharing thì mới truy cập được qua mạng
+C. Có, nhưng chỉ giới hạn với tài khoản Guest mà thôi
+D. Có, vì NTFS Permissions luôn cho phép mọi truy cập qua mạng
+
+Câu 47: Group "Everyone" trong Windows có thành phần bao gồm những nhóm nào?
+*A. Gồm group Users cộng với group Guests
+B. Chỉ gồm các tài khoản Administrator
+C. Gồm toàn bộ tài khoản đã bị vô hiệu hóa (Disabled)
+D. Chỉ gồm các tài khoản Domain Users
+
+Câu 48: Một máy tính bị tắt Windows Firewall để tránh phiền phức, nhưng vẫn thiết lập Network Discovery = Off. Xét về khả năng bị máy khác nhìn thấy trên mạng khi duyệt Network, hệ quả là gì?
+A. Máy tính chắc chắn sẽ hiển thị với tất cả các máy khác do Firewall đã tắt
+B. Máy tính sẽ được bảo vệ hoàn toàn trước mọi hình thức tấn công mạng
+*C. Máy tính vẫn không hiển thị, vì Network Discovery quyết định việc bị nhìn thấy
+D. Không có tác động gì vì hai tính năng này độc lập với việc hiển thị
+
+Câu 49: Thư mục D:\DATA có NTFS Permissions cấp cho User K quyền Full control, trong khi Share Permissions chỉ cấp cho K quyền Read. Khi K truy cập D:\DATA qua mạng, quyền thực tế mà K nhận được là gì?
+A. Full control
+B. Change
+*C. Read
+D. Không truy cập được
+
+Câu 50: Thư mục D:\DATA có NTFS Permissions cấp cho User K quyền Read, trong khi Share Permissions cấp cho K quyền Full control. Khi K truy cập D:\DATA qua mạng, quyền thực tế mà K nhận được là gì?
+A. Không xác định được
+B. Full control
+C. Change
+*D. Read
+
+Câu 51: Thư mục D:\DATA có NTFS Permissions: User K được allow Full control, đồng thời group Everyone (bao gồm cả K) bị deny Full control. Share Permissions cấp cho K allow Full control. Khi K truy cập D:\DATA qua mạng, kết quả là gì?
+*A. K bị từ chối truy cập
+B. K chỉ được quyền Read mà thôi
+C. K chỉ được quyền Change
+D. K vẫn được quyền Full control
+
+Câu 52: Thư mục D:\DATA có NTFS Permissions cấp cho User K quyền Full control; trên Share Permissions, group Everyone (bao gồm K) bị deny Full control. Khi K đăng nhập cục bộ (Logon Locally) ngay tại máy chứa D:\DATA, quyền thực tế của K là gì?
+A. Bị từ chối truy cập vì Everyone bị deny trên Share
+B. Chỉ được cấp quyền Read trên thư mục đó thôi
+C. Chỉ được cấp quyền Change trên thư mục đó thôi
+*D. Full control, do Share Permissions không ảnh hưởng cục bộ
+
+Câu 53: Một quản trị viên muốn User M chỉ có thể xem nội dung file trong thư mục chia sẻ, tuyệt đối không được sửa hay xóa khi truy cập qua mạng, dù NTFS Permissions đã cấp Full control cho M. Quản trị viên cần điều chỉnh gì trên Share Permissions?
+A. Cấp cho M quyền Full control trên Share
+*B. Cấp cho M quyền Read trên Share
+C. Tắt tính năng Network Discovery
+D. Xóa tài khoản M khỏi hệ thống
+
+Câu 54: Một laptop công ty thường xuyên kết nối Wifi tại quán cà phê để làm việc. Quản trị viên muốn máy này không hiển thị với các máy khác trong mạng công cộng nhưng vẫn sử dụng Internet bình thường. Cấu hình nào sau đây phù hợp nhất?
+A. Network Profile = Private, Firewall = Off
+B. Network Profile = Domain, Network Discovery = On
+*C. Network Profile = Public, Network Discovery = Off
+D. Network Profile = Public, File and Printer Sharing = On
+
+Câu 55: Bộ phận nhân sự muốn một tài khoản đã nghỉ việc (vẫn còn lưu trên hệ thống do quy định lưu trữ) không thể truy cập bất kỳ máy tính nào trong công ty qua mạng, nhưng vẫn được phép đăng nhập trực tiếp tại một máy cụ thể khi cần tra cứu hồ sơ cũ. Chính sách nào cần áp dụng cho tài khoản này?
+A. Deny logon locally
+B. Turn off Network Discovery
+*C. Deny access to this computer from the network
+D. Limit local account use of blank password to console logon
+
+Câu 56: Quản trị viên phát hiện tài khoản Administrator trên nhiều máy trạm không được đặt mật khẩu. Để giảm rủi ro bị tấn công từ xa qua mạng bằng chính tài khoản này, chính sách nào cần được kiểm tra và bật lên?
+*A. Limit local account use of blank password to console logon
+B. Sharing model: Guest only (chỉ dùng tài khoản Guest)
+C. Deny logon locally (chặn đăng nhập cục bộ tại máy)
+D. Network Discovery (tính năng khám phá mạng nội bộ)
+
+Câu 57: Một nhân viên IT cần đăng nhập vào máy Thanh-PC (địa chỉ IP 192.168.1.10) từ dòng lệnh bằng tài khoản Administrator, mật khẩu "Pass@123". Lệnh nào sau đây thực hiện đúng yêu cầu này?
+A. tracert -d \\192.168.1.10 /user:Administrator Pass
+B. ipconfig /all \\192.168.1.10 Administrator Pass@123
+*C. net use \\192.168.1.10 /user:Administrator Pass@123
+D. ping /n 192.168.1.10 /user:Administrator Pass@123
+
+Câu 58: Một thư mục lưu trữ dữ liệu chỉ đọc, không ai được phép chỉnh sửa qua mạng ngoại trừ quản trị viên. Sharing Permissions nên được cấp cho group Everyone như thế nào là hợp lý nhất?
+*A. Everyone: allow Read
+B. Everyone: allow Full control
+C. Everyone: deny Read
+D. Everyone: allow Change
+
+Câu 59: Một công ty có thư mục chia sẻ chung: chỉ nhóm Managers được phép thay đổi nội dung, còn tất cả nhân viên khác chỉ được xem. Cách thiết lập Sharing Permissions nào sau đây đáp ứng đúng yêu cầu?
+A. Managers: allow Read; Everyone: deny Read
+B. Managers: allow Read; Everyone: allow Full control
+C. Managers: deny Change; Everyone: allow Change
+*D. Managers: allow Change; Everyone: allow Read
+
+Câu 60: Thư mục D:\REPORT được thiết lập NTFS Permissions cho User P quyền Read and Execute, và thư mục này chưa từng được thiết lập Sharing. Khi P đăng nhập cục bộ ngay tại máy chứa thư mục, quyền thực tế của P là gì?
+A. Không truy cập được vì thư mục chưa từng Sharing
+B. Change, quyền sửa và xóa nội dung file
+*C. Read and Execute, vì tài nguyên chưa chia sẻ
+D. Full control, vì tài nguyên chưa chia sẻ nên không giới hạn quyền
+
+Câu 61: Máy A đang kết nối mạng với profile là Public, Windows Firewall ở trạng thái ON. Kết quả như thế nào nếu cấu hình như ảnh dưới?
+Hình: images/mmt-c3-q61.png
+*A. Máy A có thể “nhìn thấy” các máy khác trong mạng Workgroup.
+B. Máy A không thể “nhìn thấy” các máy khác trong mạng Workgroup.
+C. Các máy trong mạng Workgroup không thể truy cập vào máy A.
+D. Cho phép máy A khám phá mạng internet.
+
+Câu 62: Máy A đang kết nối mạng với profile là Public, Windows Firewall ở trạng thái ON. Kết quả như thế nào nếu cấu hình như ảnh dưới?
+Hình: images/mmt-c3-q62.png
+A. Máy A không thể “nhìn thấy” các máy khác trong mạng Workgroup.
+*B. Các máy trong mạng Workgroup có thể truy cập vào máy A..
+C. Các máy trong mạng Workgroup không thể truy cập vào máy A.
+D. Cho phép máy A khám phá mạng internet.
+
+Câu 63: Máy A đang kết nối mạng với profile là Public, Windows Firewall ở trạng thái ON. Kết quả như thế nào nếu cấu hình như ảnh dưới?
+Hình: images/mmt-c3-q63.png
+*A. Máy A truy cập các máy khác: được – máy khác truy cập máy A: không.
+B. Máy A truy cập các máy khác: không – máy khác truy cập máy A: được.
+C. Máy A truy cập các máy khác: được – máy khác truy cập máy A: được.
+D. Máy A truy cập các máy khác: không – máy khác truy cập máy A: không.
+
+Câu 64: Máy A đang kết nối mạng với profile là Public, Windows Firewall ở trạng thái ON. Kết quả như thế nào nếu cấu hình như ảnh dưới?
+Hình: images/mmt-c3-q64.png
+A. Máy A truy cập các máy khác: được – máy khác truy cập máy A: không.
+*B. Máy A truy cập các máy khác: không – máy khác truy cập máy A: được.
+C. Máy A truy cập các máy khác: được – máy khác truy cập máy A: được.
+D. Máy A truy cập các máy khác: không – máy khác truy cập máy A: không.
+
+Câu 65: Máy A đang kết nối mạng với profile là Public, Windows Firewall ở trạng thái ON. Kết quả như thế nào nếu cấu hình như ảnh dưới?
+Hình: images/mmt-c3-q65.png
+A. Máy A truy cập các máy khác: được – máy khác truy cập máy A: không.
+B. Máy A truy cập các máy khác: không – máy khác truy cập máy A: được.
+*C. Máy A truy cập các máy khác: được – máy khác truy cập máy A: được.
+D. Máy A truy cập các máy khác: không – máy khác truy cập máy A: không.
+
+Câu 66: Máy A đang kết nối mạng với profile là Public, Windows Firewall ở trạng thái ON. Kết quả như thế nào nếu cấu hình như ảnh dưới?
+Hình: images/mmt-c3-q66.png
+A. Máy A truy cập các máy khác: được – máy khác truy cập máy A: không.
+B. Máy A truy cập các máy khác: không – máy khác truy cập máy A: được.
+C. Máy A truy cập các máy khác: được – máy khác truy cập máy A: được.
+*D. Máy A truy cập các máy khác: không – máy khác truy cập máy A: không.

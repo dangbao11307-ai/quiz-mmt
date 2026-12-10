@@ -1,0 +1,460 @@
+# Mạng máy tính - Chương 8: Mô hình tham chiếu OSI
+$ Chủ đề: Mạng máy tính
+> Ngân hàng câu hỏi trắc nghiệm môn Mạng máy tính (Chương 8: Mô hình tham chiếu OSI) — Gồm 76 câu hỏi có đáp án chuẩn.
+@ Thời gian: 55
+
+Câu 1: Khi chuẩn hóa tài liệu kiến trúc mạng, kỹ sư gặp chữ viết tắt OSI. Cụm từ đầy đủ nào tương ứng với OSI?
+A. Open Service Integration
+*B. Open Systems Interconnection
+C. Operational System Interface
+D. Online Standards Interchange
+
+Câu 2: Thiết bị Hub thông thường hoạt động ở tầng nào của mô hình OSI?
+*A. Tầng 1
+B. Tầng 2
+C. Tầng 3
+D. Tầng 4
+
+Câu 3: Thiết bị Switch thông thường hoạt động ở tầng nào của mô hình OSI?
+A. Tầng 1
+*B. Tầng 2
+C. Tầng 3
+D. Tầng 4
+
+Câu 4: Thiết bị Router thông thường hoạt động ở tầng nào của mô hình OSI?
+A. Tầng 1
+B. Tầng 2
+*C. Tầng 3
+D. Tầng 4
+
+Câu 5: Thiết bị Bridge thông thường hoạt động ở tầng nào của mô hình OSI?
+A. Tầng 1
+*B. Tầng 2
+C. Tầng 3
+D. Tầng 4
+
+Câu 6: Thiết bị Repeater thông thường hoạt động ở tầng nào của mô hình OSI?
+*A. Tầng 1
+B. Tầng 2
+C. Tầng 3
+D. Tầng 4
+
+Câu 7: Chức năng của tầng Presentation
+*A. Mã hóa dữ liệu và nén dữ liệu
+B. Cung cấp các dịch vụ mạng người dùng
+C. Định vị nguồn và đích bằng địa chỉ
+D. Tất cả đều sai
+
+Câu 8: Chức năng của tầng Session
+A. Mã hóa dữ liệu và nén dữ liệu
+B. Cung cấp các dịch vụ mạng người dùng
+C. Định vị nguồn và đích bằng địa chỉ
+*D. Chứng thực / xác thực để khởi tạo phiên kết nối.
+
+Câu 9: Chức năng của tầng Application
+A. Mã hóa dữ liệu và nén dữ liệu
+*B. Cung cấp các dịch vụ mạng người dùng
+C. Định vị nguồn và đích bằng địa chỉ
+D. Chứng thực / xác thực để khởi tạo phiên kết nối.
+
+Câu 10: Chức năng của tầng Network
+A. Mã hóa dữ liệu và nén dữ liệu
+B. Cung cấp các dịch vụ mạng người dùng
+*C. Định vị nguồn và đích bằng địa chỉ IP
+D. Chứng thực / xác thực để khởi tạo phiên kết nối.
+
+Câu 11: Chức năng của tầng Transport
+A. Mã hóa dữ liệu và nén dữ liệu
+B. Cung cấp các dịch vụ mạng người dùng
+*C. Định vị nguồn và đích của ứng dụng / dịch vụ trên Host / Server
+D. Định vị nguồn và đích bằng địa chỉ IP
+
+Câu 12: Chức năng của tầng Data-link
+A. Mã hoá dữ liệu và nén dữ liệu
+*B. Định vị nguồn và đích của Host trong cùng 1 mạng
+C. Định vị nguồn và đích của ứng dụng / dịch vụ trên Host / Server
+D. Định vị nguồn và đích bằng địa chỉ IP
+
+Câu 13: Chức năng của tầng Physical
+*A. Vân chuyển dữ liệu trong môi trường truyền theo dạng bit.
+B. Định vị nguồn và đích của Host trong cùng 1 mạng
+C. Định vị nguồn và đích của ứng dụng / dịch vụ trên Host / Server
+D. Định vị nguồn và đích bằng địa chỉ IP
+
+Câu 14: Lớp (Layer) nào trong mô hình OSI chịu trách nhiệm mã hóa (encryption) dữ liệu?
+A. Application
+*B. Presentation
+C. Session
+D. Transport
+
+Câu 15: Quá trình dữ liệu di chuyển từ hệ thống máy tính này sang hệ thống máy tính khác phải trải qua giai đoạn nào?
+A. Phân tích dữ liệu
+B. Lọc dữ liệu
+*C. Nén dữ liệu và đóng gói
+D. Kiểm thử dữ liệu
+
+Câu 16: Tầng Network (cụ thể trong tầng IP) chịu trách nhiệm:
+*A. Dựa trên địa chỉ IP đích có trong packet mà quyết định chọn đường thích hợp cho packet
+B. Quyết định đích đến của packet
+C. Phát hiện packet bị mất và cho gởi lại packet mất
+D. Chia nhỏ packet thành các frame
+
+Câu 17: Người quản trị thực hiện lệnh ping đến một máy trong hệ thống mạng và nhận được thông báo "Request time out", tầng nào trong mô hình OSI gây ra vấn đề này?
+A. Application.
+B. Presentation.
+C. Session.
+*D. Network.
+
+Câu 18: IP address hoạt động ở tầng nào của mô hình OSI?
+A. Physical Layer
+B. Data Links Layer
+*C. Network Layer
+D. Transport Layer
+
+Câu 19: Tầng nào liên quan đến mã hóa dữ liệu?
+A. Network
+B. Transport
+C. Session
+*D. Presentation
+
+Câu 20: Tầng nào tạo, duy trì và kết thúc phiên làm việc:
+A. Network
+B. Transport
+*C. Session
+D. Presentation
+
+Câu 21: Chức năng nào sau đây không thuộc tầng Transport?
+A. Đảm bảo độ tin cậy cho gói tin truyền
+B. Đánh thứ tự các gói tin
+C. Chọn giao thức truyện nhận dữ liệu
+*D. Tăng tốc độ truyền thông
+
+Câu 22: Chức năng nào sau đây không thuộc tầng Network?
+A. Chỉ đường cho gói tin
+*B. Nén dữ liệu trước khi truyền
+C. Truyền dữ liệu đến đích
+D. Xác định giao thức định tuyến
+
+Câu 23: Chức năng nào sau đây không thuộc tầng Datalink?
+A. Đảm bảo truyền dữ liệu tin cậy
+*B. Liên kết các đơn vị dữ liệu với nhau
+C. Xác định cơ chế truy cập đường truyền
+D. Có các giao thức HDLC, Frame Relay, PPP
+
+Câu 24: Chức năng nào sau đây không thuộc tầng Physical?
+A. Đưa dữ liệu lên đường truyền vật lý
+*B. Giao tiếp giữa phần cứng và phần mềm
+C. Trình bày các đặc tả về điện và vật lý của mạng
+D. Đơn vị dữ liệu là bit
+
+Câu 25: Giao thức nào sau đây không thuộc tầng Application?
+*A. RPC
+B. HTTP
+C. Telnet
+D. FTP
+
+Câu 26: Phát biểu nào sau đây mô tả ĐÚNG cho tầng Application
+A. Mã hoá dữ liệu
+*B. Cung cấp những dịch vụ mạng cho những ứng dụng của người dùng
+C. Sử dụng địa chỉ vật lý để cung cấp cho việc truyền dữ liệu và thông báo lỗi , kiến trúc mạng và điều khiển việc truyền
+D. Cung cấp những tín hiệu điện và những tính năng cho việc liên kết và duy trì liên kết giữa những hệ thống
+
+Câu 27: Các protocol TCP và UDP hoạt động ở tầng nào:
+*A. Transport
+B. Network
+C. Application
+D. Presentation
+
+Câu 28: Lớp Presentation trong mô hình OSI sẽ chuyển hóa các dữ liệu nhận được từ lớp nào?
+A. Application
+B. Network
+*C. Session
+D. Transport
+
+Câu 29: Lớp nào cung cấp phương tiện để truyền thông tin qua liên kết vật lý đảm bảo tin cậy:
+A. Application
+B. Network
+*C. Data link
+D. Transport
+
+Câu 30: Lớp nào cung cấp các phương tiện để người sử dụng có thể truy nhập được vào môi trường OSI và cung cấp các dịch vụ thông tin phân tán:
+A. Transport
+B. Presentation
+C. Session
+*D. Application
+
+Câu 31: Tầng hai trong mô hình OSI tách luồng bit từ Tầng vật lý chuyển lên thành:
+*A. Frame
+B. Segment
+C. Packet
+D. PSU
+
+Câu 32: Tầng nào trong mô hình OSI làm việc với các tín hiệu điện:
+A. Data Link
+B. Network
+*C. Physical
+D. Transport
+
+Câu 33: Giao thức nào thuộc tầng Application :
+A. IP
+*B. HTTP
+C. NFS
+D. TCP
+
+Câu 34: Các chuẩn JPEG, TIFF, ASCII do tầng nào của mô hình OSI định nghĩa:
+A. Transport
+B. Network
+*C. Application
+D. Presentation
+
+Câu 35: Khi lập sơ đồ tham chiếu cho hệ thống truyền thông, kiến trúc sư cần chia đúng số tầng của OSI. Mô hình này có bao nhiêu tầng?
+*A. 7 tầng
+B. 5 tầng
+C. 4 tầng
+D. 8 tầng
+
+Câu 36: Thứ tự nào liệt kê đúng cho 7 tầng OSI từ trên xuống dưới?
+A. Application, Session, Presentation, Transport, Network, Data Link, Physical
+*B. Application, Presentation, Session, Transport, Network, Data Link, Physical
+C. Physical, Data Link, Network, Transport, Session, Presentation, Application
+D. Application, Presentation, Transport, Session, Network, Physical, Data Link
+
+Câu 37: Khi mô tả quan hệ dịch vụ giữa các tầng, tầng N cung cấp dịch vụ trực tiếp cho tầng nào?
+A. Tầng N-2
+B. Tầng N-1
+*C. Tầng N+1
+D. Tầng N
+
+Câu 38: Một tầng N cần dùng chức năng của tầng liền kề thấp hơn. Tầng nào cung cấp chức năng đó?
+A. Tầng N+1
+*B. Tầng N-1
+C. Tầng N+2
+D. Tầng N
+
+Câu 39: Một chương trình người dùng cần truy cập dịch vụ mạng. Tầng OSI nào cung cấp các dịch vụ mạng cho chương trình này?
+*A. Application
+B. Session
+C. Presentation
+D. Transport
+
+Câu 40: Một ứng dụng cần tạo và quản lý phiên trao đổi với ứng dụng ở máy khác. Tầng nào đảm nhiệm vai trò này?
+A. Presentation
+B. Transport
+C. Application
+*D. Session
+
+Câu 41: Trong mô tả phạm vi truyền dữ liệu, tầng nào chịu trách nhiệm truyền dữ liệu end-to-end?
+A. Network
+*B. Transport
+C. Data Link
+D. Physical
+
+Câu 42: Một tài liệu ghi chức năng truyền dữ liệu host-to-host. Chức năng này được gắn với tầng OSI nào?
+A. Transport
+B. Data Link
+*C. Network
+D. Session
+
+Câu 43: Kỹ sư mô tả việc truyền dữ liệu qua từng liên kết kế tiếp. Tầng nào thực hiện truyền link-to- link?
+*A. Data Link
+B. Network Layer
+C. Physical Layer
+D. Transport Layer
+
+Câu 44: Một thiết bị đưa chuỗi nhị phân lên môi trường truyền dẫn. Hoạt động này thuộc tầng nào?
+A. Data Link
+B. Network
+C. Transport
+*D. Physical
+
+Câu 45: Thuật ngữ Encapsulation (đóng gói) chỉ hành động nào trong qui trình vận chuyển dữ liệu mạng theo tham chiếu OSI?
+A. Đổi dữ liệu nhị phân thành tên miền của máy nhận.
+B. Loại bỏ mọi header trước khi dữ liệu được truyền đi.
+*C. Bổ sung thông tin điều khiển theo quy tắc giao thức.
+D. Chọn một tuyến duy nhất cho mọi gói dữ liệu.
+
+Câu 46: Trong phần mềm phân tích gói, trường PDU được dùng để chỉ đơn vị dữ liệu giao thức. PDU là viết tắt của cụm từ nào?
+A. Packet Delivery Utility
+*B. Protocol Data Unit
+C. Process Data Upload
+D. Physical Device Unit
+
+Câu 47: Trong mô hình OSI, tại tầng Transport sử dụng giao thức TCP, tên của PDU (gói dữ liệu) là gì?
+A. Data
+B. Packet
+C. Frame
+*D. Segment
+
+Câu 48: Trong mô hình OSI, tại tầng Transport sử dụng giao thức UDP, tên của PDU (gói dữ liệu) là gì?
+*A. Datagram
+B. Packet
+C. Frame
+D. Segment
+
+Câu 49: Trong mô hình OSI, tại tầng Network, tên của PDU (gói dữ liệu) là gì?
+*A. Packet
+B. Segment
+C. Frame
+D. Data
+
+Câu 50: Khi dữ liệu được xử lý ở tầng Data Link, PDU mang tên gọi nào?
+A. Packet
+*B. Frame
+C. Segment
+D. Data
+
+Câu 51: Máy hiện sóng ghi nhận chuỗi tín hiệu nhị phân ở tầng thấp nhất. PDU của tầng này được gọi là gì?
+A. Frame
+B. Segment
+C. Packet
+*D. Bits
+
+Câu 52: Một máy chủ chạy nhiều dịch vụ trên cùng địa chỉ IP. Tầng Transport dùng loại địa chỉ nào để nhận diện dịch vụ?
+A. MAC address
+B. IP address
+*C. Port number
+D. Network name
+
+Câu 53: Router cần nhận diện máy nguồn và máy đích giữa các mạng. Loại địa chỉ nào gắn với tầng Network?
+*A. IP address
+B. MAC address
+C. Session ID
+D. Port number
+
+Câu 54: Switch Ethernet chuyển frame trong một liên kết cục bộ. Loại địa chỉ nào thuộc tầng Data Link?
+A. Host name
+B. IP address
+C. Port number
+*D. MAC address
+
+Câu 55: Quản trị viên lập danh sách các dịch vụ thường dùng UDP. Dịch vụ nào phù hợp với nhóm này?
+A. HTTP
+*B. TFTP
+C. FTP
+D. Telnet
+
+Câu 56: Một máy khách truy cập Web theo giao thức tiêu biểu của tầng Application. Giao thức nào được sử dụng?
+*A. HTTP
+B. PPP
+C. ARP
+D. ICMP
+
+Câu 57: Khi kiểm kê giao thức tầng Data Link, cặp giao thức nào cùng thuộc tầng này?
+A. IP và Routing Protocols
+B. TCP và UDP
+*C. PPP và Frame Relay
+D. HTTP và FTP
+
+Câu 58: Doanh nghiệp cần thiết bị tạo kết nối giữa các mạng IP khác nhau. Thiết bị tiêu biểu thuộc Layer 3 là gì?
+A. Switch
+*B. Router
+C. Hub
+D. Cable
+
+Câu 59: Mô hình tham chiếu TCP/IP được đặc tả theo bao nhiêu tầng?
+*A. 4 tầng
+B. 3 tầng
+C. 5 tầng
+D. 7 tầng
+
+Câu 60: Một hệ thống mạng có nhiều giao thức, thiết bị và phương tiện truyền dẫn. Vì sao mô hình phân lớp giúp giảm độ phức tạp khi thiết kế?
+A. Vì mọi tầng đều bắt buộc dùng cùng một giao thức.
+B. Vì thiết bị chỉ cần thực hiện chức năng của tầng trên cùng.
+C. Vì dữ liệu không còn cần đóng gói trước khi truyền.
+*D. Vì chức năng được chia thành các tầng có trách nhiệm riêng.
+
+Câu 61: Hai máy sử dụng hệ điều hành và loại đường truyền khác nhau vẫn cần trao đổi dữ liệu. Vai trò phù hợp nhất của OSI trong tình huống này là gì?
+A. Thay thế toàn bộ giao thức mạng bằng một giao thức duy nhất.
+*B. Cung cấp khung tham chiếu chung để phân chia chức năng mạng.
+C. Loại bỏ nhu cầu chuyển đổi dữ liệu giữa các hệ thống.
+D. Quy định một hãng sản xuất cho mọi thiết bị kết nối.
+
+Câu 62: Doanh nghiệp thay cáp đồng bằng cáp quang nhưng giữ nguyên ứng dụng. Đặc điểm nào của kiến trúc phân lớp giải thích việc thay đổi này?
+*A. Mỗi tầng có trách nhiệm riêng và cung cấp dịch vụ xác định.
+B. Mọi ứng dụng trực tiếp điều khiển tín hiệu trên môi trường truyền.
+C. Tầng Application luôn thay thế chức năng của tầng Physical.
+D. Tất cả giao thức phải thay đổi khi môi trường truyền thay đổi.
+
+Câu 63: Một tệp được nén và mã hóa trước khi chuyển cho phiên truyền. Vì sao thao tác này phù hợp với tầng Presentation hơn tầng Application?
+A. Presentation chọn đường đi giữa các mạng độc lập.
+*B. Presentation xử lý cách biểu diễn dữ liệu.
+C. Presentation chuyển frame thành tín hiệu nhị phân.
+D. Presentation gán địa chỉ MAC cho máy nhận dữ liệu.
+
+Câu 64: Một phần mềm cần xác thực, tạo và duy trì cuộc trao đổi giữa hai ứng dụng. Vì sao chức năng này gắn với tầng Session?
+A. Vì tầng Session truyền các bit trên cáp mạng.
+B. Vì tầng Session định tuyến packet theo địa chỉ IP.
+C. Vì tầng Session đóng frame theo địa chỉ MAC.
+*D. Vì Session quản lý vòng đời phiên ứng dụng.
+
+Câu 65: Một máy chủ có Web và FTP cùng hoạt động trên một địa chỉ IP. Vì sao tầng Transport phải sử dụng port number?
+A. Để chọn địa chỉ MAC của Router kế tiếp.
+B. Để xác định loại cáp nối vào máy chủ.
+*C. Để chọn đúng dịch vụ trên máy chủ.
+D. Để biến packet thành tín hiệu trên đường truyền.
+
+Câu 66: Router nhận một packet cần đi sang mạng khác. Vì sao địa chỉ IP được xử lý ở tầng Network?
+*A. Vì địa chỉ IP hỗ trợ xác định host và chuyển packet giữa mạng.
+B. Vì địa chỉ IP xác định ứng dụng đang mở trên máy đích.
+C. Vì địa chỉ IP biểu diễn trực tiếp mức điện áp của từng bit.
+D. Vì địa chỉ IP chỉ có ý nghĩa trên một liên kết Ethernet.
+
+Câu 67: Switch chuyển một frame đến đúng cổng trong mạng LAN. Vì sao địa chỉ MAC phù hợp với tầng Data Link?
+A. MAC xác định tiến trình ứng dụng bằng số hiệu cổng.
+*B. MAC nhận diện các đầu cuối trên liên kết dữ liệu.
+C. MAC chọn tuyến end-to-end qua nhiều mạng IP.
+D. MAC quy định cách nén nội dung của thông điệp.
+
+Câu 68: Một card mạng đã có frame hoàn chỉnh và chuẩn bị phát lên cáp. Vì sao tầng Physical chỉ quan tâm đến chuỗi bit?
+A. Vì tầng Physical quản lý phiên đăng nhập của người dùng.
+B. Vì tầng Physical chọn giao thức ứng dụng cho dữ liệu.
+*C. Vì tầng Physical truyền biểu diễn nhị phân qua môi trường.
+D. Vì tầng Physical định tuyến packet theo địa chỉ IP.
+
+Câu 69: Một frame đi qua Switch rồi đến Router. Mô tả nào phân biệt đúng phạm vi xử lý điển hình của hai thiết bị?
+A. Switch xử lý đến Layer 3; Router chỉ xử lý Layer 1.
+*B. Switch xử lý Layer 1-2; Router xử lý đến Layer 3.
+C. Switch và Router đều chỉ chuyển các bit ở Layer 1.
+D. Switch chỉ xử lý Layer 4; Router xử lý đến Layer 7.
+
+Câu 70: Router nhận frame ở một liên kết và chuyển packet sang liên kết khác. Vì sao Router phải xử lý cả tầng Data Link và tầng Network?
+A. Để thay nội dung ứng dụng bằng một thông điệp hoàn toàn mới.
+B. Để bỏ qua địa chỉ IP và chỉ giữ lại chuỗi bit ban đầu.
+C. Để chuyển mọi port nguồn thành port dịch vụ tiêu chuẩn.
+*D. Để mở frame, xét packet IP rồi tạo frame cho liên kết kế tiếp.
+
+Câu 71: Khi ánh xạ OSI sang TCP/IP, vì sao ba tầng Application, Presentation và Session được gộp vào tầng Application của TCP/IP?
+A. Vì TCP/IP không hỗ trợ bất kỳ dịch vụ ứng dụng nào.
+B. Vì TCP/IP chuyển toàn bộ chức năng ba tầng này xuống Physical.
+C. Vì ba tầng này chỉ xử lý địa chỉ IP và định tuyến packet.
+*D. Vì TCP/IP gom ba chức năng này vào một tầng.
+
+Câu 72: Một máy tính không nhận được tín hiệu điện hoặc quang tại cổng mạng dù cấu hình IP đúng. Vấn đề trên được xếp vào tầng nào của mô hình tham chiếu OSI?
+A. Transport
+B. Data Link
+C. Network
+*D. Physical
+
+Câu 73: Trong cùng LAN, Switch nhận frame nhưng chuyển sai cổng do bảng địa chỉ MAC không chính xác. Vấn đề trên được xếp vào tầng nào của mô hình tham chiếu OSI?
+A. Physical Layer
+B. Network Layer
+*C. Data Link
+D. Session Layer
+
+Câu 74: Hai máy ở các mạng LAN khác nhau, nhưng Router không có định tuyến để truyền dữ liệu giữa 2 máy này. Vấn đề trên được xếp vào tầng nào của mô hình tham chiếu OSI?
+*A. Network
+B. Transport
+C. Data Link
+D. Presentation
+
+Câu 75: Dữ liệu đã đến đúng ứng dụng nhưng không đọc được vì hai đầu dùng cách mã hóa khác nhau. Vấn đề trên được xếp vào tầng nào của mô hình tham chiếu OSI?
+A. Session
+B. Transport
+C. Application
+*D. Presentation
+
+Câu 76: Tại máy gửi, gói dữ liệu (PDU) đã có TCP header và IP header. Ở trạng thái này PDU có tên gọi là gì?
+A. Data
+B. Segment
+*C. Packet
+D. Frame
