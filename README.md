@@ -58,33 +58,4 @@ Sau đó mở đường dẫn `http://localhost:5173` trên trình duyệt.
 
 ---
 
-## 🚀 Hướng dẫn đăng lên GitHub & chạy online miễn phí với GitHub Pages
-
-Dự án đã được cấu hình sẵn GitHub Actions tại [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). Bạn chỉ cần làm 2 bước:
-
-### Bước 1: Đẩy code lên GitHub
-```bash
-git init
-git add .
-git commit -m "Initial commit: QuizHub React with PDF image parser"
-git branch -M main
-git remote add origin https://github.com/dangbao11307-ai/quiz-mmt.git
-git push -u origin main
-```
-
-### Bước 2: Bật GitHub Pages (chế độ GitHub Actions)
-1. Mở trang Repository của bạn trên GitHub ➔ vào **Settings** ➔ **Pages**.
-2. Tại mục **Build and deployment** > **Source**, chọn **`GitHub Actions`**.
-3. Chờ khoảng 1 phút để Action `Deploy React QuizHub to GitHub Pages` chạy xong, trang web sẽ hoạt động ngay tại:
-   `https://dangbao11307-ai.github.io/quiz-mmt/`
-
----
-
-## ☁️ Hướng dẫn bật Tài khoản Online cho Nhiều người dùng (Supabase miễn phí — 2 phút)
-
-1. Vào [https://supabase.com](https://supabase.com) tạo một Project miễn phí.
-2. Mở mục **SQL Editor** ➔ **New Query**, mở tệp [`supabase-schema.sql`](supabase-schema.sql), copy toàn bộ nội dung dán vào và nhấn **Run** (tự động tạo bảng `profiles`, `quizzes`, `quiz_attempts` kèm luật bảo mật Row Level Security).
-   *(Mẹo: Trong Supabase **Authentication ➔ Providers ➔ Email**, bạn có thể tắt mục `Confirm email` nếu muốn người dùng đăng ký xong đăng nhập dùng ngay không cần mở hộp thư xác nhận).*
-3. Vào **Project Settings ➔ API**, lấy `Project URL` và `anon public key`:
-   - **Khi chạy Local hoặc build sẵn `dist/`**: Tạo tệp `.env` ở thư mục dự án (xem mẫu [`.env.example`](.env.example)), điền `VITE_SUPABASE_URL=...` và `VITE_SUPABASE_ANON_KEY=...` rồi chạy `npm run build` (hoặc bấm nút **`💻 Local Mode`** ngay trên góc phải thanh menu web để dán trực tiếp).
-   - **Khi dùng GitHub Actions**: Vào GitHub Repo ➔ **Settings ➔ Secrets and variables ➔ Actions**, thêm 2 Repository Secrets là `VITE_SUPABASE_URL` và `VITE_SUPABASE_ANON_KEY`. Mọi người truy cập link GitHub Pages từ bất kỳ máy nào sẽ tự động dùng chung hệ thống tài khoản Cloud!
+ 
