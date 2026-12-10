@@ -13,9 +13,11 @@
    - Tích hợp **PDF.js + HTML5 Canvas** ngay trên trình duyệt (không cần máy chủ backend):
      - Tự động tách câu hỏi, các phương án `A, B, C, D` và tự động khớp **Bảng ĐÁP ÁN** ở cuối file PDF (hoặc đáp án đánh dấu `*`, dòng `Đáp án: A`, hoặc phương án tô **in đậm**).
      - **Tự động phát hiện và cắt gọn hình ảnh / sơ đồ mạng / lưu đồ / bảng biểu** nằm trong câu hỏi PDF và nhúng thẳng vào đề!
-3. **Thêm / Sửa đề & Hình ảnh linh hoạt**:
-   - Chỉnh sửa bằng **Form trực quan** (hỗ trợ bấm **`📷 Chọn ảnh`** hoặc **`Ctrl + V` dán ảnh chụp màn hình** trực tiếp vào bất kỳ câu hỏi nào) hoặc chuyển sang **Sửa dưới dạng Văn bản (`.txt`)**.
-   - Lưu trữ bằng **IndexedDB** dung lượng lớn, không lo giới hạn 5MB của `localStorage` khi nhập nhiều đề PDF có hình ảnh.
+3. **Hệ thống Tài khoản Nhiều người dùng & Chia sẻ Công khai (Supabase Cloud + Local Demo)**:
+   - **Khách (Chưa đăng nhập)**: Xem và làm bài ngay toàn bộ **🌐 Kho đề Công khai** (bao gồm 8 chương Mạng máy tính) và xem **🏅 Bảng xếp hạng**.
+   - **Thành viên (Đã đăng nhập)**: Lưu lịch sử điểm cá nhân, đua **Bảng xếp hạng**, tạo đề riêng ở chế độ **🔒 Cá nhân (Private)** hoặc đăng **🌐 Công khai (Public)** cho cộng đồng, sao chép đề về kho riêng (**📋 Bản sao**).
+   - **Phân quyền bảo mật (RLS)**: Chỉ **Tác giả của bộ đề** hoặc **👑 Quản trị viên (Admin)** mới có quyền Sửa, Ẩn/Đăng hoặc Xóa bộ đề đó (tài khoản đầu tiên đăng ký vào hệ thống tự động được cấp quyền Admin).
+   - **Lưu trữ kép thông minh**: Chạy thử ngay lập tức ở chế độ **Local Multi-User Demo** (IndexedDB, mật khẩu băm SHA-256), và khi kết nối **Supabase Cloud** miễn phí thì toàn bộ tài khoản, đề Public & điểm số đồng bộ trực tuyến trên mọi điện thoại/máy tính!
 
 ---
 
@@ -75,3 +77,14 @@ git push -u origin main
 2. Tại mục **Build and deployment** > **Source**, chọn **`GitHub Actions`**.
 3. Chờ khoảng 1 phút để Action `Deploy React QuizHub to GitHub Pages` chạy xong, trang web sẽ hoạt động ngay tại:
    `https://dangbao11307-ai.github.io/quiz-mmt/`
+
+---
+
+## ☁️ Hướng dẫn bật Tài khoản Online cho Nhiều người dùng (Supabase miễn phí — 2 phút)
+
+1. Vào [https://supabase.com](https://supabase.com) tạo một Project miễn phí.
+2. Mở mục **SQL Editor** ➔ **New Query**, mở tệp [`supabase-schema.sql`](supabase-schema.sql), copy toàn bộ nội dung dán vào và nhấn **Run** (tự động tạo bảng `profiles`, `quizzes`, `quiz_attempts` kèm luật bảo mật Row Level Security).
+   *(Mẹo: Trong Supabase **Authentication ➔ Providers ➔ Email**, bạn có thể tắt mục `Confirm email` nếu muốn người dùng đăng ký xong đăng nhập dùng ngay không cần mở hộp thư xác nhận).*
+3. Vào **Project Settings ➔ API**, lấy `Project URL` và `anon public key`:
+   - **Khi chạy Local hoặc build sẵn `dist/`**: Tạo tệp `.env` ở thư mục dự án (xem mẫu [`.env.example`](.env.example)), điền `VITE_SUPABASE_URL=...` và `VITE_SUPABASE_ANON_KEY=...` rồi chạy `npm run build` (hoặc bấm nút **`💻 Local Mode`** ngay trên góc phải thanh menu web để dán trực tiếp).
+   - **Khi dùng GitHub Actions**: Vào GitHub Repo ➔ **Settings ➔ Secrets and variables ➔ Actions**, thêm 2 Repository Secrets là `VITE_SUPABASE_URL` và `VITE_SUPABASE_ANON_KEY`. Mọi người truy cập link GitHub Pages từ bất kỳ máy nào sẽ tự động dùng chung hệ thống tài khoản Cloud!
